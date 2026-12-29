@@ -1,0 +1,1369 @@
+paragraphs 999 tables 65 sections 3
+P0002 [Normal] LỜI CAM ĐOAN
+P0003 [Normal] Chúng em xin cam đoan rằng khóa luận tốt nghiệp này là kết quả nghiên cứu do chính nhóm chúng em thực hiện. Toàn bộ nội dung được trình bày trong khóa luận chưa từng được công bố trong bất kỳ công trình khoa học, đề tài nghiên cứu hay báo cáo nào trước đây.
+P0004 [Normal] Những tài liệu, số liệu và thông tin tham khảo được sử dụng trong quá trình nghiên cứu đều có nguồn gốc rõ ràng và đã được trích dẫn đầy đủ theo đúng quy định. Các kết quả và số liệu được nêu trong khóa luận là trung thực, phản ánh đúng quá trình nghiên cứu và không sao chép từ bất kỳ nguồn nào khác
+P0005 [Normal] Chúng em xin chịu hoàn toàn trách nhiệm trước nhà trường về tính xác thực của nội dung khóa luận. Mọi sự hỗ trợ, đóng góp ý kiến và giúp đỡ trong quá trình thực hiện đề tài đã được trân trọng ghi nhận và cảm ơn trong phần Lời cảm ơn của khóa luận.
+P0006 [Normal] Sinh viên thực hiện
+P0021 [Normal] LỜI CẢM ƠN
+P0022 [Normal (Web)] Thực hiện khóa luận tốt nghiệp là một dấu mốc quan trọng trong hành trình học tập và trưởng thành của mỗi sinh viên. Đây không chỉ là cơ hội vận dụng kiến thức chuyên môn vào thực tiễn mà còn là quá trình rèn luyện tư duy nghiên cứu khoa học, khả năng giải quyết vấn đề, tinh thần sáng tạo và tính kỷ
+P0023 [Normal (Web)] Trong suốt thời gian triển khai đề tài, nhóm chúng em đã gặp không ít khó khăn và thử thách. Tuy nhiên, nhờ sự hướng dẫn tận tình của giảng viên, sự hỗ trợ của nhà trường cùng sự động viên của gia đình và bạn bè, chúng em đã nỗ lực vượt qua trở ngại và hoàn thành khóa luận với tinh thần nghiêm túc v
+P0024 [Normal (Web)] Trước tiên, chúng em xin bày tỏ lòng biết ơn sâu sắc đến Ban Giám Hiệu Trường Đại học Công Thương TP. Hồ Chí Minh, cùng quý thầy cô Khoa Công nghệ thông tin đã tận tâm giảng dạy, truyền đạt tri thức và tạo điều kiện thuận lợi để chúng em có được nền tảng kiến thức vững chắc phục vụ cho quá trình ngh
+P0025 [Normal (Web)] Chúng em cũng xin chân thành cảm ơn gia đình, người thân và bạn bè - những người đã luôn ủng hộ, động viên và tiếp thêm sức mạnh tinh thần trong suốt hành trình học tập. Sự quan tâm và hỗ trợ ấy là chỗ dựa quý giá để chúng em kiên định theo đuổi mục tiêu của mình. Một lần nữa, chúng em xin trân trọn
+P0026 [Normal] Trân trọng!
+P0027 [Normal] Nhóm sinh viên thực hiện
+P0028 [Normal] NHẬN XÉT CỦA GIẢNG VIÊN HƯỚNG DẪN
+P0029 [Normal] MỤC LỤC
+P0030 [Normal] DANH MỤC CÁC HÌNH
+P0031 [Normal] DANH MỤC BẢNG BIỂU
+P0053 [Normal] BẢNG PHẨN CÔNG
+P0056 [Normal] LỜI MỞ ĐẦU
+P0057 [Normal (Web)] Trong bối cảnh công nghệ thông tin ngày càng phát triển và được ứng dụng rộng rãi trong hoạt động kinh doanh, việc xây dựng một hệ thống quản lý mua bán ô tô hiện đại, an toàn và ổn định là yêu cầu cần thiết đối với các trung tâm kinh doanh ô tô. Hệ thống không chỉ giúp nâng cao hiệu quả quản lý mà 
+P0058 [Normal (Web)] Xuất phát từ nhu cầu thực tế đó, nhóm lựa chọn thực hiện đề tài “Triển khai tính năng bảo mật trong xây dựng ứng dụng mua bán ô tô”. Hệ thống được xây dựng nhằm hỗ trợ các nghiệp vụ chính như quản lý kho xe và phụ kiện; quản lý đặt hàng, bán hàng và hợp đồng; quản lý quá trình kiểm định xe trước khi
+P0059 [Normal (Web)] Đề tài đồng thời nghiên cứu và áp dụng mô hình kiểm soát truy cập bắt buộc MAC bằng cách gắn nhãn bảo mật cho người dùng với vai trò là chủ thể và hợp đồng với vai trò là đối tượng. Hồ sơ khách hàng được mã hóa để bảo vệ các thông tin nhạy cảm, hạn chế nguy cơ rò rỉ dữ liệu. Hệ thống cũng được xây d
+P0060 [Normal (Web)] Trong phần triển khai thử nghiệm, đề tài tiến hành thiết kế và cấu hình hệ thống mạng cho trung tâm bán ô tô. Bên cạnh đó, nhóm lựa chọn các công cụ kiểm thử phù hợp để đánh giá ngưỡng chịu tải của hệ thống, theo dõi tài nguyên và phát cảnh báo khi máy chủ có dấu hiệu quá tải.
+P0061 [Normal (Web)] Thông qua quá trình thực hiện đề tài, nhóm mong muốn vận dụng những kiến thức đã học về phân tích và thiết kế phần mềm, lập trình ứng dụng, cơ sở dữ liệu, an toàn thông tin, kiểm thử hiệu năng và quản trị mạng vào một hệ thống có tính thực tiễn. Qua đó, đề tài góp phần xây dựng một giải pháp quản lý
+P0062 [Normal (Web)] Nhóm xin chân thành cảm ơn!
+P0064 [Normal] CHƯƠNG 1:  TỔNG QUAN ĐỀ TÀI
+P0065 [Normal (Web)] LÝ DO CHỌN ĐỀ TÀI
+P0066 [Normal (Web)] Qua khảo sát thực tế tại một số trung tâm/gara kinh doanh mua bán ô tô, nhóm nhận thấy hoạt động quản lý tại đây hiện vẫn dựa hoàn toàn vào giấy tờ thủ công: ghi sổ tay khi nhập/xuất kho, lập phiếu đặt cọc viết tay, soạn hợp đồng theo mẫu in sẵn và ký tay, lưu trữ hồ sơ trong tủ. Cách làm này bộc lộ
+P0067 [Normal (Web)] Bên cạnh hạn chế chung của quản lý thủ công, hoạt động mua bán ô tô còn có hai đặc thù khiến vấn đề bảo mật trở nên cấp thiết hơn so với nhiều loại hình kinh doanh khác. Thứ nhất, mỗi hợp đồng mua bán ô tô thường có giá trị lớn, việc để lộ hoặc chỉnh sửa trái phép nội dung hợp đồng có thể gây thiệt 
+P0068 [Normal (Web)] Về phía nhóm thực hiện, đề tài cũng là cơ hội để vận dụng tổng hợp kiến thức đã được đào tạo trong suốt chương trình học - từ thiết kế cơ sở dữ liệu, lập trình ứng dụng Web và di động, đến các nguyên lý an toàn thông tin - vào giải quyết một bài toán quản lý có tính thực tiễn cao, đồng thời rèn luyệ
+P0070 [Normal] MỤC TIÊU VÀ PHẠM VI ĐỀ TÀI
+P0071 [Normal] Mục tiêu
+P0072 [Normal (Web)] Mục tiêu của đề tài là xây dựng một hệ thống quản lý mua bán ô tô tập trung, hỗ trợ quản lý hiệu quả các hoạt động tại trung tâm bán ô tô. Hệ thống giúp quản lý kho xe và phụ kiện, đơn đặt hàng, hoạt động bán hàng, hợp đồng mua bán và quá trình kiểm định xe trước khi bàn giao cho khách hàng.
+P0073 [Normal (Web)] Bên cạnh các chức năng nghiệp vụ, đề tài hướng đến việc bảo đảm an toàn thông tin thông qua kiểm toán các thao tác trên hợp đồng, quản lý phiên và thiết bị đăng nhập, khóa tài khoản khi nhập sai mật khẩu quá số lần quy định, mã hóa hồ sơ khách hàng và áp dụng mô hình MAC để kiểm soát quyền truy cập.
+P0074 [Normal (Web)] Ngoài ra, đề tài còn đặt mục tiêu xây dựng kế hoạch sao lưu và phục hồi dữ liệu; thiết kế mô hình mạng thử nghiệm cho trung tâm bán ô tô; kiểm tra khả năng chịu tải, giám sát máy chủ và phát cảnh báo khi hệ thống quá tải. Phiên bản mobile được phát triển nhằm hỗ trợ khách hàng đăng nhập, đăng xuất v
+P0075 [Normal] Phạm vi
+P0076 [Normal (Web)] Đề tài được thực hiện trong phạm vi một trung tâm bán ô tô, bao gồm các nhóm người dùng chính là quản trị viên, nhân viên và khách hàng. Các chức năng quản lý tập trung vào xe, phụ kiện, đơn đặt hàng, hợp đồng mua bán và thông tin kiểm định xe trước khi giao.
+P0077 [Normal (Web)] Về bảo mật, đề tài thực hiện ghi nhật ký các thao tác tạo, sửa và xóa hợp đồng; giới hạn tài khoản nhân viên đăng nhập trên một thiết bị và tài khoản khách hàng trên một máy tính cùng một điện thoại. Hệ thống cũng quản lý thời gian nhàn rỗi, dung lượng lưu trữ, số lần đăng nhập sai, mã hóa hồ sơ khá
+P0078 [Normal (Web)] Về triển khai, đề tài xây dựng mô hình mạng thử nghiệm gồm router, switch và access point; cấu hình DHCP, VLAN và SSH. Hệ thống được kiểm tra khả năng chịu tải bằng công cụ có sẵn và theo dõi các chỉ số tài nguyên máy chủ. Ứng dụng mobile chỉ tập trung vào ba chức năng chính gồm đăng nhập, đăng xuất
+P0079 [Normal (Web)] Đề tài chưa đi sâu vào các chức năng thanh toán trực tuyến, kết nối ngân hàng, tích hợp dữ liệu với nhà sản xuất ô tô hoặc triển khai trên quy mô nhiều chi nhánh.
+P0080 [Normal] ĐỐI TƯỢNG NGHIÊN CỨU
+P0081 [Normal (Web)] Đối tượng nghiên cứu của đề tài là quy trình quản lý hoạt động mua bán ô tô và các giải pháp bảo mật phục vụ việc xây dựng, triển khai và vận hành hệ thống tại trung tâm kinh doanh ô tô. Nội dung được chia thành hai nhóm:
+P0082 [Normal (Web)] Hệ thống quản lý mua bán ô tô
+P0083 [Normal] Quy trình quản lý kho xe và phụ kiện.
+P0084 [Normal] Quy trình quản lý đặt hàng, bán hàng và hợp đồng mua bán ô tô.
+P0085 [Normal] Quy trình kiểm định xe trước khi bàn giao cho khách hàng.
+P0086 [Normal] Ứng dụng di động hỗ trợ khách hàng đăng nhập, đăng xuất và đặt hàng.
+P0087 [Normal] Hạ tầng mạng phục vụ triển khai hệ thống, bao gồm router, switch, access point, DHCP và VLAN.
+P0088 [Normal] Công cụ kiểm thử khả năng chịu tải và cảnh báo khi máy chủ quá tải.
+P0089 [Normal (Web)] Bảo mật hệ thống
+P0090 [Normal] Cơ chế ghi nhật ký kiểm toán các thao tác tạo mới, chỉnh sửa và xóa thông tin.
+P0091 [Normal] Cơ chế kiểm soát thiết bị đăng nhập: nhân viên sử dụng một thiết bị; khách hàng sử dụng một máy tính và một điện thoại. Khi đăng nhập trên thiết bị mới vượt giới hạn, phiên đăng nhập cũ tương ứng bị chấm dứt.
+P0092 [Normal] Cơ chế cấp hạn mức dung lượng lưu trữ bằng nhau cho khách hàng và giới hạn thời gian nhàn rỗi của phiên làm việc.
+P0093 [Normal] Cơ chế khóa tài khoản tạm thời khi nhập sai mật khẩu quá số lần quy định.
+P0094 [Normal] Mô hình kiểm soát truy cập bắt buộc (MAC), gắn nhãn bảo mật cho người dùng và hợp đồng để thực thi chính sách truy cập.
+P0095 [Normal] Giải pháp mã hóa hồ sơ khách hàng.
+P0096 [Normal] Giải pháp sao lưu tự động và phục hồi dữ liệu khi xảy ra sự cố.
+P0097 [Normal] Giải pháp phân chia mạng bằng VLAN và quản trị thiết bị từ xa an toàn bằng SSH.
+P0098 [Normal (Web)] Mô hình xử lý và đánh giá quy trình mua bán: Đề tài tập trung theo dõi và đánh giá quy trình từ quản lý kho, tiếp nhận đơn đặt hàng, lập hợp đồng, kiểm định xe đến bàn giao xe cho khách hàng. Từ đó, hệ thống hỗ trợ giảm sai sót, tăng khả năng kiểm soát và nâng cao hiệu quả hoạt động của trung tâm bá
+P0099 [Normal (Web)] NỘI DUNG VÀ PHƯƠNG PHÁP NGHIÊN CỨU
+P0100 [Normal (Web)] Nội dung nghiên cứu
+P0101 [Normal (Web)] Đề tài tập trung nghiên cứu và phát triển hệ thống quản lý mua bán ô tô nhằm hỗ trợ quản lý các nghiệp vụ tại trung tâm bán ô tô, nâng cao hiệu quả làm việc và bảo đảm an toàn thông tin. Hệ thống gồm nền tảng Web dành cho quản trị viên và nhân viên, cùng ứng dụng mobile dành cho khách hàng.
+P0102 [Normal (Web)] Cụ thể, đề tài tập trung vào các nội dung sau:
+P0103 [Normal (Web)] Khảo sát quy trình quản lý và mua bán ô tô tại các trung tâm, bao gồm nhập kho, quản lý xe và phụ kiện, đặt hàng, lập hợp đồng, kiểm định và bàn giao xe.
+P0104 [Normal (Web)] Phân tích và thiết kế hệ thống quản lý kho xe, phụ kiện, khách hàng, đơn đặt hàng, hoạt động bán hàng, hợp đồng mua bán và kết quả kiểm định xe.
+P0105 [Normal (Web)] Xây dựng giao diện Web - Admin bằng React dành cho quản trị viên và nhân viên thực hiện các nghiệp vụ quản lý.
+P0106 [Normal (Web)] Xây dựng ứng dụng mobile bằng React Native, hỗ trợ khách hàng đăng nhập, đăng xuất, xem thông tin xe và đặt hàng.
+P0107 [Normal (Web)] Xây dựng hệ thống backend bằng Node.js, cung cấp API và xử lý các chức năng nghiệp vụ giữa ứng dụng Web, ứng dụng mobile và cơ sở dữ liệu PostgreSQL.
+P0108 [Normal (Web)] Xây dựng cơ chế kiểm toán, ghi lại các thao tác tạo mới, chỉnh sửa và xóa hợp đồng mua bán.
+P0109 [Normal (Web)] Thực hiện giới hạn thiết bị đăng nhập, quản lý thời gian nhàn rỗi, dung lượng lưu trữ và khóa tài khoản khi người dùng nhập sai mật khẩu quá số lần quy định.
+P0110 [Normal (Web)] Áp dụng mô hình kiểm soát truy cập bắt buộc MAC bằng cách gắn nhãn bảo mật cho người dùng và hợp đồng, từ đó xác định quyền truy cập theo chính sách của hệ thống.
+P0111 [Normal (Web)] Mã hóa hồ sơ khách hàng, xây dựng kế hoạch sao lưu tự động và phục hồi dữ liệu khi xảy ra sự cố.
+P0112 [Normal (Web)] Thiết kế và cấu hình thử nghiệm hệ thống mạng cho trung tâm bán ô tô, bao gồm router, switch, access point, DHCP, VLAN và bảo mật quản trị thiết bị bằng SSH.
+P0113 [Normal (Web)] Sử dụng công cụ kiểm tra khả năng chịu tải, theo dõi tài nguyên và phát cảnh báo khi máy chủ có nguy cơ quá tải.
+P0114 [Normal (Web)] Nghiên cứu và tối ưu giao diện người dùng nhằm bảo đảm hệ thống dễ sử dụng, trực quan và phù hợp với từng nhóm người dùng.
+P0115 [Normal (Web)] Phương pháp nghiên cứu
+P0116 [Normal (Web)] Để thực hiện đề tài, nhóm áp dụng các phương pháp nghiên cứu sau:
+P0117 [Normal (Web)] Phương pháp thu thập tài liệu: Tìm hiểu các tài liệu liên quan đến hệ thống quản lý mua bán ô tô, quản lý kho, đơn đặt hàng, hợp đồng, kiểm định xe, bảo mật phần mềm và công nghệ phát triển ứng dụng Web-Mobile.
+P0118 [Normal (Web)] Phương pháp khảo sát và phân tích nhu cầu: Khảo sát quy trình hoạt động tại trung tâm bán ô tô để xác định các nhóm người dùng, nghiệp vụ cần quản lý, yêu cầu chức năng và yêu cầu bảo mật của hệ thống.
+P0119 [Normal (Web)] Phương pháp phân tích và thiết kế hệ thống: Sử dụng UML với các sơ đồ như Use Case Diagram, Activity Diagram, Class Diagram và Sequence Diagram để mô tả chức năng, quy trình hoạt động và kiến trúc hệ thống.
+P0120 [Normal (Web)] Phương pháp xây dựng thực nghiệm: Phát triển hệ thống bằng Node.js, React, React Native và PostgreSQL, đồng thời triển khai thử nghiệm các cơ chế bảo mật, sao lưu dữ liệu và mô hình mạng.
+P0121 [Normal (Web)] Phương pháp kiểm thử và đánh giá: Thực hiện Unit Test, Integration Test, kiểm thử bảo mật, kiểm thử khả năng chịu tải và User Acceptance Test nhằm đánh giá tính chính xác, ổn định, an toàn và khả năng đáp ứng yêu cầu thực tế của hệ thống.
+P0122 [Normal (Web)] Phương pháp phân tích kết quả: Tổng hợp kết quả kiểm thử, đánh giá những chức năng đã hoàn thành, xác định hạn chế và đề xuất hướng cải tiến hệ thống trong tương lai
+P0123 [Normal] CÔNG CỤ VÀ THIẾT BỊ SỬ DỤNG
+P0124 [Normal] Công cụ sử dụng
+P0125 [Normal (Web)] Để phát triển, kiểm thử và triển khai hệ thống quản lý mua bán ô tô, đề tài sử dụng các công cụ sau:
+P0126 [Normal (Web)] Visual Studio Code: Công cụ lập trình chính được sử dụng để phát triển backend bằng Node.js, giao diện Web bằng React và ứng dụng mobile bằng React Native.
+P0127 [Normal (Web)] Node.js: Môi trường thực thi JavaScript phía máy chủ, được sử dụng để xây dựng API và xử lý các nghiệp vụ của hệ thống.
+P0128 [Normal (Web)] React: Thư viện được sử dụng để xây dựng giao diện Web–Admin dành cho quản trị viên và nhân viên.
+P0129 [Normal (Web)] React Native: Công nghệ dùng để phát triển ứng dụng mobile dành cho khách hàng trên thiết bị Android.
+P0130 [Normal (Web)] PostgreSQL: Hệ quản trị cơ sở dữ liệu quan hệ, dùng để lưu trữ thông tin người dùng, xe, phụ kiện, đơn đặt hàng, hợp đồng và kiểm định xe.
+P0131 [Normal (Web)] pgAdmin: Công cụ hỗ trợ tạo, quản lý, truy vấn và theo dõi cơ sở dữ liệu PostgreSQL.
+P0132 [Normal (Web)] Postman: Công cụ kiểm thử API, giúp kiểm tra dữ liệu đầu vào, kết quả trả về, cơ chế xác thực và hoạt động của các endpoint.
+P0133 [Normal (Web)] GitHub: Nền tảng quản lý phiên bản mã nguồn, hỗ trợ làm việc nhóm, theo dõi lịch sử thay đổi và lưu trữ dự án.
+P0134 [Normal (Web)] Cisco Packet Tracer: Công cụ mô phỏng và cấu hình hệ thống mạng, bao gồm router, switch, access point, DHCP, VLAN và SSH.
+P0135 [List Paragraph] k6 (Grafana k6): Công cụ mã nguồn mở dùng để kiểm thử tải
+P0136 [List Paragraph] Docker: Backend và cơ sở dữ liệu PostgreSQL của hệ thống được chạy bằng Docker trên máy chủ ảo (VPS).
+P0137 [Normal] Thiết bị sử dụng
+P0138 [Normal (Web)] Hệ thống được phát triển và kiểm thử trên nhiều thiết bị nhằm bảo đảm khả năng hoạt động ổn định và tương thích với môi trường triển khai thực tế:
+P0139 [Normal (Web)] Máy tính phát triển: Máy tính cá nhân có cấu hình đáp ứng yêu cầu chạy Visual Studio Code, Node.js, PostgreSQL, ứng dụng Web, trình giả lập mobile và các công cụ kiểm thử.
+P0140 [Normal (Web)] Thiết bị truy cập Web: Máy tính để bàn hoặc máy tính xách tay sử dụng các trình duyệt phổ biến như Google Chrome và Microsoft Edge để kiểm thử giao diện Web - Admin.
+P0141 [Normal (Web)] Thiết bị di động: Điện thoại thông minh sử dụng hệ điều hành Android để cài đặt và kiểm thử ứng dụng React Native, bao gồm các chức năng đăng nhập, đăng xuất và đặt hàng.
+P0142 [Normal (Web)] Máy chủ: Thiết bị hoặc máy ảo dùng để triển khai backend, cơ sở dữ liệu và thực hiện kiểm thử khả năng chịu tải của hệ thống.
+P0143 [Normal (Web)] Router: Thiết bị định tuyến và kết nối các mạng trong mô hình trung tâm bán ô tô.
+P0144 [Normal (Web)] Switch: Thiết bị kết nối các máy tính, máy chủ và thiết bị mạng; đồng thời hỗ trợ phân chia các nhóm mạng bằng VLAN.
+P0145 [Normal] KHẢO SÁT HIỆN TRẠNG
+P0146 [Normal] Nhóm đã trực tiếp đến khảo sát thực tế trung tâm/gara kinh doanh mua bán ô tô như: Siêu Thị Ô Tô Sài Gòn để tìm hiểu cơ cấu tổ chức, cách thức vận hành và các biểu mẫu giấy tờ đang được sử dụng trước khi có phần mềm quản lý. Nội dung khảo sát được giới hạn đúng trong 4 nhóm nghiệp vụ mà đề tài sẽ ti
+P0147 [List Paragraph] Cơ cấu tổ chức
+P0148 [List Paragraph] Trung tâm được tổ chức theo mô hình trực tuyến - chức năng, gồm các bộ phận sau:
+P0150 [List Paragraph] Hình 1. :
+P0151 [Normal (Web)] Ban Giám đốc: điều hành chung toàn bộ trung tâm; phê duyệt các hợp đồng có giá trị lớn hoặc có điều khoản đặc biệt; quyết định chính sách giá bán, khuyến mãi; phê duyệt kế hoạch nhập xe, phụ kiện.
+P0152 [Normal (Web)] Bộ phận Kinh doanh (Bán hàng): gồm trưởng bộ phận và nhân viên bán hàng. Trực tiếp tiếp đón, tư vấn khách hàng; tiếp nhận yêu cầu đặt xe; soạn thảo hợp đồng mua bán; theo dõi tiến trình thanh toán và bàn giao xe cho khách.
+P0153 [Normal (Web)] Bộ phận Kho: do thủ kho phụ trách, quản lý số lượng xe và phụ kiện tồn kho thực tế, lập phiếu nhập kho khi nhận xe/phụ kiện mới từ nhà cung cấp, lập phiếu xuất kho khi xe được bán, đối chiếu định kỳ giữa sổ sách và thực tế tồn kho.
+P0154 [Normal (Web)] Bộ phận Kỹ thuật (Kiểm định): gồm các nhân viên kỹ thuật, chịu trách nhiệm kiểm tra tình trạng xe trước khi giao cho khách hàng, đảm bảo xe đạt yêu cầu về kỹ thuật và ngoại quan trước khi bàn giao.
+P0155 [Normal (Web)] Quan hệ phối hợp giữa các bộ phận: Bộ phận Kinh doanh phối hợp Bộ phận Kho để xác nhận tình trạng còn hàng khi tiếp nhận yêu cầu đặt xe, phối hợp Bộ phận Kỹ thuật để yêu cầu kiểm định xe trước khi hoàn tất bàn giao, toàn bộ hợp đồng có giá trị vượt hạn mức đều phải trình Ban Giám đốc phê duyệt trước
+P0157 [List Paragraph] Quy trình nghiệp vụ
+P0158 [List Paragraph] Quy trình quản lý kho xe và phụ kiện
+P0159 [List Paragraph] Khi có xe hoặc phụ kiện mới nhập về, thủ kho đối chiếu thực tế với chứng từ giao nhận của nhà cung cấp, sau đó ghi nhận thông tin (hãng xe, dòng xe, số khung, số máy, màu sắc, số lượng phụ kiện…) vào Phiếu nhập kho và cập nhật vào sổ theo dõi kho. Khi xe được bán, thủ kho lập Phiếu xuất kho và trừ đ
+P0161 [List Paragraph] Quy trình tiếp nhận đặt xe
+P0162 [List Paragraph] Khách hàng đến trực tiếp trung tâm hoặc xem ứng dụng để tìm hiểu thông tin xe. Nhân viên bán hàng tư vấn, sau đó hỏi thủ kho (hoặc xem sổ kho) để xác nhận xe khách quan tâm còn hàng hay không. Nếu còn hàng và khách đồng ý giữ xe, nhân viên ghi nhận thông tin khách hàng và xe được chọn vào Phiếu đặt 
+P0164 [List Paragraph] Quy trình bán hàng và lập hợp đồng
+P0165 [List Paragraph] Sau khi đơn đặt hàng được xác nhận, nhân viên bán hàng soạn hợp đồng mua bán xe ô tô theo mẫu in sẵn, điền đầy đủ thông tin bên bán, bên mua, đặc điểm xe (nhãn hiệu, số loại, số máy, số khung...), giá bán và phương thức thanh toán. Hợp đồng được trình trưởng bộ phận kinh doanh hoặc Ban Giám đốc xem 
+P0166 [List Paragraph] Quy trình kiểm định xe trước khi giao
+P0167 [List Paragraph] Sau khi hợp đồng được ký, nhân viên kỹ thuật tiến hành kiểm tra xe theo từng hạng mục in sẵn trên Phiếu kiểm định xe (ngoại thất, động cơ, đèn, khung gầm, chạy thử...), đánh dấu hạng mục đạt/không đạt. Nếu có hạng mục chưa đạt, xe được chuyển lại bộ phận kỹ thuật xử lý và kiểm tra lại. Khi toàn bộ h
+P0168 [List Paragraph] Biểu mẫu
+P0170 [List Paragraph] Hình 1. : Phiếu nhập kho xe và phụ kiện (Quy trình kho xe và phụ kiện)
+P0174 [List Paragraph] Hình 1. : Phiếu quản lí bán hàng (Quy trình bán hàng và lập hợp đồng)
+P0177 [Normal] Hình 1. : Phiếu kiểm định xe (Quy trình kiểm định xe trước khi giao)
+P0179 [Normal] Hình 1. : Phiếu xuất kho (Quy trình kiểm định xe trước khi giao)\
+P0181 [Normal] Hình 1. : Phiếu nhận đặt hàng (Quy trình kiểm định xe trước khi giao)\
+P0184 [Normal] Hình 1. : Phiếu mua bán xe (Quy trình kiểm định xe trước khi giao)\
+P0185 [Normal (Web)] KẾT LUẬN
+P0186 [Normal (Web)] Chương 1 đã trình bày tổng quan về đề tài xây dựng hệ thống quản lý mua bán ô tô, gồm bối cảnh thực hiện, mục tiêu, phạm vi, đối tượng nghiên cứu, nội dung và phương pháp nghiên cứu, công cụ và thiết bị sử dụng.
+P0187 [Normal (Web)] Kết quả khảo sát hiện trạng cho thấy trung tâm bán ô tô hiện đang vận hành theo mô hình tổ chức gồm Ban Giám đốc, Bộ phận Kinh doanh, Bộ phận Kho và Bộ phận Kỹ thuật, với các quy trình quản lý kho xe và phụ kiện, tiếp nhận đặt hàng, bán hàng - lập hợp đồng và kiểm định xe trước khi giao đều đang đượ
+P0188 [Normal (Web)] Kết quả khảo sát này là cơ sở trực tiếp để chương 2 phân tích yêu cầu hệ thống, xây dựng sơ đồ Use-Case và lựa chọn công nghệ nhằm tin học hóa các quy trình đã khảo sát, đồng thời bổ sung các yêu cầu bảo mật (kiểm toán hợp đồng, kiểm soát truy cập theo mô hình MAC, mã hóa hồ sơ khách hàng, sao lưu -
+P0190 [Normal (Web)] CHƯƠNG 2. PHÂN TÍCH HỆ THỐNG
+P0191 [Normal] 2.1. GIỚI THIỆU
+P0192 [Normal] Chương này trình bày quá trình phân tích hệ thống, bao gồm việc xác định các yêu cầu nghiệp vụ và chức năng làm nền tảng cho giai đoạn thiết kế và triển khai. Thông qua các mô hình hóa nghiệp vụ, hệ thống được phân tích và biểu diễn dưới dạng sơ đồ Use-Case, giúp làm rõ vai trò của từng tác nhân như
+P0193 [Normal] Bên cạnh đó, chương cũng trình bày sơ đồ lớp ở mức phân tích nhằm xác định các đối tượng cốt lõi của hệ thống như xe, phụ kiện, đơn hàng, chi tiết đơn hàng, người dùng, bảo mật… và mô tả mối quan hệ giữa chúng. Những mô hình này đóng vai trò quan trọng trong việc tạo tiền đề cho quá trình thiết kế c
+P0194 [Normal] Sau đây là phần phân tích hệ thống do nhóm thực hiện cho đề tài “Triển khai tính năng bảo mật trong ứng dụng mua bán ô tô”.
+P0195 [Normal (Web)] 2.2. YÊU CẦU CHỨC NĂNG CỦA HỆ THỐNG
+P0196 [Normal (Web)] 2.2.1. Đối với quản lý
+P0197 [Normal (Web)] Quản lý kho xe: hệ thống cho phép quản trị viên thêm mới, chỉnh sửa và theo dõi thông tin xe, bao gồm hãng xe, dòng xe, năm sản xuất, màu sắc, giá bán, hình ảnh và trạng thái (còn hàng, đã đặt, đang kiểm định, đã bán). Việc xóa xe chỉ thực hiện được khi xe chưa phát sinh đơn đặt hàng hoặc hợp đồng l
+P0198 [Normal (Web)] Quản lý phụ kiện: thêm mới, chỉnh sửa, cập nhật số lượng, giá bán và trạng thái kinh doanh của phụ kiện, có theo dõi tồn kho.
+P0199 [Normal (Web)] Quản lý khách hàng: xem và cập nhật thông tin khách hàng; hồ sơ khách hàng được mã hóa để bảo vệ dữ liệu cá nhân.
+P0200 [Normal (Web)] Quản lý nhân viên: tạo tài khoản, cập nhật thông tin, phân quyền và khóa tài khoản nhân viên khi cần. Mỗi tài khoản nhân viên chỉ hoạt động trên một thiết bị tại một thời điểm.
+P0201 [Normal (Web)] Quản lý hợp đồng: lập hợp đồng từ đơn đặt hàng đã xác nhận, sửa, hủy và theo dõi trạng thái hợp đồng. Mọi thao tác trên hợp đồng đều được ghi vào nhật ký kiểm toán (người thực hiện, hành động, thời gian, dữ liệu trước/sau thay đổi).
+P0202 [Normal (Web)] Quản lý kiểm định xe: tạo và theo dõi phiếu kiểm định; xe chỉ chuyển sang trạng thái sẵn sàng bàn giao khi toàn bộ hạng mục kiểm định đạt yêu cầu.
+P0203 [Normal (Web)] Kiểm soát truy cập MAC: gán nhãn bảo mật cho tài khoản người dùng và hợp đồng. Khi người dùng yêu cầu xem hợp đồng, hệ thống so sánh rank của người dùng với rank của hợp đồng và chỉ cho phép nếu rank người dùng lớn hơn hoặc bằng rank hợp đồng. Đối với khách hàng, hệ thống đồng thời kiểm tra quyền sở
+P0204 [Normal (Web)] Quản lý tài khoản và phiên đăng nhập: theo dõi phiên đăng nhập, thiết lập thời gian nhàn rỗi, số lần nhập sai mật khẩu và thời gian khóa tài khoản; mở khóa thủ công tài khoản khách hàng khi cần.
+P0205 [Normal (Web)] Sao lưu và phục hồi dữ liệu: cấu hình lịch sao lưu tự động, theo dõi trạng thái các bản sao lưu, thực hiện phục hồi khi xảy ra sự cố.
+P0206 [Normal (Web)] Giám sát hoạt động hệ thống: theo dõi mức sử dụng CPU, bộ nhớ, số lượng yêu cầu; phát cảnh báo khi vượt ngưỡng cho phép.
+P0207 [Normal (Web)] Tìm kiếm, lọc dữ liệu: hỗ trợ tìm kiếm và lọc trên các danh sách xe, phụ kiện, khách hàng, nhân viên, đơn hàng, hợp đồng, phiếu kiểm định.
+P0208 [Normal (Web)] 2.2.2. Đối với nhân viên:
+P0209 [Normal (Web)] Đăng nhập/đăng xuất bằng tài khoản được quản trị viên cấp; tự động đăng xuất khi vượt thời gian nhàn rỗi quy định.
+P0210 [Normal (Web)] Xử lý đơn đặt hàng: xem danh sách, xác nhận hoặc từ chối đơn đặt hàng của khách.
+P0211 [Normal (Web)] Lập hợp đồng: tạo hợp đồng từ đơn hàng đã xác nhận; thao tác này phải đi qua kiểm tra quyền theo mô hình MAC trước khi được thực hiện.
+P0212 [Normal (Web)] Kiểm định xe (đối với nhân viên kỹ thuật): lập phiếu, cập nhật kết quả kiểm tra theo từng hạng mục; hệ thống chỉ chấp nhận kết quả đạt khi toàn bộ hạng mục đã hoàn tất.
+P0213 [Normal (Web)] Tra cứu thông tin xe, phụ kiện, khách hàng, đơn hàng, hợp đồng trong phạm vi quyền được cấp.
+P0214 [Normal (Web)] 2.2.3. Về ứng dụng mobile dành cho khách hàng
+P0215 [Normal (Web)] Đăng ký, đăng nhập và đăng xuất tài khoản trên ứng dụng di động. Mật khẩu được lưu dưới dạng đã băm; thông tin nhạy cảm trong hồ sơ được mã hóa.
+P0216 [Normal (Web)] Quản lý thiết bị đăng nhập: mỗi tài khoản khách hàng được phép đăng nhập tối đa trên một máy tính và một điện thoại; đăng nhập thêm thiết bị cùng loại sẽ tự động vô hiệu hóa phiên cũ.
+P0217 [Normal (Web)] Bảo vệ tài khoản: khóa tạm thời khi nhập sai mật khẩu quá số lần quy định; tự động kết thúc phiên khi nhàn rỗi quá lâu.
+P0218 [Normal (Web)] Xem thông tin xe và phụ kiện đang kinh doanh.
+P0219 [Normal (Web)] Đặt hàng: chọn xe, nhập thông tin, gửi yêu cầu đặt hàng; hệ thống kiểm tra tồn kho trước khi xác nhận.
+P0220 [Normal (Web)] Ký hợp đồng: xác nhận và ký hợp đồng mua bán đã được nhân viên lập, trên ứng dụng di động.
+P0222 [Normal (Web)] 2.2.4. Chính sách kiểm soát truy cập bắt buộc MAC
+P0223 [Normal (Web)] Mandatory Access Control (MAC) là mô hình kiểm soát truy cập trong đó hệ thống quyết định quyền truy cập dựa trên nhãn bảo mật được gán cho chủ thể và đối tượng. Người dùng thông thường không thể tự ý thay đổi nhãn để vượt qua chính sách truy cập. Trong đề tài, chủ thể là tài khoản người dùng; đối t
+P0225 [Normal (Web)] Mỗi người dùng có một cấp độ bảo mật được lưu tại users.security_level_id. Mỗi hợp đồng có một cấp độ bảo mật được lưu tại contracts.security_level_id. Hệ thống sử dụng bốn cấp độ bảo mật theo thứ tự tăng dần như sau:
+P0226 [Normal (Web)] Quy tắc truy cập hợp đồng theo MAC là cấp độ bảo mật của người dùng phải lớn hơn hoặc bằng cấp độ bảo mật của hợp đồng: rank người dùng >= rank hợp đồng
+P0227 [Normal (Web)] Ví dụ, người dùng có nhãn CONFIDENTIAL được phép truy cập hợp đồng có nhãn PUBLIC, INTERNAL hoặc CONFIDENTIAL. Người dùng có nhãn PUBLIC không được truy cập hợp đồng có nhãn INTERNAL, CONFIDENTIAL hoặc RESTRICTED. Nếu không đủ cấp độ, hệ thống từ chối yêu cầu truy cập.
+P0228 [Normal (Web)] Ngoài điều kiện MAC, hệ thống còn kiểm tra vai trò và điều kiện nghiệp vụ. Khách hàng chỉ được xem hợp đồng thuộc quyền sở hữu của mình và hợp đồng phải ở trạng thái APPROVED, SIGNED hoặc COMPLETED. Khi tạo hoặc thay đổi nhãn hợp đồng, hệ thống kiểm tra nhãn đích không cao hơn cấp độ bảo mật của ngư
+P0229 [Normal (Web)] Chính sách của đề tài kết hợp RBAC, MAC, quyền sở hữu và trạng thái nghiệp vụ. RBAC kiểm soát nhóm chức năng theo vai trò; MAC kiểm soát cấp dữ liệu mà người dùng được truy cập; quyền sở hữu giới hạn hợp đồng của khách hàng; trạng thái nghiệp vụ xác định hợp đồng có được xem hoặc thao tác ở thời điể
+P0231 [Normal] 2.3 MÔ HÌNH HOÁ NGHIỆP VỤ
+P0232 [Normal] 2.3.1 Mô tả sơ đồ use case nghiệp vụ tổng quát
+P0233 [Normal (Web)] Mô tả bài toán: Hệ thống quản lý mua bán ô tô và phụ kiện hỗ trợ các luồng hoạt động kinh doanh, quản lý kho bãi và kiểm định xe tại cửa hàng.
+P0234 [Normal (Web)] Nhân viên bán hàng là người trực tiếp giao tiếp với Khách hàng để thực hiện chức năng tiếp nhận các yêu cầu đặt xe. Để quy trình giao dịch được hoàn thiện, nghiệp vụ tiếp nhận đặt xe này bắt buộc phải bao hàm việc “Bán hàng và lập hợp đồng”, nhằm ràng buộc thủ tục pháp lý đối với khách hàng.
+P0235 [Normal (Web)] Trong quá trình lập hợp đồng, đối với những hợp đồng mua bán có điều khoản đặc thù hoặc vượt quá thẩm quyền của nhân viên, Giám đốc sẽ là người thực hiện chức năng xét duyệt.
+P0236 [Normal (Web)] Bên cạnh đó, để đảm bảo tuyệt đối chất lượng sản phẩm trước khi đến tay người tiêu dùng, Nhân viên kỹ thuật sẽ có nhiệm vụ tiến hành kiểm định xe để giao cho khách hàng sau khi hợp đồng được nhân viên bán hàng lập.
+P0237 [Normal (Web)] Cuối cùng, tại bộ phận kho bãi, Thủ kho chịu trách nhiệm thực hiện nghiệp vụ quản lý kho xe/phụ kiện để kiểm soát tình trạng hàng hóa ra vào của trung tâm.
+P0238 [Normal] 2.3.2. Sơ đồ use case nghiệp vụ
+P0240 [Normal] Hình 2.: Sơ đồ use case nghiệp vụ tổng quát
+P0241 [Normal] 2.3.3. Đặc tả quy trình nghiệp vụ
+P0242 [Normal] 2.3.3.1. Mô tả quy trình nghiệp vụ Đặt xe
+P0243 [Normal (Web)] Mô tả bài toán: Trong hệ thống cửa hàng, nghiệp vụ “Đặt xe” được thiết kế nhằm mục đích cho phép khách hàng đặt cọc để mua xe, qua đó đảm bảo chiếc xe mà khách hàng đã chọn vẫn còn trong kho tại thời điểm giao dịch.
+P0244 [Normal (Web)] Quá trình “đặt xe” bắt đầu khi khách hàng chọn được mẫu xe mà mình mong muốn sau đó cung cấp thông tin cá nhân để nhận xe. Nhân viên bán hàng tiếp nhận yêu cầu đặt xe của khách hàng sẽ tiến hành kiểm tra lại thông tin của khách hàng và kiểm tra tình trạng tồn kho của chiếc xe đó. Trong trường hợp xe
+P0245 [Normal (Web)] Nếu xe vẫn còn trong kho, nhân viên tiến hành tính toán tổng tiền đơn hàng, lập phiếu đặt hàng chi tiết và đưa cho khách hàng xem xét lại. Trong tường hợp khách hàng quyết định hủy giao dịch, quá trình đặt xe sẽ dừng lại và không có phiếu đơn hàng nào được lập. Ngược lại, nếu khách hàng đồng ý và xá
+P0246 [Normal (Web)] 2.3.2.2. Mô hình hoá quy trình nghiệp vụ Đặt xe
+P0247 [Hình ảnh] a. Bằng văn bản
+P0248 [Normal] Bảng 2.5: Đặc tả use case nghiệp vụ Đặt xe
+P0252 [Normal] b. Bằng sơ đồ hoạt động
+P0254 [Caption] Hình 2. : Sơ đồ hoạt động đặt xe
+P0255 [Normal] c. Bằng sơ đồ tuần tự
+P0258 [Hình ảnh] Hình 2. : Sơ đồ tuần tự đặt xe
+P0260 [Normal] 2.3.3.3. Mô tả quy trình nghiệp vụ Quản lý bán hàng và lập hợp đồng
+P0261 [Normal (Web)] Mô tả bài toán: Trong quy trình kinh doanh, nghiệp vụ “Quản lý bán hàng và lập hợp đồng” được thiết kế với mục tiêu xác nhận tính hợp lệ của đơn đặt hàng, nếu khách hàng đồng ý tiếp tục giao dịch, quy trình sẽ chuyển sang việc lập một hợp đồng mua bán hợp lệ. Quá trình này cũng đòi hỏi sự kiểm soát 
+P0262 [Normal (Web)] Quá trình được bắt đầu ngay khi có một đơn đặt hàng mới từ khách hàng cần được xử lý. Đầu tiên, nhân viên bán hàng sẽ tiếp nhận đơn hàng và tiến hành kiểm tra các thông tin chi tiết trên đơn. Trong quá trình kiểm tra, nếu phát hiện thông tin đơn hàng không hợp lệ, nhân viên sẽ tiến hành từ chối đơn 
+P0263 [Normal (Web)] Nếu thông tin hợp lệ, nhân viên sẽ chủ động liên hệ với khách hàng để xác nhận lại nhu cầu. Trường hợp khách hàng quyết định không đồng ý tiếp tục mua, nhân viên sẽ hủy đơn và giải phóng chiếc xe đã được giữ chỗ tạm thời. Ngược lại, nếu khách hàng xác nhận muốn tiếp tục, nhân viên sẽ chính thức duyệ
+P0264 [Normal (Web)] Tại công đoạn lập hợp đồng, hệ thống/quy trình sẽ tiến hành kiểm tra quyền hạn của nhân viên. Nếu phát hiện nhân viên không được phép tạo hợp đồng, quá trình sẽ ngay lập tức kết thúc. Nếu có đủ quyền hạn, nhân viên sẽ tiếp tục ghi dữ liệu quan trọng vào hợp đồng bao gồm thông tin khách hàng, thông t
+P0265 [Normal] 2.3.3.4. Mô hình hoá quy trình nghiệp vụ Quản lý bán hàng và lập hợp đồng
+P0266 [Hình ảnh] a. Bằng văn bản
+P0267 [Normal] Bảng 2.6: Đặc tả use case nghiệp vụ Quản lý bán hàng và lập hợp đồng
+P0269 [Normal] b. Bằng sơ đồ hoạt động
+P0271 [Caption] Hình 2. : Sơ đồ hoạt động Quản lý bán hàng và lập hợp đồng
+P0272 [Normal] c. Bằng sơ đồ tuần tự
+P0274 [Normal] Hình 2. : Sơ đồ tuần tự Quản lý bán hàng và lập hợp đồng
+P0276 [Normal (Web)] 2.3.3.5 Mô tả quy trình nghiệp vụ Kiểm định xe
+P0277 [Normal (Web)] Mô tả bài toán: Nghiệp vụ “Kiểm định xe” được thực hiện với mục tiêu đảm bảo chiếc xe đạt mọi yêu cầu về kỹ thuật và ngoại quan trước khi chính thức giao đến tay khách hàng.
+P0278 [Normal (Web)] Quá trình này được bắt đầu ngay sau khi hợp đồng mua bán đã được ký kết và cần tiến hành kiểm định xe trước khi bàn giao. Đầu tiên, nhân viên kỹ thuật sẽ tiếp nhận yêu cầu kiểm định từ nhân viên bán hàng, sau đó tiến hành lập phiếu kiểm định. Nhân viên kỹ thuật sẽ trực tiếp kiểm tra chiếc xe theo từ
+P0279 [Normal (Web)] Tại bước đánh giá tổng thể, nếu phát hiện còn hạng mục chưa đạt yêu cầu, nhân viên kỹ thuật sẽ lập danh sách các lỗi cần khắc phục và chuyển xe về lại bộ phận kỹ thuật để xử lý, sau đó quy trình sẽ quay lại bước kiểm tra xe theo từng hạng mục. Ngược lại, nếu xác nhận toàn bộ các hạng mục đều đã đạt 
+P0280 [Normal (Web)] 2.3.3.6 Mô hình hoá quy trình nghiệp vụ Kiểm định xe
+P0281 [Normal (Web)] a. Bằng văn bản
+P0282 [Normal] Bảng 2.8: Đặc tả use case nghiệp vụ kiểm định xe
+P0284 [Normal] b. Bằng sơ đồ hoạt động
+P0286 [Normal] Hình 2. : Sơ đồ hoạt động Kiểm định xe
+P0287 [Normal] c. Bằng sơ đồ tuần tự
+P0290 [Normal] Hình 2. : Sơ đồ tuần tự Kiểm định xe
+P0291 [Normal (Web)] 2.3.3.7 Mô tả quy trình nghiệp vụ Quản lý kho xe và phụ kiện
+P0292 [Normal (Web)] Trong hoạt động vận hành kho bãi, nghiệp vụ “Quản lý kho xe và phụ kiện” được thực hiện nhằm mục tiêu đảm bảo thủ kho kiểm soát chặt chẽ, ghi chép chính xác và lưu trữ đầy đủ thông tin hồ sơ của các xe và phụ kiện ra/vào kho, qua đó duy trì số liệu tồn kho trên giấy tờ luôn khớp với tình trạng thực 
+P0293 [Normal (Web)] Quá trình được bắt đầu khi thủ kho tiếp nhận các chứng từ, giấy tờ như phiếu yêu cầu nhập, phiếu xuất, hay biên bản đề nghị điều chỉnh từ các bộ phận khác gửi đến. Sau khi tiếp nhận, thủ kho tiến hành phân loại yêu cầu (thêm xe/phụ kiện mới, sửa thông tin, hoặc xuất xe/phụ kiện) và bắt đầu kiểm tra 
+P0294 [Normal (Web)] Nếu mọi thông tin và chứng từ đều hợp lệ, thủ kho sẽ tiến hành ghi lại các chi tiết thay đổi và cập nhật trạng thái của xe hoặc phụ kiện. Tùy thuộc vào phân loại yêu cầu ban đầu, hệ thống xử lý sẽ có sự khác biệt: đối với yêu cầu thêm mới hoặc chỉnh sửa thông tin, thủ kho sẽ tiến hành cập nhật và ch
+P0295 [Normal] 2.3.3.8. Mô hình hoá quy trình nghiệp vụ quản lí kho xe
+P0296 [Normal] a. Bằng văn bảng
+P0297 [Normal] Bảng 2.9: Đặc tả use case nghiệp vụ Quản lý kho xe và phụ kiện
+P0299 [Normal] b. Bằng sơ đồ hoạt động
+P0301 [Normal] Hình 2. : Sơ đồ hoạt động quản lý kho xe và phụ kiện
+P0302 [Normal] c. Bằng sơ đồ tuần tự
+P0304 [Normal] Hình 2. : Sơ đồ tuần tự quản lý kho xe và phụ kiện
+P0307 [Normal] 2.4 MÔ HÌNH HOÁ CHỨC NĂNG
+P0309 [Normal] 2.4.1. Mô tả sơ đồ use case hệ thống tổng quát
+P0310 [Normal (Web)] Khách hàng muốn xem thông tin xe và phụ kiện hoặc thực hiện đặt xe thì bắt buộc phải đăng nhập vào ứng dụng (app khách hàng). Nếu chưa có tài khoản, khách hàng cần tiến hành đăng ký tài khoản cá nhân. Sau khi đăng ký thành công, khách hàng sử dụng tài khoản vừa tạo để đăng nhập, từ đó có thể xem chi
+P0311 [Normal (Web)] Nhân viên truy cập vào hệ thống thông qua website nội bộ bằng tài khoản do Quản trị viên cấp. Sau khi đăng nhập, nhân viên phụ trách các nghiệp vụ liên quan đến quản lý bán hàng và tạo hợp đồng. Mỗi khi nhân viên khi thực hiện chức năng tạo hợp đồng, hệ thống sẽ kích hoạt quá trình kiểm soát truy cậ
+P0312 [Normal (Web)] Nhân viên kỹ thuật xử lý các tác vụ chuyên môn về chất lượng sản phẩm. Nhiệm vụ chính của họ trên phần mềm là lập phiếu kiểm định xe trước khi bàn giao và cập nhật kết quả kiểm định, giúp hệ thống và các bộ phận liên quan nắm bắt được tình trạng kỹ thuật của xe.
+P0313 [Normal (Web)] Giám đốc có quyền trực tiếp sửa hợp đồng, hủy hợp đồng và xem nhật ký kiểm toán, toàn bộ các thao tác bảo mật này đều phải đi qua cơ chế kiểm soát truy cập MAC.
+P0314 [Normal (Web)] Quản trị viên là người có quản lý hệ thống, tiến hành đăng nhập vào website quản trị viên để điều hành hệ thống. Quản trị viên chịu trách nhiệm quản lý danh mục xe, quản lý phụ kiện và quản lý tài khoản (bao gồm việc thêm, xóa, sửa hồ sơ nhân viên, khách hàng, cũng như thao tác mở khóa tài khoản khá
+P0315 [Normal (Web)] Hệ thống sẽ duy trì sự ổn định và an toàn cho toàn bộ phần mềm. Các chức năng của hệ thống bao gồm: thực hiện sao lưu dữ liệu dựa trên lịch đã được cấu hình, liên tục giám sát và phát cảnh báo quá tải để phòng ngừa rủi ro sập máy chủ, đồng thời thường xuyên kiểm tra phiên hết hạn để tự động đăng xuấ
+P0317 [Normal (Web)] 2.4.2. Sơ đồ use-case chức năng hệ thống
+P0319 [Normal] Hình 2. Sơ đồ use case hệ thống
+P0320 [Normal] 2.4.3. Đặc tả Use Case hệ thống
+P0321 [Normal] a. Use case hệ thống Khách hàng
+P0322 [Normal] Bảng 2.16: Use case đăng ký tài khoản
+P0325 [Normal] Bảng 2.17: Use case Đăng nhập app khách hàng
+P0328 [Normal] Bảng 2.19 : Use case Xem xe và phụ kiện
+P0330 [Normal] Bảng 2. : Use case Đặt xe
+P0332 [Normal] b. Use case hệ thống Nhân viên
+P0333 [Normal] Bảng 2.21 : Use case Đăng nhập website nhân viên
+P0335 [Normal] Bảng 2.22 : Use case quản lý bán hàng
+P0337 [Normal] Bảng 2.23 : Use case Tạo hợp đồng
+P0340 [Normal] Bảng 2.25 : Use case Lập phiếu kiểm định
+P0342 [Normal] Bảng 2.26 : Use case Cập nhật kết quả kiểm định
+P0345 [Normal] c. Use case hệ thống quản trị viên
+P0346 [Normal] Bảng 2.27 : Use case đăng nhập website quản trị viên
+P0348 [Normal] Bảng 2.28 : Use case Mở khóa tài khoản khách hàng
+P0351 [Normal] Bảng 2.30 : Use case Hủy hợp đồng
+P0353 [Normal] Bảng 2.31 : Use case Kiểm soát truy cập MAC
+P0356 [Normal] Bảng 2.32 : Use case Quản lý nhân viên
+P0358 [Normal] Bảng 2.33 : Use case Quản lý xe
+P0361 [Normal] Bảng 2.34 : Use case Quản lý phụ kiện
+P0363 [Normal] Bảng 2.35 : Use case Cấu hình lịch sao lưu
+P0365 [Normal] Bảng 2.36 : Use case Phục hồi dữ liệu
+P0368 [Normal] d. Use case hệ thống dùng chung
+P0369 [Normal] Bảng 2.33 : Use case Đăng xuất
+P0388 [Normal] 2.5. SƠ ĐỒ LỚP MỨC PHÂN TÍCH
+P0389 [Normal] 2.5.1. Mô tả sơ đồ lớp mức phân tích
+P0390 [Normal] Sơ đồ lớp mức phân tích mô tả các đối tượng chính và mối quan hệ trong hệ thống quản lý mua bán ô tô, làm cơ sở xây dựng sơ đồ lớp thiết kế và cơ sở dữ liệu. Các lớp được chia thành bốn nhóm:
+P0391 [List Paragraph] Người dùng và xác thực: Gồm TaiKhoan, KhachHang, NhanVien, ThietBi, PhienDangNhap và ThongBao, phục vụ quản lý người dùng, xác thực, giới hạn thiết bị đăng nhập, khóa tài khoản và kết thúc phiên khi quá thời gian nhàn rỗi.
+P0392 [List Paragraph] Nghiệp vụ mua bán ô tô: Gồm Xe, PhuKien, DonHang, HopDong, ThanhToan và PhieuKiemDinh. Khách hàng đặt mua xe, phụ kiện; đơn hàng được xác nhận để lập hợp đồng, ghi nhận thanh toán và kiểm định xe trước khi bàn giao. Xe và PhuKien đồng thời hỗ trợ quản lý kho và tình trạng hàng hóa.
+P0393 [List Paragraph] Bảo mật và kiểm toán: Gồm MucDoMat, NhatKyKiemToan và DungLuongLuuTru, hỗ trợ phân quyền theo mô hình MAC, ghi nhận các thao tác trên hợp đồng và kiểm soát hạn mức lưu trữ của khách hàng.
+P0394 [List Paragraph] Sao lưu và giám sát: Gồm CauHinhSaoLuu, BanSaoLuu, GiamSatQuaTai và CanhBaoQuaTai, phục vụ sao lưu tự động, phục hồi dữ liệu, theo dõi tài nguyên và cảnh báo khi máy chủ quá tải.
+P0396 [Normal] 2.5.1. Sơ đồ lớp mức phân tích
+P0398 [Normal] Hình 2. : Sơ đồ lớp mức phân tích
+P0399 [Normal] CHƯƠNG 3. THIẾT KẾ HỆ THỐNG
+P0400 [Normal (Web)] 3.1. GIỚI THIỆU
+P0401 [Normal] Giai đoạn thiết kế nhằm đưa ra các quyết định về cài đặt hệ thống, để sao cho hệ thống thỏa mãn các yêu cầu mà giai đoạn phân tích đã đưa ra, đảm bảo phù hợp với nhu cầu thực tế. Nhóm đã thiết kế hệ thống dựa trên giai đoạn phân tích hệ thống bao gồm: thiết kế CSDL, sơ đồ lớp ở mức thiết kế, thiết k
+P0403 [Normal] 3.2. SƠ ĐỒ LỚP Ở MỨC THIẾT KẾ
+P0405 [Normal] Hình : Sơ đồ lớp mức thiết kế
+P0406 [Normal] 3.3. THIẾT KẾ CHỨC NĂNG HỆ THỐNG
+P0407 [Normal] 3.3.1. Mô hình dữ liệu quan hệ
+P0409 [Caption] Hình 3: Sơ đồ ERD
+P0410 [Normal] 3.3.2. Đặc tả cơ sở dữ liệu
+P0411 [Normal] Cơ sở dữ liệu của hệ thống quản lý đại lý ô tô được xây dựng trên PostgreSQL, gồm 20 bảng. Các bảng quản lý tài khoản, khách hàng, nhân viên, xe, đơn hàng, hợp đồng, kiểm định, thanh toán, bảo mật, sao lưu, giám sát và thông báo. Chi tiết thuộc tính của từng bảng được trình bày dưới đây.
+P0413 [Heading 2] 3.3.2.1.  Bảng SECURITY_LEVELS
+P0414 [Normal] Lưu danh mục cấp độ bảo mật dùng để phân quyền truy cập dữ liệu.
+P0416 [Heading 2] 3.3.2.2. Bảng USERS
+P0417 [Normal] Quản lý tài khoản, xác thực, vai trò, trạng thái và thông tin bảo mật của người dùng.
+P0419 [Heading 2] 3.3.2.3 Bảng EMPLOYEES
+P0420 [Normal] Lưu hồ sơ nhân viên và liên kết mỗi nhân viên với một tài khoản người dùng.
+P0422 [Heading 2] 3.3.2.4. Bảng USER_SESSIONS
+P0423 [Normal] Theo dõi phiên đăng nhập, thiết bị và vòng đời refresh token của người dùng.
+P0425 [Heading 2] 3.3.2.5. Bảng CUSTOMERS
+P0426 [Normal] Lưu hồ sơ khách hàng, thông tin liên hệ và dữ liệu cá nhân đã mã hóa.
+P0428 [Heading 2] 3.3.2.6. Bảng CUSTOMER_STORAGE
+P0429 [Normal] Quản lý hạn mức và dung lượng lưu trữ đã sử dụng của từng khách hàng.
+P0431 [Heading 2] 3.3.2.7. Bảng VEHICLES
+P0432 [Normal] Lưu thông tin xe, giá bán, trạng thái kinh doanh và danh sách hình ảnh.
+P0434 [Heading 2] 3.3.2.8. Bảng ACCESSORIES
+P0435 [Normal] Quản lý danh mục phụ kiện, số lượng tồn kho, giá và hình ảnh.
+P0437 [Heading 2] 3.3.2.9. Bảng ORDERS
+P0438 [Normal] Lưu đơn đặt mua xe của khách hàng và trạng thái xử lý đơn hàng.
+P0440 [Heading 2] 3.3.2.10. Bảng CONTRACTS
+P0441 [Normal] Quản lý hợp đồng phát sinh từ đơn hàng, quá trình phê duyệt và ký kết.
+P0443 [Heading 2] 3.3.2.11. Bảng PAYMENTS
+P0444 [Normal] Ghi nhận các khoản thanh toán liên quan đến hợp đồng mua xe.
+P0446 [Heading 2] 3.3.2.12. Bảng INSPECTIONS
+P0447 [Normal] Quản lý phiếu kiểm định xe gắn với đơn hàng và hợp đồng.
+P0449 [Heading 2] 3.3.2.13. Bảng INSPECTION_IMAGES
+P0450 [Normal] Lưu hình ảnh minh chứng của từng phiếu kiểm định và thông tin tệp trên dịch vụ lưu trữ.
+P0452 [Heading 2] 3.3.2.14. Bảng AUDIT_LOGS
+P0453 [Normal] Ghi nhật ký thao tác, dữ liệu trước và sau thay đổi nhằm phục vụ kiểm toán.
+P0455 [Heading 2] 3.3.2.15. Bảng BACKUP_RECORDS
+P0456 [Normal] Quản lý tệp sao lưu, vị trí lưu, trạng thái và người khởi tạo.
+P0458 [Heading 2] 3.3.2.16. Bảng BACKUP_HISTORY
+P0459 [Normal] Lưu lịch sử thực hiện và kết quả của các tác vụ sao lưu.
+P0461 [Heading 2] 3.3.2.17. Bảng BACKUP_SETTING
+P0462 [Normal] Lưu cấu hình sao lưu tự động của hệ thống, bao gồm trạng thái bật/tắt sao lưu, thời gian thực hiện, số ngày lưu giữ bản sao và thời điểm cập nhật cấu hình.
+P0464 [Heading 2] 3.3.2.18. Bảng MONITORING_ALERT_CONFIGS
+P0465 [Normal] Lưu các ngưỡng cảnh báo tài nguyên và hiệu năng của hệ thống.
+P0467 [Heading 2] 3.3.2.19. Bảng MONITORING_ALERTS
+P0468 [Normal] Lưu các cảnh báo được tạo khi chỉ số giám sát vượt ngưỡng cấu hình.
+P0470 [Heading 2] 3.3.2.20. Bảng NOTIFICATIONS
+P0471 [Normal] Lưu thông báo gửi đến người dùng và trạng thái đã đọc.
+P0474 [Normal] 3.3.3. Thiết kế cơ chế kiểm soát truy cập MAC
+P0475 [Normal] Cơ chế MAC được thực hiện tại Backend trước khi trả dữ liệu hợp đồng cho giao diện. Khi nhận yêu cầu, hệ thống xác thực access token và phiên đăng nhập để xác định người dùng. Backend đọc nhãn bảo mật hiện tại của người dùng và nhãn của hợp đồng từ PostgreSQL, sau đó so sánh thứ hạng của hai nhãn.
+P0476 [Normal] Nếu rank người dùng nhỏ hơn rank hợp đồng, yêu cầu bị từ chối với HTTP 403. Nếu người dùng là khách hàng, Backend kiểm tra thêm quan hệ sở hữu hợp đồng và trạng thái hợp đồng. Hợp đồng không thuộc khách hàng hoặc chưa ở trạng thái được công bố sẽ không được trả về cho API khách hàng. Nhãn được đọc t
+P0477 [Normal] Khi tạo hợp đồng hoặc thay đổi nhãn hợp đồng, Backend kiểm tra nhãn đích có tồn tại và không vượt quá cấp độ bảo mật của người thực hiện. Các hành động thay đổi hợp đồng và nhãn bảo mật được ghi vào audit log cùng thông tin người thực hiện, loại hành động, dữ liệu trước và sau khi cập nhật.
+P0478 [Normal] Quy trình kiểm tra có thể biểu diễn như sau:
+P0479 [Normal] -Yêu cầu API
+P0480 [Normal] → Xác thực access token và phiên
+P0481 [Normal] → Đọc nhãn người dùng từ PostgreSQL
+P0482 [Normal] → Đọc nhãn hợp đồng
+P0483 [Normal] → So sánh rank
+P0484 [Normal] → Kiểm tra vai trò, quyền sở hữu và trạng thái
+P0485 [Normal] → Trả dữ liệu hoặc từ chối yêu cầu
+P0493 [Normal (Web)] 3.4. THIẾT KẾ HỆ THỐNG
+P0494 [Normal] 3.4.1. Giao diện khách hàng (mobile)
+P0495 [Normal] 3.4.1.1. Giao diện đăng nhập và đăng kí:
+P0497 [Normal] Hình 3. : Giao diện đăng ký
+P0499 [Normal] a. Ý nghĩa màn hình:
+P0500 [Normal] Màn hình Đăng ký cho phép người dùng tạo tài khoản mới để truy cập các tính năng của ứng dụng mua bán ô tô. Màn hình cung cấp các trường thông tin cơ bản như họ và tên, email, số điện thoại, mật khẩu.
+P0501 [Normal] b. Ý nghĩa các control:
+P0502 [List Paragraph] Thông tin đăng ký
+P0503 [List Paragraph] Nút Đăng ký: Sau khi điền đầy đủ thông tin, người dùng nhấn nút để hoàn tất quá trình đăng ký. Nút này sẽ kích hoạt quá trình tạo tài khoản và chuyển người dùng đến trang tiếp theo.
+P0504 [List Paragraph] Liên kết “Đăng nhập”: Dành cho người dùng đã có tài khoản, cho phép họ chuyển đến màn hình đăng nhập mà không cần phải tạo tài khoản mới.
+P0506 [Normal] 3.4.1.2. Giao diện trang đăng nhập
+P0508 [Normal] Hình 3. : Giao diện đăng nhập
+P0512 [Normal] a. Ý nghĩa màn hình:
+P0513 [Normal] Màn hình Đăng ký tài khoản cho phép khách hàng tạo một tài khoản mới để sử dụng các tính năng của ứng dụng mua bán ô tô, như xem lịch sử đơn hàng, lưu thông tin cá nhân.
+P0514 [Normal] Người dùng sau khi nhập đầy đủ thông tin sẽ được hệ thống gửi email xác thực thông qua hệ thống trước khi tài khoản được kích hoạt.
+P0515 [Normal] b. Ý nghĩa các control:
+P0516 [List Paragraph] Thông tin đăng nhập:
+P0517 [Normal] Email: Trường nhập email đã đăng ký trước đó, là phương thức chính để người dùng nhận thông báo và đăng nhập vào tài khoản.
+P0518 [Normal] Mật khẩu: Trường nhập mật khẩu, yêu cầu bảo mật cao để bảo vệ tài khoản người dùng.
+P0519 [List Paragraph] Nút Đăng nhập: Nút cho phép người dùng xác nhận thông tin đăng nhập và truy cập vào tài khoản của mình.
+P0520 [List Paragraph] Đăng ký tài khoản mới: Liên kết chuyển hướng người dùng đến màn hình đăng ký tài khoản nếu chưa có tài khoản.
+P0522 [Normal] 3.4.1.3. Giao diện trrang chủ
+P0524 [Normal] Hình 3. : Giao diện trang chủ
+P0526 [Normal] a. Ý nghĩa màn hình:
+P0527 [Normal] Màn hình này giúp khách hàng xem toàn bộ xe của trung tâm ô tô, tìm kiếm xe và phụ kiện, xem các xe nổi bật và truy cập nhanh vào đơn hàng hoặc các chức năng khác của ứng dụng. Đây là màn hình chính để người dùng bắt đầu trải nghiệm và chọn các xe muốn đặt mua.
+P0528 [Normal] b. Ý nghĩa các control:
+P0529 [List Paragraph] Thanh tìm kiếm: Cho phép người dùng nhập tên xe hoặc phụ kiện để tìm nhanh trong danh sách các xe và phụ kiện.
+P0530 [List Paragraph] Khu vực “Xe nổi bật”:
+P0531 [List Paragraph] Hiển thị các xe nổi bật / bán chạy nhất của trung tâm.
+P0532 [List Paragraph] Danh mục:  Chứa các mục xe, phụ kiện, …, khi click vào mục nào thì sẽ được điều hướng đến màn hình tương ứng
+P0533 [List Paragraph] Navigation Bar (thanh menu dưới):
+P0534 [List Paragraph] Trang chủ: Quay về màn hình trang chủ.
+P0535 [List Paragraph] Đơn hàng: Xem các đơn hàng đã đặt.
+P0536 [List Paragraph] Hợp đồng: Xem các hợp đồng.
+P0537 [List Paragraph] Thông báo: Xem các thông báo khi nhân viên thực hiện một thao tác liên quan đến đơn hàng và hợp đồng của mình.
+P0538 [List Paragraph] Tài khoản: Xem thông tin và cài đặt
+P0540 [Normal] 3.4.1.4. Giao diện chi tiết xe
+P0542 [Normal] Hình 3. : Giao diện chi tiết xe
+P0543 [Normal] a. Ý nghĩa màn hình:
+P0544 [Normal] Màn hình Chi tiết xe cho phép khách hàng xem thông tin đầy đủ về một chiếc xe trước khi đặt hàng.
+P0545 [Normal] Người dùng có thể xem hình ảnh, hãng xe, dòng xe, năm sản xuất và màu sác tùy theo sở thích.
+P0546 [Normal] b. Ý nghĩa các control:
+P0547 [List Paragraph] Thông tin xe:
+P0548 [List Paragraph] Hình ảnh xe: hiển thị ở đầu trang nhằm tạo ấn tượng và giúp khách hàng hình dung rõ hơn về xe.
+P0549 [List Paragraph] Giá cơ bản: Giá mặc định của xe trước khi thêm các điều khoản giảm giá.
+P0550 [List Paragraph] Thông tin xe: Hiện thị một số thông tin cơ bản của xe.
+P0551 [List Paragraph] Mô tả xe: Đoạn mô tả ngắn gọn, cung cấp thông tin hiệu năng, các thành phần và đặc điểm nổi bật của xe.
+P0552 [List Paragraph] Điều hướng và thao tác:
+P0553 [List Paragraph] Nút quay lại: cho phép người dùng trở về màn hình trang chủ hoặc danh sách xe trước đó.
+P0554 [List Paragraph] Nút “Đặt hàng”: Sau khi người dùng đọc kỹ thông tin, nút này dùng để đặt trước xe để nhân viên tiến hành xác nhận và lập hợp đồng.
+P0556 [Normal] 3.4.1.5. Giao diện đơn hàng
+P0558 [Normal] Hình 3. : Giao diện đơn hàng
+P0559 [Normal] a. Ý nghĩa màn hình:
+P0560 [Normal] Màn hình đơn hàng cho phép người dùng xem lại toàn bộ các đơn hàng đã đặt trước đó, bao gồm thông tin về xe đã đặt, giá bán, thời gian đặt hàng, trạng thái của đơn hàng.
+P0561 [Normal] b. Ý nghĩa các control:
+P0562 [List Paragraph] Danh sách đơn hàng:
+P0563 [List Paragraph] Ảnh xe: Giúp người dùng nhận diện xe đã đặt ngay lập tức.
+P0564 [List Paragraph] Tên xe: Tên xe đã đặt.
+P0565 [List Paragraph] Giá bán: Giá cơ bản của xe.
+P0566 [List Paragraph] Ngày đặt hàng: Hiển thị thời gian khách đặt xe.
+P0567 [List Paragraph] Trạng thái: Hiển thị trạng thái hiện tại của đơn hàng.
+P0568 [List Paragraph] Điều hướng:
+P0569 [List Paragraph] Nút tiến tới: Cho phép khách hàng điều hướng tới màn hình kiểm định xe.
+P0573 [Normal] 3.4.1.6. Giao diện chi tiết hợp đồng
+P0575 [Normal] Hình 3. : Giao diện chi tiết hợp đồng
+P0577 [Normal] a. Ý nghĩa màn hình:
+P0578 [Normal] Màn hình chi tiết hợp đồng cho phép người dùng xem các thông tin cơ bản của hợp đồng bao gồm: hình ảnh xe, tên xe, giá bán, thông tin cá nhân và điều khoản.
+P0579 [Normal] b. Ý nghĩa các control:
+P0580 [List Paragraph] Thông tin hợp đồng:
+P0581 [List Paragraph] Ảnh xe: Giúp người dùng nhận diện xe đã đặt ngay lập tức.
+P0582 [List Paragraph] Tên xe: Tên xe đã đặt.
+P0583 [List Paragraph] Giá bán: Giá cơ bản của xe.
+P0584 [List Paragraph] Ngày tạo hợp đồng: Hiển thị thời gian hợp đồng được tạo.
+P0585 [List Paragraph] Trạng thái: Hiển thị trạng thái hiện tại của hợp đồng.
+P0586 [List Paragraph] Nút xác nhận hợp đồng:
+P0587 [List Paragraph] Khách hàng xác nhận hợp đồng bản nháp để nhân viên tiến hành lập hợp đồng có hiệu lực pháp lý.
+P0589 [Normal] 3.4.1.7. Giao diện trang cá nhân
+P0592 [Normal] Hình 3. : Giao diện trang tài khoản
+P0593 [Normal] a. Ý nghĩa màn hình:
+P0594 [Normal] Màn hình Hồ sơ khách hàng cho phép người dùng xem và cập nhật các thông tin cá nhân.
+P0595 [Normal] Màn hình cung cấp các chức năng chỉnh sửa thông tin và xem lịch sử mua hàng, hỗ trợ người dùng quản lý tài khoản dễ dàng hơn.
+P0597 [Normal] b. Ý nghĩa các control:
+P0598 [List Paragraph] Thông tin cá nhân:
+P0599 [List Paragraph] Ảnh đại diện và “Đổi ảnh đại diện”: Cho phép người dùng thay đổi hình đại diện bằng cách chọn ảnh mới từ thiết bị.
+P0600 [List Paragraph] Các trường hiển thị thông tin của khách hàng
+P0601 [List Paragraph] Các nút chức năng:
+P0602 [List Paragraph] Nút “Lưu thay đổi”: Ghi lại các cập nhật thông tin cá nhân và lưu lên hệ thống.
+P0603 [List Paragraph] Nút “Đổi mật khẩu”: Cập nhập mật khẩu mới của khách hàng lên hệ thống.
+P0604 [List Paragraph] Nút “Đăng xuất”: Đăng xuất ra khỏi ứng dụng và quay lại màn hình đăng nhập.
+P0606 [Normal] 3.4.2. Giao diện quản trị viên (web)
+P0607 [Normal] 3.4.2.1. Giao diện đăng nhập trang admin
+P0609 [Normal] Hình 3. : Giao diện đăng nhập Admin
+P0610 [Normal] Mô tả:
+P0611 [Normal] Giao diện đăng nhập của hệ thống AUTO CAR được dùng để xác thực người dùng trước khi truy cập vào hệ thống. Màn hình giúp đảm bảo tính bảo mật, chỉ cho phép những tài khoản hợp lệ như quản lý, nhân viên đăng nhập và sử dụng các chức năng quản lý như quản lý xe, quản lý phụ kiện, quản lý đơn hàng, th
+P0612 [Normal] 3.4.2.2. Giao diện trang chủ
+P0614 [Normal] Hình 3. : Giao diện trang chủ
+P0615 [Normal] a. Ý nghĩa màn hình:
+P0616 [Normal] Giao diện Trang chủ là giao diện tổng quan của hệ thống quản lý AUTO CAR, giúp quản trị viên theo dõi tình trạng hoạt động của trung tâm theo thời gian thực. Màn hình cung cấp các thông tin nhanh như doanh thu, số lượng đơn hàng, số lượng hợp đồng, doanh thu, các đơn hàng mới nhất và các thống kê qu
+P0617 [Normal] b. Ý nghĩa control:
+P0618 [List Paragraph] Sidebar (Thanh điều hướng bên trái)
+P0619 [List Paragraph] Hiển thị danh sách các mục chức năng: Trang chủ, Xe trong kho, Phụ kiện, Đơn hàng, Hợp đồng, Kiểm định xe, Khách hàng, Quản lý nhân viên, Bảo mật, Thông tin cá nhân, Sao lưu và phục hồi.
+P0620 [List Paragraph] Giúp quản trị viên dễ dàng chuyển sang các phần khác của hệ thống.
+P0621 [List Paragraph] Header (Thanh trên cùng):
+P0622 [List Paragraph] Thanh tìm kiếm: Tìm nhanh xe, phụ kiện, khách hàng, đơn hàng,…
+P0623 [List Paragraph] Icon chuyển giao diện: Chuyển đổi qua lại hai giao diện sáng và tối.
+P0624 [List Paragraph] Avatar
+P0625 [List Paragraph] Tên người dùng: Thể hiện vai trò (Admin/Manager) và truy cập menu cá nhân.
+P0626 [List Paragraph] Thẻ thống kê (Statistic Cards)
+P0627 [List Paragraph] Tổng xe trong kho
+P0628 [List Paragraph] Tổng số lượng đơn hàng
+P0629 [List Paragraph] Tổng số lượng hợp đồng
+P0630 [List Paragraph] Tổng doanh thu
+P0631 [List Paragraph] Biểu đồ thống kê doanh thu
+P0632 [List Paragraph] Cho phép xem doanh thu theo tháng / năm.
+P0633 [List Paragraph] Cho phép xem trạng thái đơn hàng.
+P0634 [Normal] 3.4.2.3. Quản lí xe
+P0636 [Normal] Hình 3. : Giao diện trang quản lý xe
+P0637 [Normal] a. Ý nghĩa màn hình:
+P0638 [Normal] Giao diện Quản lý xe là nơi hiển thị toàn bộ danh sách các xe trong trung tâm ô tô. Giao diện giúp quản trị viên dễ dàng theo dõi, thêm mới, chỉnh sửa, cập nhật trạng thái và xóa xe khỏi hệ thống. Đây là khu vực quan trọng để duy trì danh sách, đảm bảo xe được quản lý đồng bộ theo tình hình kinh doa
+P0639 [Normal] b. Ý nghĩa control:
+P0640 [List Paragraph] Sidebar (Thanh điều hướng bên trái)
+P0641 [List Paragraph] Cho phép chuyển sang các mục chức năng khác: Trang chủ, Quản lý nhân viên, Phụ kiện, Đơn hàng, Hợp đồng,…
+P0642 [List Paragraph] Nổi bật mục “Xe” để thể hiện người dùng đang ở trang quản lý xe.
+P0643 [List Paragraph] Thanh công cụ quản lý xe (Action bar)
+P0644 [List Paragraph] Thêm xe: Mở form để tạo xe mới (số VIN, hãng xe, mẫu xe, năm sản xuất, màu sắc, giá bán, trạng thái, mô tả, hình ảnh xe).
+P0645 [List Paragraph] Bộ lọc trạng thái (Filter)
+P0646 [List Paragraph] Cho phép lọc theo: Tất cả / Có sẵn / Ngừng bán,…
+P0647 [List Paragraph] Giúp quản trị viên dễ kiểm soát các xe đang kinh doanh.
+P0648 [Normal] 3.4.2.4. Quản lí phụ kiện
+P0650 [Normal] Hình 3. : Giao diện quản lý phụ kiện
+P0651 [Normal] a. Ý nghĩa màn hình:
+P0652 [Normal] Giao diện Quản lý phụ kiện là nơi hiển thị toàn bộ danh sách các phụ kiện trong trung tâm ô tô. Giao diện giúp quản trị viên dễ dàng theo dõi, thêm mới, chỉnh sửa, cập nhật trạng thái và xóa phụ kiện khỏi hệ thống. Đây là khu vực quan trọng để duy trì danh sách các phụ kiện, đảm bảo phụ kiện được qu
+P0653 [Normal] b. Ý nghĩa control:
+P0654 [List Paragraph] Sidebar (Thanh điều hướng bên trái)
+P0655 [List Paragraph] Cho phép chuyển sang các mục chức năng khác: Trang chủ, Quản lý nhân viên, Xe, Đơn hàng, Hợp đồng,…
+P0656 [List Paragraph] Nổi bật mục “Phụ kiện” để thể hiện người dùng đang ở trang quản lý phụ kiện.
+P0657 [List Paragraph] Thanh công cụ quản lý phụ kiện(Action bar)
+P0658 [List Paragraph] Thêm phụ kiện: Mở form để thêm phụ kiện mới (Mã phụ kiện, tên phụ kiện, giá bán, số lượng tồn, trạng thái, hình ảnh phụ kiện).
+P0659 [List Paragraph] Bộ lọc trạng thái (Filter)
+P0660 [List Paragraph] Cho phép lọc theo: Tất cả / Đang kinh doanh / Ngừng kinh doanh, Hết hàng
+P0661 [List Paragraph] Giúp quản trị viên dễ kiểm soát các phụ kiện đang kinh doanh.
+P0663 [Normal] 3.4.2.5. Quản lý đơn đặt hàng
+P0665 [Normal] Hình 3. : Giao diện quản lý đơn đặt hàng
+P0666 [Normal] a. Ý nghĩa màn hình:
+P0667 [Normal] Giao diện Quản lý đơn hàng là nơi hiển thị toàn bộ danh sách các đơn đặt xe của khách hàng trên hệ thống. Giao diện giúp nhân viên và quản trị viên dễ dàng theo dõi, tìm kiếm, thực hiện các thao tác xử lý đơn hàng bao gồm: xác nhận, hủy và hoàn tất,… Đây là khu vực quan trọng để kiểm soát tiến độ gi
+P0668 [Normal] b. Ý nghĩa control:
+P0669 [List Paragraph] Bộ lọc trạng thái (Filter)
+P0670 [List Paragraph] Lọc theo: Tất cả / Đang chờ / Đã xác nhận / Hoàn tất / Đã huỷ.
+P0671 [List Paragraph] Giúp quản trị viên nhanh chóng xem nhóm đơn hàng đã xác nhận.
+P0672 [List Paragraph] Bảng danh sách đơn hàng:
+P0673 [List Paragraph] Mã đơn: Mã đơn hàng.
+P0674 [List Paragraph] Khách hàng: Tên khách hàng đặt đơn hàng này
+P0675 [List Paragraph] Xe đặt: Tên xe đã đặt hàng.
+P0676 [List Paragraph] Trạng thái:
+P0677 [List Paragraph] Đã xác nhận: Xác nhận đơn hàng để qua bước kế tiếp
+P0678 [List Paragraph] Đang chờ: Chờ đợi khách hàng tiếp tục đặt hàng
+P0679 [List Paragraph] Thao tác:
+P0680 [List Paragraph] Hoàn tất: Nếu khách hàng đã xác nhận tiếp tục thì hoàn tất để qua bước lập hợp đồng
+P0681 [List Paragraph] Xác nhận: Xác nhận để tiếp tục
+P0682 [List Paragraph] Huỷ: Huỷ hợp đồng.
+P0683 [Normal] 3.4.2.6. Hợp đồng
+P0685 [Normal] Hình 3. : Giao diện quản lý hợp đồng
+P0687 [Normal] a. Ý nghĩa màn hình:
+Màn hình Quản lý hợp đồng dùng để theo dõi và quản lý các hợp đồng mua bán xe, bao gồm thông tin khách hàng, xe, giá trị hợp đồng, số tiền đã thanh toán, nhãn bảo mật và trạng thái hợp đồng.
+P0688 [Normal] b. Ý nghĩa các control:
+P0689 [Normal] Thanh tìm kiếm: Tìm nhanh hợp đồng.
+P0690 [Normal] Bộ lọc trạng thái: Lọc hợp đồng theo trạng thái.
+P0691 [Normal] Nút “Tạo hợp đồng”: Tạo hợp đồng mua bán mới.
+P0692 [Normal] Bảng hợp đồng: Hiển thị mã hợp đồng, khách hàng/xe, ngày tạo, tổng tiền, tiền đã thanh toán, nhãn MAC và trạng thái.
+P0693 [Normal] Nút xem: Xem chi tiết hợp đồng.
+P0694 [Normal] Nút “Thanh toán”: Ghi nhận thông tin thanh toán của hợp đồng.
+P0696 [Normal] 3.4.2.7. Kiểm định xe
+P0698 [Normal] Hình 3. : Giao diện kiểm định xe
+P0699 [Normal] a. Ý nghĩa màn hình:
+Màn hình Kiểm định xe dùng để quản lý các phiếu kiểm định, theo dõi kết quả kiểm tra xe trước khi bàn giao cho khách hàng.
+P0700 [Normal] b. Ý nghĩa các control:
+P0701 [Normal] Thanh tìm kiếm: Tìm phiếu kiểm định.
+P0702 [Normal] Bộ lọc: Lọc các phiếu theo kết quả hoặc trạng thái.
+P0703 [Normal] Nút “Thêm kiểm định”: Tạo phiếu kiểm định mới.
+P0704 [Normal] Bảng kiểm định: Hiển thị mã kiểm định, xe, đơn hàng, người kiểm định, ngày kiểm định và kết quả.
+P0705 [Normal] Nút “Xem chi tiết”: Xem đầy đủ các hạng mục và kết quả kiểm định.
+P0706 [Normal] 3.4.2.8. Quản lý khách hàng
+P0708 [Normal] Hình 3. : Giao diện quản lý khách hàng
+P0709 [Normal] a. Ý nghĩa màn hình:
+Màn hình Quản lý khách hàng giúp quản trị viên theo dõi thông tin và trạng thái tài khoản của các khách hàng trong hệ thống.
+P0710 [Normal] b. Ý nghĩa các control:
+P0711 [Normal] Thanh tìm kiếm: Tìm khách hàng theo thông tin liên quan.
+P0712 [Normal] Bộ lọc: Lọc khách hàng theo trạng thái tài khoản.
+P0713 [Normal] Bảng khách hàng: Hiển thị mã khách hàng, họ tên, số điện thoại, email, địa chỉ, ngày tạo, trạng thái tài khoản và số lần đăng nhập sai.
+P0714 [Normal] Phân trang: Chuyển giữa các trang danh sách khách hàng.
+P0716 [Normal] 3.4.2.9. Quản lí nhân viên
+P0718 [Normal] Hình 3. : Giao diện quản lý nhân viên
+P0719 [Normal] a. Ý nghĩa màn hình:
+Màn hình Quản lý nhân viên dùng để quản lý tài khoản, thông tin làm việc, trạng thái và mức độ bảo mật của từng nhân viên.
+P0720 [Normal] b. Ý nghĩa các control:
+P0721 [Normal] Thanh tìm kiếm: Tìm kiếm nhân viên.
+P0722 [Normal] Bộ lọc: Lọc nhân viên theo trạng thái hoặc nhóm.
+P0723 [Normal] Nút “Thêm nhân viên”: Tạo tài khoản nhân viên mới.
+P0724 [Normal] Bảng nhân viên: Hiển thị mã nhân viên, họ tên, liên hệ, vị trí, phòng ban, nhãn MAC và trạng thái.
+P0725 [Normal] Các nút thao tác: Xem, chỉnh sửa hoặc xóa thông tin nhân viên.
+P0726 [Normal] 3.4.2.10. Bảo mật hệ thống
+P0727 [Normal] 3.4.2.10.1. Xem thiết bị đăng nhập
+P0729 [Normal] Hình 3. : Giao diện xem thiết bị đăng nhập
+P0730 [Normal] a. Ý nghĩa màn hình:
+Màn hình cho phép quản trị viên kiểm tra các phiên và thiết bị đã đăng nhập vào hệ thống, từ đó kiểm soát việc sử dụng tài khoản.
+P0731 [Normal] b. Ý nghĩa các control:
+P0732 [Normal] Tab chức năng: Chuyển giữa Thiết bị đăng nhập, Nhật ký hệ thống và Nhãn bảo mật.
+P0733 [Normal] Bảng phiên đăng nhập: Hiển thị phiên, thiết bị, loại thiết bị, IP, thời gian và trạng thái.
+P0734 [Normal] Nút “Đăng xuất”: Thu hồi phiên đang hoạt động trên thiết bị được chọn.
+P0736 [Normal] 3.4.2.10.2. Nhật kí hệ thống
+P0738 [Normal] Hình 3. : Giao diện nhật kí hệ thống
+P0739 [Normal] a. Ý nghĩa màn hình:
+Màn hình Nhật ký hệ thống dùng để theo dõi và truy vết các thao tác đã được thực hiện trong hệ thống.
+P0740 [Normal] b. Ý nghĩa các control:
+P0741 [Normal] Bảng nhật ký: Hiển thị thời gian, người dùng, hành động, đối tượng bị tác động, mã đối tượng và địa chỉ IP.
+P0742 [Normal] Tab chức năng: Cho phép chuyển nhanh sang quản lý thiết bị hoặc nhãn bảo mật.
+P0743 [Normal] Chức năng này phù hợp với yêu cầu của đề tài là ghi lại các thao tác để phục vụ kiểm toán và truy vết.
+P0744 [Normal] 3.4.2.10.3. Nhãn bảo mật
+P0746 [Normal] Hình 3. : Giao diện nhãn bảo mật
+P0747 [Normal] a. Ý nghĩa màn hình:
+Màn hình Nhãn bảo mật hiển thị các mức độ mật được sử dụng trong mô hình kiểm soát truy cập MAC của hệ thống.
+P0748 [Normal] b. Ý nghĩa các control:
+P0749 [Normal] PUBLIC: Mức bảo mật thấp nhất.
+P0750 [Normal] INTERNAL: Dữ liệu sử dụng trong nội bộ.
+P0751 [Normal] CONFIDENTIAL: Dữ liệu có tính bảo mật cao.
+P0752 [Normal] RESTRICTED: Mức bảo mật cao nhất, giới hạn quyền truy cập.
+P0753 [Normal] Tab chức năng: Chuyển giữa các chức năng bảo mật của hệ thống.
+P0754 [Normal] 3.4.2.11. Sao lưu phục hồi
+P0756 [Normal] Hình 3. : Giao diện sao lưu phục hồi
+P0757 [Normal] a. Ý nghĩa màn hình:
+Màn hình Sao lưu và phục hồi giúp quản trị viên cấu hình lịch sao lưu tự động, tạo bản sao lưu và phục hồi dữ liệu khi xảy ra sự cố. Đây cũng là một chức năng quản trị đã được xác định trong yêu cầu hệ thống.
+P0758 [Normal] b. Ý nghĩa các control:
+P0759 [Normal] Bật sao lưu hằng ngày: Kích hoạt hoặc tắt chế độ sao lưu tự động.
+P0760 [Normal] Giờ chạy: Thiết lập thời điểm hệ thống thực hiện sao lưu.
+P0761 [Normal] Số ngày lưu: Quy định thời gian lưu giữ bản sao.
+P0762 [Normal] Nút “Lưu lịch”: Lưu cấu hình sao lưu.
+P0763 [Normal] Nút “Sao lưu ngay”: Thực hiện sao lưu thủ công ngay lập tức.
+P0764 [Normal] Nút “Tải lại”: Cập nhật danh sách bản sao lưu.
+P0765 [Normal] Danh sách bản sao lưu: Hiển thị tên file, ngày tạo, dung lượng và trạng thái.
+P0766 [Normal] Nút “Phục hồi”: Khôi phục dữ liệu từ bản sao lưu đã chọn.
+P0767 [Normal] Lịch sử sao lưu: Hiển thị kết quả các lần sao lưu trước đó.
+P0768 [Normal] 3.4.2.12. Trang cá nhân
+P0770 [Normal] Hình 3. : Giao diện trang cá nhân
+P0771 [Normal] a. Ý nghĩa màn hình:
+Màn hình Trang cá nhân cho phép quản trị viên xem và cập nhật thông tin cá nhân, đồng thời thay đổi mật khẩu tài khoản.
+P0772 [Normal] b. Ý nghĩa các control:
+P0773 [Normal] Thông tin tài khoản: Hiển thị ảnh đại diện, họ tên, email và vai trò.
+P0774 [Normal] Các trường thông tin cá nhân: Họ tên, email, số điện thoại, địa chỉ và vai trò.
+P0775 [Normal] Nút “Lưu thay đổi”: Lưu thông tin cá nhân sau khi chỉnh sửa.
+P0776 [Normal] Mật khẩu hiện tại: Nhập mật khẩu đang sử dụng.
+P0777 [Normal] Mật khẩu mới: Nhập mật khẩu muốn thay đổi.
+P0778 [Normal] Xác nhận mật khẩu mới: Nhập lại mật khẩu để kiểm tra tính chính xác.
+P0779 [Normal] Nút “Đổi mật khẩu”: Xác nhận và cập nhật mật khẩu mới.
+P0782 [Normal] 3.4.2.13. Giám sát hệ thống
+P0785 [Normal] a. Ý nghĩa màn hình:
+P0786 [Normal] Màn hình Giám sát hệ thống cho phép quản trị viên và quản lý theo dõi tình trạng hoạt động của máy chủ theo thời gian thực, thiết lập ngưỡng cảnh báo và xem lại các cảnh báo quá tải đã phát sinh. Dữ liệu trên màn hình được làm mới mỗi 5 giây. Quản trị viên được thay đổi ngưỡng cảnh báo.
+P0787 [Normal] b. Ý nghĩa các control:
+P0788 [List Paragraph] Thông báo “Đang vượt ngưỡng”: liệt kê các chỉ số hiện đang vượt ngưỡng cấu hình cùng giá trị đo và giá trị ngưỡng.
+P0789 [List Paragraph] Thẻ CPU: phần trăm CPU máy chủ đang sử dụng, số nhân CPU và ngưỡng cảnh báo.
+P0790 [List Paragraph] Thẻ RAM: phần trăm bộ nhớ đang sử dụng và dung lượng đã dùng trên tổng dung lượng.
+P0791 [List Paragraph] Thẻ Tải CPU / nhân (1 phút): tải trung bình 1 phút của hệ điều hành chia cho số nhân CPU, kèm ngưỡng cảnh báo.
+P0792 [List Paragraph] Thẻ Độ trễ p95 (60s gần nhất): thời gian phản hồi mà 95% yêu cầu đạt được trong 60 giây gần nhất, kèm ngưỡng và số yêu cầu được tính.
+P0793 [List Paragraph] Thẻ Yêu cầu / giây: số yêu cầu HTTP máy chủ xử lý mỗi giây và số lỗi 5xx trong cửa sổ đo.
+P0794 [List Paragraph] Thẻ Phiên cơ sở dữ liệu đang mở: số phiên đăng nhập đang giữ kết nối cơ sở dữ liệu riêng trên tổng số tối đa (100), kèm ngưỡng cảnh báo.
+P0795 [List Paragraph] Thẻ Kết nối pool hệ thống: số kết nối đang dùng trên tối đa 10, số kết nối rảnh và số yêu cầu đang chờ.
+P0796 [List Paragraph] Thẻ Độ trễ trung bình (từ lúc khởi động): thời gian phản hồi trung bình và tổng số yêu cầu đã xử lý từ khi máy chủ khởi động.
+P0798 [Normal] 3.5. THIẾT KẾ VÀ MÔ PHỎNG HẠ TẦNG MẠNG
+P0799 [Normal] 3.5.1. Mô hình mạng
+P0800 [Normal] Mạng thử nghiệm được mô phỏng bằng Cisco Packet Tracer nhằm tách biệt các nhóm thiết bị và giới hạn lưu lượng truy cập đến máy chủ. Mô hình gồm một router, một switch, máy tính quản trị, máy tính nhân viên, máy tính khách hàng, máy chủ Backend và máy chủ cơ sở dữ liệu.
+P0801 [Normal] Router kết nối các VLAN bằng mô hình Router-on-a-Stick. Kết nối giữa router và switch sử dụng đường trunk IEEE 802.1Q. Các cổng nối tới máy tính và máy chủ được cấu hình ở chế độ access thuộc VLAN tương ứng.
+P0802 [Normal] Các thiết bị trong cùng VLAN liên lạc ở tầng mạng nội bộ. Khi cần liên lạc giữa các VLAN, lưu lượng đi qua router và chịu sự kiểm soát của ACL. Máy khách hàng được phép truy cập dịch vụ Web/API trên máy chủ Backend nhưng không được truy cập trực tiếp mạng quản trị, mạng nhân viên hoặc máy chủ Postgr
+P0803 [Normal] Bảng VLAN và IP:
+P0805 [Normal] ACL áp dụng cho VLAN khách hàng cho phép truy cập các cổng Web/API cần thiết trên máy chủ Backend. ACL từ chối khách hàng truy cập VLAN quản trị, VLAN nhân viên và VLAN máy chủ nói chung; riêng kết nối trực tiếp đến PostgreSQL cổng 5432 cũng bị chặn.
+P0807 [Normal] Kết quả kiểm thử mạng cần điền sau khi chạy Packet Tracer
+P0810 [Normal] 3.6. GIÁM SÁT VÀ CẢNH BÁO QUÁ TẢI
+P0812 [Normal] 3.6.1. Công nghệ sử dụng
+P0813 [List Paragraph] node-postgres (pg Pool): cho biết số kết nối cơ sở dữ liệu đang dùng và số yêu cầu đang chờ kết nối.
+P0814 [List Paragraph] k6 (Grafana k6): công cụ tạo tải bằng người dùng ảo (VU), dùng để kiểm tra hệ thống chịu tải và kích hoạt cảnh báo
+P0815 [List Paragraph] PostgreSQL: bảng monitoring_alerts lưu lịch sử cảnh báo
+P0816 [Normal] 3.6.2. Chỉ số theo dõi và ngưỡng mặc định
+P0817 [Normal] Bảng 3.: Chỉ số giám sát và ngưỡng cảnh báo mặc định
+P0818 [Normal] 3.6.3. Cơ chế cảnh báo
+P0819 [List Paragraph] Hệ thống đánh giá các chỉ số mỗi 60 giây.
+P0820 [List Paragraph] Chỉ tạo cảnh báo khi chỉ số vượt ngưỡng 2 lần liên tiếp.
+P0821 [List Paragraph] Mỗi chỉ số chỉ cảnh báo lại sau tối thiểu 5 phút.
+P0822 [List Paragraph] Cảnh báo được ghi vào monitoring_alerts (chỉ số, giá trị đo, ngưỡng, nội dung, trạng thái gửi).
+P0823 [Normal] 3.6.4. Công cụ kiểm thử tải k6
+P0824 [List Paragraph] Kịch bản load-test.js mô phỏng khách hàng: đăng nhập, xem danh sách xe và phụ kiện, xem đơn hàng.
+P0825 [List Paragraph] Mỗi người dùng ảo dùng một tài khoản riêng vì mỗi khách chỉ có một phiên cho mỗi loại thiết bị.
+P0826 [List Paragraph] Tải tăng dần trong 20 giây, giữ đủ tải 60 giây rồi giảm dần trong 10 giây.
+P0827 [List Paragraph] Ngưỡng đạt: p95 thời gian phản hồi dưới 2000 ms và tỷ lệ lỗi dưới 5%.
+P0828 [Normal] CHƯƠNG 4: KIỂM ĐỊNH ỨNG DỤNG
+P0829 [Normal] 4.1. MỤC TIÊU KIỂM THỬ
+P0830 [Normal (Web)] Mục tiêu của hoạt động kiểm thử là đảm bảo hệ thống quản lý mua bán ô tô vận hành đúng theo yêu cầu, ổn định, bảo mật và đáp ứng đầy đủ các chức năng đã đề ra. Cụ thể, kiểm thử nhằm xác minh các chức năng nghiệp vụ chính như quản lý kho xe và phụ kiện, quản lý đặt hàng, bán hàng và hợp đồng, quản lý
+P0831 [Normal (Web)] Một mục tiêu quan trọng khác là xác minh các yêu cầu bảo mật bên trong phần mềm, gồm: nhật ký kiểm toán các thao tác trên hợp đồng, giới hạn thiết bị đăng nhập, khóa tài khoản khi nhập sai mật khẩu nhiều lần, giới hạn dung lượng lưu trữ và thời gian nhàn rỗi, phân quyền truy cập theo mô hình MAC, mã
+P0832 [Normal (Web)] 4.2. PHẠM VI KIỂM THỬ
+P0833 [Normal] 4.2.1. Ứng dụng di động dành cho khách hàng
+P0834 [Normal] Phạm vi kiểm thử tập trung vào các chức năng quan trọng của ứng dụng di động mà khách hàng sử dụng để xem và đặt mua xe, phụ kiện. Cụ thể bao gồm:
+P0835 [List Paragraph] Đăng ký và đăng nhập, đăng xuất: kiểm thử việc tạo tài khoản với dữ liệu hợp lệ và không hợp lệ (email trùng, sai định dạng, số điện thoại sai, mật khẩu ngắn, mật khẩu nhập lại không khớp), đăng nhập, đăng xuất và các trường hợp tài khoản bị khóa.
+P0836 [List Paragraph] Xem xe và phụ kiện: kiểm tra khả năng hiển thị danh sách, tìm kiếm, chi tiết, hình ảnh và giá.
+P0837 [List Paragraph] Đặt xe và đặt phụ kiện: kiểm thử quy trình đặt hàng, xử lý trường hợp xe đã bị đặt hoặc phụ kiện không đủ tồn kho, và hủy đơn.
+P0838 [List Paragraph] Hợp đồng và kiểm định: kiểm tra khách chỉ xem được hợp đồng của mình đã được duyệt, xác nhận ký hợp đồng, theo dõi trạng thái kiểm định xe.
+P0839 [List Paragraph] Thông báo và hồ sơ cá nhân: kiểm thử việc nhận thông báo khi đơn hàng, hợp đồng hoặc kiểm định thay đổi, cập nhật thông tin, đổi mật khẩu và ảnh đại diện.
+P0840 [Normal] 4.2.2. Web quản trị và nhân viên
+P0841 [Normal] Phạm vi kiểm thử tập trung vào các chức năng của hệ thống quản trị dành cho quản trị viên, quản lý và nhân viên bán hàng, nhằm bảo đảm tính chính xác và khả năng vận hành liên tục. Các nhóm chức năng gồm:
+P0842 [List Paragraph] Đăng nhập, đăng xuất và phân quyền: kiểm tra xác thực tài khoản, từ chối tài khoản khách hàng, chặn truy cập trái quyền.
+P0843 [List Paragraph] Quản lý kho xe và phụ kiện: thêm, sửa, xóa, tải ảnh, kiểm tra dữ liệu không hợp lệ (giá âm, thiếu tên, tồn kho âm) và cập nhật trạng thái xe.
+P0844 [List Paragraph] Quản lý khách hàng và nhân viên: xem danh sách, thêm, sửa, khóa hoặc mở khóa tài khoản, gán nhãn bảo mật MAC.
+P0845 [List Paragraph] Quản lý đơn đặt xe và đơn phụ kiện: xem, xác nhận, hủy, hoàn tất đơn; kiểm tra việc hoàn kho khi hủy.
+P0846 [List Paragraph] Quản lý hợp đồng: tạo, sửa, duyệt, ghi nhận thanh toán, hủy, đổi nhãn bảo mật và xem nhật ký thao tác.
+P0847 [List Paragraph] Quản lý kiểm định xe: tạo phiếu, bắt đầu kiểm định, hoàn thành checklist, đánh giá PASS hoặc FAIL, đính kèm ảnh, và kiểm tra ràng buộc xe phải đạt kiểm định mới được giao.
+P0848 [List Paragraph] Sao lưu và phục hồi, giám sát hệ thống: kiểm thử sao lưu thủ công và tự động, phục hồi dữ liệu, theo dõi tài nguyên máy chủ và cảnh báo.
+P0850 [Normal] 4.2.3. Các yêu cầu bảo mật và phi chức năng
+P0851 [Normal] Phạm vi kiểm thử bao gồm các yêu cầu bảo mật được xây dựng bên trong phần mềm và các yêu cầu về hiệu năng:
+P0852 [List Paragraph] Kiểm toán hợp đồng: ghi nhận đầy đủ các thao tác tạo, sửa, duyệt, thanh toán, hủy và đổi nhãn.
+P0853 [List Paragraph] Quản lý phiên và thiết bị: nhân viên chỉ đăng nhập trên một thiết bị, khách hàng đăng nhập trên một máy tính và một điện thoại, thiết bị cũ tự đăng xuất khi đăng nhập thiết bị thứ hai cùng loại.
+P0854 [List Paragraph] Khóa tài khoản và hết phiên: khóa tài khoản trong một khoảng thời gian khi nhập sai mật khẩu quá số lần quy định, tự thu hồi phiên khi nhàn rỗi.
+P0855 [List Paragraph] Giới hạn dung lượng lưu trữ: mỗi khách hàng có dung lượng như nhau, từ chối tải lên khi vượt giới hạn.
+P0856 [List Paragraph] Kiểm soát truy cập bắt buộc (MAC): nhãn bảo mật trên người dùng và hợp đồng, quyền truy cập tính theo mức nhãn.
+P0857 [List Paragraph] Mã hóa hồ sơ khách hàng: dữ liệu căn cước, email, số điện thoại và địa chỉ được lưu dạng mã hóa.
+P0858 [List Paragraph] Kiểm thử tải: đo thời gian phản hồi, tỷ lệ lỗi và thông lượng khi nhiều người dùng truy cập đồng thời, kiểm tra cảnh báo khi máy chủ quá tải.
+P0859 [List Paragraph] Hạ tầng mạng thử nghiệm: cấu hình router, switch, access point, DHCP, VLAN và bảo mật SSH cho trung tâm bán ô tô.
+P0860 [Normal (Web)] 4.3. PHƯƠNG PHÁP KIỂM THỬ
+P0861 [Normal (Web)] Hệ thống được kiểm thử theo các phương pháp chính sau:
+P0862 [Normal (Web)] 4.3.1. Kiểm thử chức năng
+P0863 [Normal (Web)] Kiểm thử chức năng sử dụng kỹ thuật Black-box để kiểm tra đầu vào và đầu ra của hệ thống mà không cần quan tâm đến mã nguồn. Mỗi chức năng được mô tả bằng các test case gồm điều kiện, các bước thực hiện và kết quả mong đợi, gồm cả tình huống hợp lệ lẫn tình huống lỗi (thiếu dữ liệu, dữ liệu sai, tha
+P0864 [Normal (Web)] 4.3.2. Kiểm thử hồi quy
+P0865 [Normal] Sau mỗi lần sửa lỗi hoặc cập nhật tính năng, hệ thống sẽ được kiểm thử lại để đảm bảo rằng các chức năng cũ vẫn hoạt động bình thường và không bị ảnh hưởng. Mục tiêu của kiểm thử hồi quy là phát hiện các lỗi mới phát sinh trong quá trình thay đổi phần mềm, từ đó đảm bảo sự ổn định của hệ thống sau m
+P0866 [Normal (Web)] 4.3.3. Kiểm thử giao diện
+P0867 [Normal (Web)] Kiểm thử giao diện kiểm tra bố cục, màu sắc, thông báo, biểu tượng và khả năng tương tác của giao diện web quản trị và ứng dụng di động, bao gồm chế độ sáng, tối. Phương pháp này bảo đảm giao diện trực quan, dễ thao tác và hiển thị thông báo lỗi rõ ràng, không gây nhầm lẫn cho người dùng.
+P0868 [Normal (Web)] 4.3.4. Kiểm thử tích hợp
+P0869 [Normal (Web)] Kiểm thử tích hợp kiểm tra sự kết nối giữa các thành phần: giao diện web ReactJS và ứng dụng di động React Native, máy chủ Node.js/Express (REST API), cơ sở dữ liệu PostgreSQL và dịch vụ lưu trữ ảnh Cloudinary. Mục tiêu là bảo đảm dữ liệu được truyền chính xác giữa các thành phần, ví dụ khi khách đặ
+P0870 [Normal (Web)] 4.3.5. Kiểm thử bảo mật
+P0871 [Normal (Web)] Kiểm thử bảo mật xác minh các cơ chế bảo vệ như phân quyền theo vai trò, kiểm soát truy cập bắt buộc theo nhãn MAC, giới hạn phiên và thiết bị, khóa tài khoản và mã hóa dữ liệu. Các tình huống tấn công đơn giản như truy cập trái quyền, dùng lại phiên đã bị thu hồi hoặc đoán mật khẩu được đưa vào để 
+P0872 [Normal (Web)] 4.3.6. Kiểm thử hiệu năng
+P0873 [Normal (Web)] Kiểm thử hiệu năng sử dụng công cụ k6 để mô phỏng nhiều người dùng truy cập đồng thời với bốn kịch bản: đăng nhập đồng thời, duyệt danh sách xe, đặt xe đồng thời và tải ảnh lên. Các chỉ số thu thập gồm thời gian phản hồi, tỷ lệ lỗi và thông lượng.
+P0874 [Normal] 4.4. MÔI TRƯỜNG KIỂM THỬ
+P0875 [Normal] Môi trường kiểm thử được thiết lập như sau:
+P0876 [Normal] Front-end (web quản trị):
+P0877 [List Paragraph] ReactJS 19: thư viện xây dựng giao diện người dùng.
+P0878 [List Paragraph] Vite: công cụ xây dựng và chạy môi trường phát triển.
+P0879 [List Paragraph] TailwindCSS: xây dựng giao diện bằng các lớp tiện ích.
+P0880 [List Paragraph] Redux Toolkit, React Router, Axios: quản lý trạng thái, điều hướng và gọi API.
+P0881 [Normal] Ứng dụng di động (khách hàng):
+P0882 [List Paragraph] React Native và Expo: xây dựng ứng dụng chạy trên Android và iOS.
+P0883 [List Paragraph] Expo SecureStore: lưu trữ an toàn mã phiên đăng nhập trên thiết bị.
+P0884 [List Paragraph] Expo Go trên điện thoại thật và bản web của Expo để kiểm thử nhanh.
+P0885 [Normal] Back-end:
+P0886 [List Paragraph] Node.js với Express 5: xử lý REST API, xác thực bằng JWT (access token và refresh token), phân quyền theo vai trò và nhãn MAC.
+P0887 [List Paragraph] Cloudinary: lưu trữ hình ảnh xe, phụ kiện và kiểm định.
+P0888 [List Paragraph] Pg_dump và pg_restore: sao lưu và phục hồi cơ sở dữ liệu.
+P0889 [List Paragraph] Docker: đóng gói Backend và PostgreSQL thành các container; triển khai trên máy chủ ảo (VPS) chạy Ubuntu 24.04 LTS, cấu hình 1 vCPU, 961 MiB RAM và 2 GiB swap.
+P0890 [Normal] Cơ sở dữ liệu:
+P0891 [List Paragraph] PostgreSQL 16: chạy trong container Docker trên cùng máy chủ với Backend, lưu trữ người dùng, xe, phụ kiện, đơn hàng, hợp đồng, kiểm định, nhật ký kiểm toán, phiên đăng nhập, lịch sử sao lưu và cảnh báo giám sát.
+P0892 [Normal] Trình duyệt:
+P0893 [List Paragraph] Google Chrome: kiểm thử giao diện web và tính tương thích.
+P0894 [Normal] Hệ điều hành:
+P0895 [List Paragraph] Windows 11: môi trường phát triển và kiểm thử.
+P0896 [List Paragraph] Ubuntu 24.04 LTS: hệ điều hành của máy chủ ảo chạy Backend và cơ sở dữ liệu.
+P0897 [Normal] Công cụ hỗ trợ:
+P0898 [List Paragraph] Visual Studio Code: môi trường phát triển chính.
+P0899 [List Paragraph] Postman: kiểm thử API REST, kiểm tra yêu cầu và phản hồi của máy chủ.
+P0900 [List Paragraph] k6: tạo người dùng ảo và đo thời gian phản hồi, tỷ lệ lỗi, thông lượng; chạy trên máy tính Windows 11 của nhóm và gọi tới máy chủ qua Internet.
+P0901 [Normal] 4.5. KẾT QUẢ KIỂM THỬ
+P0902 [Normal] 4.5.1. Đăng nhập web quản trị
+P0903 [Normal] Bảng 4.1: Kiểm thử chức năng đăng nhập web quản trị
+P0905 [Normal] Bảng 4.1 trình bày các test case kiểm thử chức năng đăng nhập web quản trị, bao gồm trường hợp đăng nhập thành công và các tình huống lỗi thường gặp như sai mật khẩu, email không tồn tại, email sai định dạng, để trống thông tin và tài khoản bị khóa. Bảng cũng kiểm tra các ràng buộc về quyền truy cập
+P0906 [Normal] 4.5.2. Đăng nhập app khách hàng
+P0907 [Normal] Bảng 4.2: Kiểm thứ chức năng đăng nhập app khách hàng
+P0909 [Normal] Bảng 4.2 trình bày các test case kiểm thử chức năng đăng nhập trên ứng dụng di động, bao gồm đăng nhập thành công, các lỗi thường gặp như sai mật khẩu, email không tồn tại, email sai định dạng và để trống thông tin. Bảng còn kiểm tra cơ chế khóa tài khoản khi nhập sai mật khẩu quá 5 lần (từ chối đăn
+P0911 [Normal] 4.5.3. Đăng ký tài khoản khách hàng
+P0913 [Normal] Bảng 4.3 trình bày các test case kiểm thử chức năng đăng ký tài khoản khách hàng trên ứng dụng di động, bao gồm đăng ký thành công, đăng ký bằng số điện thoại dạng chuẩn, và các trường hợp dữ liệu không hợp lệ như để trống thông tin, email sai định dạng hoặc đã tồn tại, số điện thoại sai, mật khẩu q
+P0915 [Normal] 4.5.4. Chức năng xem xe
+P0916 [Normal] Bảng 4.4: Kiểm định chức năng xem xe
+P0918 [Normal] Bảng 4.4 trình bày các test case kiểm thử chức năng xem xe/phụ kiện trên ứng dụng di động, bao gồm xem danh sách xe/phụ kiện, hiển thị trạng thái xe/phụ kiện, tìm kiếm có và không có kết quả, xem chi tiết. Kết quả cho thấy 5/5 test case đạt, ứng dụng hiển thị thông tin xe/phụ kiện đầy đủ, chính xác 
+P0919 [Normal] 4.5.5. Chức năng đặt xe
+P0920 [Normal] Bảng 4.5: Kiểm định chức năng đặt xe
+P0922 [Normal] Bảng 4.5 trình bày các test case kiểm thử chức năng đặt xe cho phép khách hàng đã đăng nhập đặt xe còn hàng trên ứng dụng di động. Các trường hợp kiểm thử gồm đặt thành công, xe chuyển sang giữ chỗ, đặt xe đã được đặt, theo dõi trạng thái đơn.
+P0924 [Normal] 4.5.6. Chức năng đặt và huỷ phụ kiện
+P0925 [Normal] Bảng 4.6: Kiểm định chức năng đặt và huỷ phụ kiện
+P0927 [Normal] Bảng 4.6 Trình bày các test case kiểm thử chức năng cho phép khách hàng đặt phụ kiện, hệ thống tự trừ tồn kho khi đặt và hoàn lại khi hủy, chỉ đơn ở trạng thái chờ xác nhận mới được hủy
+P0928 [Normal] 4.5.7. Quản lý xe
+P0929 [Normal] Bảng 4.7: Kiểm định chức năng quản lý xe
+P0931 [Normal] Bảng 4.7 trình bày các trường hợp kiểm thử xem, tìm kiếm, thêm, sửa, upload và xóa ảnh, đổi trạng thái và xóa xe. Các test case đồng thời kiểm tra VIN trùng, giới hạn file, phân quyền và các dữ liệu đầu vào không hợp lệ như giá âm, thiếu hãng hoặc model.
+P0932 [Normal] 4.5.8. Chức năng quản lý phụ kiện
+P0933 [Normal] Bảng 4.8: Kiểm định chức năng quản lý phụ kiện
+P0935 [Normal] Bảng 4.8 trình bày các trường hợp kiểm thử danh sách, thêm, sửa, upload ảnh và xóa phụ kiện. Các test case giúp xác minh giá và tồn kho không âm, SKU không trùng, định dạng ảnh hợp lệ và quyền xóa chỉ dành cho admin hoặc manager.
+P0936 [Normal] 4.5.9. Chức năng quản lý khách hàng
+P0937 [Normal] Bảng 4.9: Kiểm định chức năng quản lý khách hàng
+P0939 [Normal] Bảng 4.9 trình bày các trường hợp kiểm thử xem danh sách, tìm kiếm, tạo, cập nhật, vô hiệu hóa và truy xuất hồ sơ khách hàng. Các test case tập trung xác minh dữ liệu nhạy cảm được mã hóa khi lưu, giải mã khi hiển thị và chỉ người dùng có quyền mới được truy cập.
+P0940 [Normal] 4.5.10. Chức năng quản lý nhân viên
+P0941 [Normal] Bảng 4.10: Kiểm định chức năng quản lý nhân viên
+P0943 [Normal] Bảng 4.10 trình bày các trường hợp kiểm thử xem, tìm kiếm, thêm, sửa, khóa và mở tài khoản nhân viên, kiểm tra email hoặc mã nhân viên trùng và thay đổi nhãn MAC. Các test case giúp xác minh chỉ admin được quản lý nhân viên và các phiên đăng nhập bị thu hồi khi tài khoản bị khóa.
+P0944 [Normal] 4.5.11. Chức năng quản lý đơn đặt xe
+P0945 [Normal] Bảng 4.11: Kiểm định chức năng quản lý đơn đặt xe
+P0947 [Normal] Bảng 4.11 trình bày các test case kiểm thử chức năng quản lý đơn đặt xe, bao gồm tạo và xem đơn, xác nhận, cập nhật, hủy và hoàn tất đơn. Các test case giúp xác minh xe được chuyển đúng trạng thái, đơn chỉ được hoàn tất khi kiểm định đạt PASS và hệ thống từ chối các thao tác không phù hợp với trạng 
+P0948 [Normal] 4.5.12. Chức năng quản lý đơn phụ kiện
+P0949 [Normal] Bảng 4.12: Kiểm định chức năng quản lý đơn phụ kiện
+P0951 [Normal] Bảng 4.12 trình bày các test case kiểm thử chức năng quản lý đơn phụ kiện, bao gồm đặt hàng, xem đơn, chuyển trạng thái từ pending đến completed và hủy đơn. Các test case giúp xác minh số lượng đặt hợp lệ, tồn kho được trừ khi tạo đơn, được hoàn lại khi hủy và không thay đổi khi đơn đã hoàn tất.
+P0952 [Normal] 4.5.13. Chức năng quản lý hợp đồng
+P0953 [Normal] Bảng 4.13: Kiểm định chức năng quản lý hợp đồng
+P0955 [Normal] Bảng 4.13 trình bày các test case kiểm thử chức năng quản lý hợp đồng, bao gồm tạo, sửa, duyệt, ký, thanh toán, hủy, đổi nhãn bảo mật và xem audit log. Các test case giúp xác minh điều kiện trạng thái của đơn hàng và hợp đồng, kiểm soát truy cập theo chính sách MAC, giới hạn tổng tiền thanh toán và 
+P0957 [Normal] 4.5.14. Chức năng giới hạn dung lượng lưu trữ
+P0958 [Normal] Bảng 4.14: Kiểm định chức năng giới hạn dung lượng lưu trữ
+P0960 [Normal] Bảng 4.14 trình bày các test case kiểm thử chức năng giới hạn dung lượng lưu trữ của khách hàng, bao gồm đổi ảnh đại diện khi còn hạn mức, hoàn lại dung lượng khi thay ảnh, giới hạn 5 MB mỗi file và định dạng được phép. Các test case giúp xác minh hệ thống từ chối tải lên khi vượt quota, không lưu ả
+P0961 [Normal] 4.5.15. Chức năng giám sát hệ thống và cảnh báo quá tải
+P0962 [Normal] Bảng 4.15: Kiểm định chức năng giám sát hệ thống và cảnh báo quá tải
+P0964 [Normal] Bảng 4.15 trình bày các test case kiểm thử chức năng giám sát và cảnh báo quá tải bao gồm: hiển thị các số liệu giám sát thời gian thực, cảnh báo khi vượt ngưỡng, xem và chỉnh sửa được ngưỡng mắc định, và ghi lại lịch sử cảnh báo. Các test case cho biết được khả năng chịu tải của server, quan sát đư
+P0965 [Normal] 4.5.16. Chức năng sao lưu và phục hồi
+P0967 [Normal] Bảng 4.16 trình bày các test case kiểm thử tính năng Sao lưu và Phục hồi  bao gồm: tạo bản sao lưu thủ công, phân quyền truy cập cho Admin, xác nhận trước khi phục hồi, khôi phục dữ liệu thành công từ file backup, và ngăn chặn chạy đồng thời nhiều tác vụ. Các test case này giúp đảm bảo tính an toàn,
+P0970 [Normal] CHƯƠNG 5: KẾT LUẬN
+P0971 [List Paragraph] TỔNG KẾT
+P0972 [Normal (Web)] Đề tài tập trung xây dựng hệ thống quản lý mua bán ô tô nhằm hỗ trợ trung tâm kinh doanh quản lý tập trung thông tin và các hoạt động nghiệp vụ. Hệ thống bao gồm các chức năng quản lý kho xe, phụ kiện, đặt hàng, bán hàng, hợp đồng và kiểm định xe trước khi bàn giao. Giao diện web phục vụ nhân viên v
+P0973 [Normal (Web)] Bên cạnh các chức năng nghiệp vụ, đề tài chú trọng bảo mật thông qua kiểm toán thao tác trên hợp đồng, giới hạn thiết bị đăng nhập, kiểm soát thời gian nhàn rỗi, khóa tài khoản khi nhập sai mật khẩu và quản lý hạn mức lưu trữ. Mô hình kiểm soát truy cập bắt buộc MAC, mã hóa hồ sơ khách hàng, sao lưu
+P0974 [Normal (Web)] Đề tài cũng đã thiết kế hạ tầng mạng cho trung tâm mua bán ô tô với việc phân chia VLAN và quản trị thiết bị từ xa bằng SSH. Về hiệu năng, nhóm xây dựng module giám sát tài nguyên và cảnh báo quá tải trong Backend, cùng bộ công cụ kiểm thử tải dựa trên k6 gồm công cụ tạo tài khoản thử, kịch bản mô p
+P0976 [List Paragraph] KẾT LUẬN
+P0977 [Normal (Web)] Việc xây dựng hệ thống quản lý mua bán ô tô là hướng ứng dụng công nghệ thông tin phù hợp với nhu cầu quản lý của trung tâm kinh doanh ô tô. Giải pháp hướng đến giảm thao tác thủ công, hạn chế sai sót, hỗ trợ tra cứu thông tin và tăng khả năng phối hợp giữa các bộ phận. Việc kết hợp chức năng nghiệp
+P0978 [Normal (Web)] Trong phạm vi đề tài, hệ thống đã được triển khai thử nghiệm trên một máy chủ ảo và được kiểm thử chức năng, bảo mật và khả năng chịu tải. Kết quả cho thấy với cấu hình máy chủ nhỏ, hệ thống phục vụ ổn định cho khoảng 30 người dùng đồng thời và vẫn đáp ứng tiêu chí về thời gian phản hồi ở mức 75 ngư
+P0979 [Normal] Nhóm chúng em cũng rất biết ơn quý thầy cô trường Đại học Công thương TP.Hồ Chí Minh, đặc biệt là quý thầy cô Khoa Công Nghệ Thông Tin đã dạy dỗ và tạo điều kiện cho nhóm chúng em có thể học tập, tìm hiểu và hoàn thành được đề tài này.
+P0981 [Normal] Lời cuối cùng, chúng em xin trân trọng cảm ơn cô Nguyễn Phương Hạc đã tận tình hỗ trợ, góp ý và chỉ bảo để chúng em có thể hoàn thành tốt đồ án của mình.
+P0983 [Normal] Chúng em xin chân thành cảm ơn!
+P0988 [Normal] TÀI LIỆU THAM KHẢO
+P0990 [Normal] Tiếng Việt
+P0991 [Normal] [1] Chu Thị Minh Huệ, Nguyễn Minh Tiến, Nguyễn Minh Quý, Giáo trình Phân tích và thiết kế hướng đối tượng với UML, NXB Khoa học và Kỹ thuật, 2022.
+[2] Lê Văn Phùng, Các mô hình cơ bản trong phân tích và thiết kế hướng đối tượng, NXB Thông tin và Truyền thông.
+[3] Dương Tuấn Anh, Nguyễn Trung Trực, H
+P0992 [Normal] Tiếng Anh
+P0993 [Normal] Node.js, Node.js API Documentation
+P0994 [Normal (Web)] PostgreSQL Global Development Group. PostgreSQL 16 Documentation – Backup and Restore.
+P0995 [Normal (Web)] OWASP Foundation, Logging Cheat Sheet.
+P0996 [Normal (Web)] National Institute of Standards and Technology (NIST), Mandatory Access Control (MAC) – Glossary
+TABLE 0 rows=2 cols=3
+  0  	Sinh viên 1   | Sinh viên 2   | Sinh viên 3  
+  1 Trương Tấn Kiên   /   | Hồ Du Kỵ     | Nguyễn Lê Duy Cương 
+TABLE 1 rows=13 cols=5
+  0 Tuần | Nội dung | Trương Tấn Kiên | Hồ Du Kỵ | Nguyễn Lê Duy Cương
+  1 1 | Khảo sát hiện trạng & Lập kế hoạch | • Khảo sát quy trình, biểu mẫu. / • Viết lý do, mục tiêu đề tài. / • Lập kế hoạch 12 tuần. /  | • Khảo sát quy trình Quản lý kho xe, phụ kiện & đặt hàng. | • Khảo sát quy trình Bán hàng, Kiểm định xe. / • Chuẩn bị khung tài liệu báo cáo. / 
+  2 2 | Phân tích hệ thống & Use-Case | • Lập sơ đồ Use-Case nghiệp vụ & Use-Case hệ thống tổng thể. | • Viết đặc tả Use-Case nhóm: Quản lý kho xe, Phụ kiện & Đặt hàng. | • Viết đặc tả Use-Case nhóm: Bán hàng, Hợp đồng & Kiểm định xe.
+  3 3 | Kiến trúc & Phân tích lớp | • Đề xuất công nghệ, kịch bản triển khai & hạ tầng. / • Phân tích mô hình phân quyền MAC. /  | • Vẽ sơ đồ lớp phân tích (Analysis Class Diagram) phần Backend/Dữ liệu. | • Phân tích giao diện/Luồng màn hình (UI/UX flow) trên Web & Mobile.
+  4 4 | Thiết kế CSDL & Cơ chế bảo mật | • Thiết kế cơ chế: Mã hóa hồ sơ, Khóa TK khi sai n lần. | • Thiết kế CSDL chi tiết (ERD, Bảng, Khóa,  | • Vẽ sơ đồ lớp thiết kế  chi tiết.
+  5 5 | Triển khai Hạ tầng & Dựng khung API | • Dựng Server, cấu hình Cloud Storage (phân bổ dung lượng cho khách). | • Khởi tạo CSDL, viết API Auth (Đăng nhập, Logout tự động thiết bị cũ, Khóa TK). | • Dựng khung ứng dụng Mobile & khung giao diện Web.
+  6 6 | Phát triển chức năng (Đợt 1): Kho & Đặt hàng | • Cài đặt phân quyền mô hình MAC vào các API hệ thống. | • Xây dựng API Quản lý kho xe, Phụ kiện & Quản lý đặt hàng. | • Xây dựng giao diện Web/Mobile cho Quản lý kho xe & Đặt hàng.
+  7 7 | Phát triển chức năng (Đợt 2): Bán hàng, Hợp đồng & Kiểm định | • Xây dựng logic Mã hóa/Giải mã hồ sơ KH & Audit Log (Kiểm toán hợp đồng: tạo/thêm/xóa/sửa). | • Xây dựng API Bán hàng, Hợp đồng & Kiểm định xe trước khi giao. | • Xây dựng giao diện Web cho Quản lý bán hàng, Hợp đồng & Kiểm định xe.
+  8 8 | Hoàn thiện Mobile App & Ràng buộc bảo mật | • Rà soát & cấu hình cơ chế tự động đăng xuất thiết bị cũ trên Web/Mobile. | • Tối ưu hóa API phục vụ riêng cho nền tảng Mobile App. | • Xây dựng hoàn chỉnh Mobile App (Chức năng: Đăng nhập 2 thiết bị, Đăng xuất, Đặt hàng).
+  9 9 | Backup, Recovery & Test chịu tải | • Viết script Sao lưu/Phục hồi tự động. /  / • Cấu hình cảnh báo Overload Server. /  | • Phối hợp tối ưu Query CSDL & Indexing khi hệ thống tải cao. | • Dùng công cụ (JMeter/Locust) kiểm tra ngưỡng chịu tải hệ thống & Mobile.
+  10 10 | Tích hợp hệ thống & Kiểm thử End-to-End | • Rà soát toàn bộ tiêu chuẩn bảo mật (MAC, Mã hóa, Dung lượng Storage). | • Sửa lỗi API & Logic nghiệp vụ phát sinh trong quá trình test. | • Kiểm thử giao diện Web/Mobile, kiểm tra trải nghiệm người dùng & Sửa lỗi UI.
+  11 11 | Soạn thảo Báo cáo & Thiết kế Slide | • Viết chương: Bảo mật, Hạ tầng, Kịch bản triển khai. | • Viết chương: Phân tích thiết kế (Use-Case, Class, ERD, API, Audit Log). | • Tổng hợp Báo cáo Word hoàn chỉnh. / • Thiết kế Slide PowerPoint báo cáo. / 
+TABLE 2 rows=5 cols=3
+  0 Rank | Nhãn bảo mật | Ý nghĩa
+  1 0 | PUBLIC | Công khai
+  2 1 | INTERNAL | Nội bộ
+  3 2 | CONFIDENTIAL | Bảo mật
+  4 3 | RESTRICTED | Hạn chế
+TABLE 3 rows=3 cols=1
+  0 Use case nghiệp vụ: Đặt xe. / Use case bắt đầu khi khách hàng chọn một xe muốn mua và đặt cọc xe. / Mục tiêu: Cho phép khách hàng đặt cọc mua xe, đảm bảo xe đượ
+  1 Các luồng cơ bản: / Khách hàng chọn xe muốn mua và điền thông tin cá nhân vào hồ sơ. / Nhân viên kiểm tra thông tin khách hàng / Nhân viên kiểm tra tình trạng t
+  2 Các luồng thay thế: / Tại bước 2: Nếu thông tin khách hàng không hợp lệ, thông báo cho khách hàng chỉnh sửa lại thông tin và quay lại bước 1 / Tại bước 3: Nếu x
+TABLE 4 rows=3 cols=1
+  0 Use case nghiệp vụ: Quản lý bán hàng và lập hợp đồng. / Use case bắt đầu khi có đơn đặt hàng mới từ khách hàng cần được xử lý. / Mục tiêu: Xác nhận tính hợp lệ 
+  1 Các luồng cơ bản: / Nhân viên tiếp nhận đơn hàng / Nhân viên tiến hành kiểm tra thông tin đơn đặt hàng. / Nhân viên liên hệ khách hàng để xác nhận tiếp tục. / N
+  2 Các luồng thay thế: / Tại bước 2: Nếu thông tin đơn hàng không hợp lệ, nhân viên từ chối đơn và kết thúc giao dịch. / Tại bước 3: Nếu khách hàng không đồng ý ti
+TABLE 5 rows=3 cols=1
+  0 Use case nghiệp vụ: kiểm định xe. / Use case bắt đầu sau khi hợp đồng đã được ký, cần kiểm định xe trước khi bàn giao. / Mục tiêu: Đảm bảo xe đạt yêu cầu kỹ thu
+  1 Các luồng cơ bản: / Nhân viên kỹ thuật tiếp nhận yêu cầu kiểm định xe từ nhân viên bán hàng / Nhân viên kỹ thuật lập phiếu kiểm định. / Nhân viên kỹ thuật kiểm 
+  2 Các luồng thay thế: / Tại bước 5: Nếu còn hạng mục chưa đạt, nhân viên kỹ thuật lập danh sách lỗi cần khắc tiến hành kiểm tra lại.
+TABLE 6 rows=3 cols=1
+  0 Use case nghiệp vụ: Quản lý kho xe và phụ kiện. / Use case bắt đầu khi Thủ kho tiếp nhận các chứng từ, giấy tờ (Phiếu yêu cầu nhập, Phiếu xuất, Biên bản đề nghị
+  1 Các luồng cơ bản: / Thủ kho tiếp nhận chứng từ yêu cầu / Thủ kho kiểm tra tính hợp lệ của hồ sơ chứng từ / Thủ kho kiểm tra phân loại yêu cầu (Thêm xe/phụ kiện 
+  2 Các luồng thay thế: / Tại bước 2: Nếu dữ liệu của hồ sơ không đạt yêu cầu (Nhân viên không đủ quyền hạn), thủ kho thông báo lại cho nhân viên và kết thúc use ca
+TABLE 7 rows=7 cols=2
+  0 Tên Use Case | Use case Đăng ký tài khoản
+  1 Tác nhân | Khách hàng
+  2 Mô tả | Cho phép khách hàng tạo tài khoản mới để sử dụng ứng dụng di động.
+  3 Điều kiện tiên quyết | Khách hàng chưa có tài khoản trong hệ thống (email/số điện thoại chưa được đăng ký).
+  4 Kịch bản | Khách hàng chọn chức năng “Đăng ký tài khoản”. / Khách hàng nhập họ tên, email, số điện thoại, mật khẩu, nhập lại mật khẩu. / Khách hàng nhấn “Đăng ký” để tạo t
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu email/số điện thoại đã tồn tại, hệ thống thông báo lỗi và yêu cầu khách hàng nhập lại.
+  6 Điều kiện sau: | Tài khoản mới được tạo, mật khẩu lưu dưới dạng đã băm, thông tin nhạy cảm được mã hóa.
+TABLE 8 rows=7 cols=2
+  0 Tên Use Case | Use case đăng nhập app khách hàng
+  1 Tác nhân | Khách hàng
+  2 Mô tả | Xác thực khách hàng và cấp quyền truy cập, giới hạn tối đa một máy tính và một điện thoại đăng nhập đồng thời.
+  3 Điều kiện tiên quyết | Khách hàng đã có tài khoản, tài khoản không bị khóa.
+  4 Kịch bản | Hệ thống hiển thị màn hình đăng nhập / Khách hàng nhập email, mật khẩu. / Khách hàng nhấn “Đăng nhập”. / Hệ thống kiểm tra trạng thái khóa của tài khoản. / Hệ t
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu tài khoản đang bị khóa, hệ thống từ chối đăng nhập và thông báo thời gian mở khóa còn lại. / Tại bước 5: Nếu sai mật khẩu, hệ thống tăng số lần 
+  6 Điều kiện sau: | Phiên đăng nhập được tạo, khách hàng được chuyển vào màn hình chính của ứng dụng.
+TABLE 9 rows=7 cols=2
+  0 Tên Use Case | Use case Xem xe và phụ kiện
+  1 Tác nhân | Khách hàng
+  2 Mô tả | Cho phép khách hàng tra cứu thông tin xe và phụ kiện để tham khảo trước khi đặt hàng.
+  3 Điều kiện tiên quyết | Khách hàng đã đăng nhập
+  4 Kịch bản | Hệ thống hiển thị màn hình trang chủ của ứng dụng / Khách hàng chọn xem danh sách xe hoặc phụ kiện. / Hệ thống hiển thị danh sách tương ứng. / Khách hàng tìm ki
+  5 Luồng sự kiện thay thế | 
+  6 Điều kiện sau: | 
+TABLE 10 rows=7 cols=2
+  0 Tên Use Case | Use case Đặt xe
+  1 Tác nhân | Khách hàng
+  2 Mô tả | Cho phép khách hàng gửi yêu cầu đặt mua xe qua ứng dụng di động.
+  3 Điều kiện tiên quyết | Khách hàng đã đăng nhập; xe được chọn còn hàng.
+  4 Kịch bản | Khách hàng chọn xe muốn mua. / Khách hàng nhấn “Đặt hàng ngay” / Hệ thống kiểm tra mẫu xe này còn hàng không. / Hệ thống xác nhận số tiền của đơn hàng. / Hệ thố
+  5 Luồng sự kiện thay thế | Tại bước 3: Nếu xe đã đặt hàng, khách hàng không thể đặt xe đó được nữa. / Tại bước 5: Nếu khách hàng hủy thay vì xác nhận, hệ thống không tạo đơn hàng.
+  6 Điều kiện sau: | Đơn hàng được tạo ở trạng thái chờ xử lý.
+TABLE 11 rows=7 cols=2
+  0 Tên Use Case | Use case Đăng nhập website nhân viên
+  1 Tác nhân | Nhân viên
+  2 Mô tả | Xác thực nhân viên, giới hạn mỗi tài khoản nhân viên chỉ được đăng nhập trên một thiết bị.
+  3 Điều kiện tiên quyết | Tài khoản nhân viên tồn tại, không bị khóa.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Đăng nhập" / Nhân viên nhập tài khoản, mật khẩu được cấp. / Nhân viên nhấn “Đăng nhập” / Hệ thống kiểm tra trạng thái khóa và so kh
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu tài khoản nhân viên đang bị khoá, nhân viên không thể đăng nhập vào website. Nếu nhập sai email và mật khẩu, hệ thống thông báo lỗi.
+  6 Điều kiện sau: | Phiên đăng nhập được tạo.
+TABLE 12 rows=7 cols=2
+  0 Tên Use Case | Use case quản lý bán hàng
+  1 Tác nhân | Nhân viên
+  2 Mô tả | Xác nhận tính hợp lệ của đơn hàng và quyết định bước tiếp theo.
+  3 Điều kiện tiên quyết | Có đơn hàng ở trạng thái chờ xử lý.
+  4 Kịch bản | Hệ thống hiển thị giao diện quản lý đơn hàng. / Nhân viên kiểm tra thông tin đơn hàng. / Nhân viên liên hệ khách hàng xác nhận tiếp tục. / Nhân viên xác nhận đơ
+  5 Luồng sự kiện thay thế | Tại bước 3: Khách không đồng ý  hủy đơn, giải phóng xe.
+  6 Điều kiện sau: | Đơn hàng được xác nhận (và có thể chuyển sang lập hợp đồng) hoặc bị hủy/từ chối.
+TABLE 13 rows=7 cols=2
+  0 Tên Use Case | Use case Tạo hợp đồng
+  1 Tác nhân | Nhân viên
+  2 Mô tả | Lập hợp đồng mua bán hợp lệ, đúng thẩm quyền.
+  3 Điều kiện tiên quyết | Đơn hàng ở trạng thái đã xác nhận, nhân viên có đủ mức độ mật theo chính sách MAC.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Hợp đồng”. / Nhân viên chọn tạo hợp đồng. / Nhân viên chọn đơn hàng đã xác nhận. / Nhân viên nhập điều khoản và chọn nhãn hợp đồng 
+  5 Luồng sự kiện thay thế | Tại bước 6: Không đủ quyền  từ chối.
+  6 Điều kiện sau: | Hợp đồng được tạo ở trạng thái nháp.
+TABLE 14 rows=7 cols=2
+  0 Tên Use Case | 	Lập phiếu kiểm định	
+  1 Tác nhân | Nhân viên kỹ thuật
+  2 Mô tả | Kiểm định kỹ thuật cho xe trước khi giao khách hàng.
+  3 Điều kiện tiên quyết | Hợp đồng đã ở trạng thái đã ký.			
+  4 Kịch bản | Hệ thống hiển thị giao diện “Kiểm định xe”. / Nhân viên kỹ thuật chọn lập phiếu kiểm. / Nhân viên kiểm định chọn hợp đồng cần kiểm định và ghi chú lại nếu cần t
+  5 Luồng sự kiện thay thế | Tại bước 3: Nếu hợp đồng chưa ở trạng thái đã ký  không cho phép lập phiếu.
+  6 Điều kiện sau: | Phiếu kiểm định được tạo với danh sách hạng mục cần kiểm tra.
+TABLE 15 rows=7 cols=2
+  0 Tên Use Case | Cập nhật kết quả kiểm định
+  1 Tác nhân | Nhân viên kỹ thuật
+  2 Mô tả | Ghi nhận kết quả kiểm tra kỹ thuật, đảm bảo xe đạt yêu cầu trước khi giao.
+  3 Điều kiện tiên quyết | Phiếu kiểm định đã tồn tại.
+  4 Kịch bản | Nhân viên kỹ thuật đánh dấu từng hạng mục đạt/không đạt. / Nhân viên kỹ thuật ghi chú những việc cần lưu ý để bảo dưỡng xe. / Nhân viên kỹ thuật tải ảnh xe đã k
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu còn hạng mục chưa đạt ,chưa cho hoàn thành kiểm định.
+  6 Điều kiện sau: | Kết quả từng hạng mục được cập nhật; nếu tất cả đạt, xe chuyển trạng thái sẵn sàng bàn giao.
+TABLE 16 rows=7 cols=2
+  0 Tên Use Case | Use case đăng nhập website quản trị viên
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Xác thực quản trị viên.
+  3 Điều kiện tiên quyết | Tài khoản quản trị viên tồn tại.
+  4 Kịch bản | Hệ thống hiển thị giao diện đăng nhập. / Quản trị viên nhập tài khoản, mật khẩu. / Quản trị viên nhấn “Đăng nhập” / Hệ thống so khớp email và mật khẩu. / Hệ thố
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu email hoặc mật khẩu không đúng, hệ thống thông báo lỗi. / Tại bước 5: Nếu có phiên khác đang hoạt động, thu hồi phiên đó
+  6 Điều kiện sau: | Phiên đăng nhập được tạo.
+TABLE 17 rows=7 cols=2
+  0 Tên Use Case | Mở khóa tài khoản khách hàng
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Cho phép quản trị viên chủ động mở khóa tài khoản khách hàng khi cần, không phải chờ tự động hết hạn khóa.
+  3 Điều kiện tiên quyết | Người thực hiện có vai trò Quản trị viên, tài khoản muốn mở đang ở trạng thái khóa.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Khách hàng”. / Quản trị viên xem danh sách tài khoản khách hàng đang khóa. / Quản trị viên chọn mở khóa. / Hệ thống đặt lại số lần 
+  5 Luồng sự kiện thay thế | 
+  6 Điều kiện sau: | Tài khoản được mở khóa, số lần nhập sai đặt lại 0, thao tác ghi vào nhật ký kiểm toán.
+TABLE 18 rows=7 cols=2
+  0 Tên Use Case | Hủy hợp đồng
+  1 Tác nhân | Giám đốc
+  2 Mô tả | Cho phép hủy hợp đồng đúng thẩm quyền, có truy vết.
+  3 Điều kiện tiên quyết | Hợp đồng tồn tại, giám đốc có đủ mức độ mật để truy cập hợp đồng đó, hợp đồng chưa được ký.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Hợp đồng”. / Giám đốc chọn hủy hợp đồng. / Hệ thống hiển thị hộp thoại xác nhận huỷ. / Giám đốc xác nhận huỷ hợp đồng. / Hệ thống t
+  5 Luồng sự kiện thay thế | Tại bước 5: Thao tác thất bại  rollback, thông báo lỗi.
+  6 Điều kiện sau: | Hợp đồng chuyển trạng thái đã hủy, thao tác ghi vào nhật ký kiểm toán.
+TABLE 19 rows=7 cols=2
+  0 Tên Use Case | Kiểm soát truy cập MAC
+  1 Tác nhân | Người dùng
+  2 Mô tả | Kiểm tra quyền truy cập hợp đồng dựa trên nhãn bảo mật, vai trò và điều kiện sở hữu nếu người thực hiện là khách hàng.
+  3 Điều kiện tiên quyết | Người dùng có phiên đăng nhập hợp lệ; hợp đồng tồn tại và có nhãn bảo mật hợp lệ.
+  4 Kịch bản | Hệ thống xác thực phiên đăng nhập. / Hệ thống lấy nhãn hiện tại của người dùng từ cơ sở dữ liệu. / Hệ thống lấy nhãn của hợp đồng. / Hệ thống so sánh rank người
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu rank người dùng thấp hơn rank hợp đồng, hệ thống từ chối truy cập và trả HTTP 403. / Tại bước 5: Nếu người thực hiện là khách hàng nhưng không s
+  6 Điều kiện sau: | Hệ thống cho phép hoặc từ chối yêu cầu; thao tác xem không làm thay đổi dữ liệu hợp đồng.
+TABLE 20 rows=7 cols=2
+  0 Tên Use Case | Quản lý nhân viên
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Quản lý thêm, sửa, xoá, khoá, phân quyền cho tài khoản nhân viên
+  3 Điều kiện tiên quyết | Quản trị viên đã đăng nhập.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Quản lý nhân viên”. / Quản trị viên chọn thao tác (thêm/sửa/khóa/xoá/cấp quyền) trên tài khoản nhân viên. / Quản trị viên xác nhận 
+  5 Luồng sự kiện thay thế | Tại bước 3: Dữ liệu không hợp lệ   báo lỗi.
+  6 Điều kiện sau: | Tài khoản nhân viên được tạo, cập nhật, xoá, phân quyền hoặc khóa.
+TABLE 21 rows=7 cols=2
+  0 Tên Use Case | Quản lý xe
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Cho phép thêm mới, cập nhật hoặc xóa thông tin xe trong kho.
+  3 Điều kiện tiên quyết | Người dùng đã đăng nhập với vai trò Quản trị viên
+  4 Kịch bản | Hệ thống hiển thị giao diện “Xe”. / Quản trị viên tìm kiếm xe, chọn thao tác (thêm/sửa/xóa). / Quản trị viên xác nhận các thao tác. / Hệ thống kiểm tra tính hợp
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu dữ liệu không hợp lệ, hệ thống báo lỗi.
+  6 Điều kiện sau: | Thông tin kho xe được cập nhật, thao tác được ghi vào nhật ký.
+TABLE 22 rows=7 cols=2
+  0 Tên Use Case | Quản lý phụ kiện
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Cho phép thêm mới, cập nhật hoặc xóa thông tin phụ kiện.
+  3 Điều kiện tiên quyết | Người dùng đã đăng nhập với vai trò Quản trị viên.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Phụ kiện”. / Quản trị viên xem danh sách phụ kiện, chọn thao tác (thêm/sửa/xóa). / Quản trị viên xác nhận các thao tác. / Hệ thống 
+  5 Luồng sự kiện thay thế | Tại bước 4: Nếu dữ liệu không hợp lệ, hệ thống báo lỗi.
+  6 Điều kiện sau: | Thông tin phụ kiện được cập nhật, thao tác được ghi vào nhật ký.
+TABLE 23 rows=7 cols=2
+  0 Tên Use Case | Cấu hình lịch sao lưu
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Cho phép tùy chỉnh giờ chạy và số ngày lưu giữ bản sao lưu.
+  3 Điều kiện tiên quyết | Quản trị viên đã đăng nhập.
+  4 Kịch bản | Hệ thống hiển thị giao diện “Sao lưu & phụ hồi”. / Quản trị viên nhập giờ chạy, số ngày lưu giữ. / Quản trị viên nhấn “Lưu lịch” / Hệ thống lưu cấu hình.
+  5 Luồng sự kiện thay thế | Tại bước 2: Giá trị nhập không hợp lệ  báo lỗi.
+  6 Điều kiện sau: | Cấu hình lịch sao lưu được lưu.
+TABLE 24 rows=7 cols=2
+  0 Tên Use Case | Phục hồi dữ liệu
+  1 Tác nhân | Quản trị viên
+  2 Mô tả | Khôi phục dữ liệu chính xác khi xảy ra sự cố, không làm sai lệch dữ liệu hệ thống.
+  3 Điều kiện tiên quyết | Không có tiến trình sao lưu/phục hồi khác đang chạy
+  4 Kịch bản | Hệ thống hiển thị giao diện “Sao lưu & phụ hồi”. / Quản trị viên chọn bản sao lưu, xác nhận “Phục hồi”. / Hệ thống kiểm tra không có tiến trình khác đang chạy. 
+  5 Luồng sự kiện thay thế | Tại bước 3: Đang có tiến trình khác  từ chối, yêu cầu thử lại sau. / Tại bước 4: Phục hồi thất bại  rollback, giữ dữ liệu cũ.
+  6 Điều kiện sau: | Dữ liệu được phục hồi từ bản sao lưu đã chọn
+TABLE 25 rows=7 cols=2
+  0 Tên Use Case | Đăng Xuất
+  1 Tác nhân | Người dùng
+  2 Mô tả | Kết thúc phiên đăng nhập hiện tại
+  3 Điều kiện tiên quyết | Người dùng đã đăng nhập.
+  4 Kịch bản | Người dùng chọn “Đăng xuất”. / Hệ thống tìm phiên hiện tại. / Hệ thống thu hồi phiên. / Hệ thống chuyển về màn hình đăng nhập.
+  5 Luồng sự kiện thay thế | Tại bước 2: Nếu phiên đã hết hạn từ trước, hệ thống chỉ thông báo và chuyển về màn hình đăng nhập.
+  6 Điều kiện sau: | Phiên đăng nhập bị thu hồi.
+TABLE 26 rows=7 cols=5
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X | Mã định danh cấp độ bảo mật
+  2 level_name | VARCHAR(50) | UNIQUE |  | Tên cấp độ bảo mật theo cấu trúc ban đầu
+  3 description | TEXT | Có thể null |  | Mô tả cấp độ bảo mật
+  4 name | VARCHAR(50) | UNIQUE (index) |  | Tên chuẩn hóa của cấp độ bảo mật
+  5 rank | SMALLINT | Có thể null; có index |  | Thứ hạng của cấp độ bảo mật
+  6 created_at | TIMESTAMPTZ | DEFAULT NOW() |  | Thời điểm tạo bản ghi
+TABLE 27 rows=25 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh người dùng
+  2 username | VARCHAR(100) | Có thể null |  |  | Tên đăng nhập
+  3 password_hash | TEXT | NOT NULL |  |  | Mật khẩu đã được băm
+  4 role | VARCHAR(30) | CHECK: ADMIN, MANAGER, STAFF, CUSTOMER |  |  | Vai trò của người dùng
+  5 email | VARCHAR(255) | UNIQUE không phân biệt hoa thường khi khác null |  |  | Địa chỉ thư điện tử dạng rõ
+  6 phone | VARCHAR(30) | Có thể null |  |  | Số điện thoại dạng rõ
+  7 failed_login_count | INTEGER | DEFAULT 0 |  |  | Số lần đăng nhập thất bại theo cấu trúc cũ
+  8 locked_until | TIMESTAMP | Có thể null |  |  | Thời điểm khóa tài khoản kết thúc
+  9 security_level_id | INTEGER | Có thể null |  | security_levels(id) | Cấp độ bảo mật của người dùng
+  10 status | VARCHAR(30) | Có thể null |  |  | Trạng thái tài khoản theo cấu trúc cũ
+  11 created_at | TIMESTAMP | DEFAULT NOW() |  |  | Thời điểm tạo tài khoản
+TABLE 28 rows=11 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh nhân viên
+  2 user_id | INTEGER | NOT NULL; UNIQUE; ON DELETE RESTRICT |  | users(id) | Tài khoản gắn với nhân viên
+  3 employee_code | VARCHAR(50) | NOT NULL; UNIQUE không phân biệt hoa thường |  |  | Mã nhân viên
+  4 full_name | VARCHAR(150) | NOT NULL |  |  | Họ và tên nhân viên
+  5 phone | VARCHAR(30) | Có thể null |  |  | Số điện thoại nhân viên
+  6 email | VARCHAR(255) | NOT NULL; UNIQUE không phân biệt hoa thường |  |  | Địa chỉ thư điện tử nhân viên
+  7 position | VARCHAR(100) | Có thể null |  |  | Chức vụ
+  8 department | VARCHAR(100) | Có thể null |  |  | Phòng ban
+  9 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tạo hồ sơ
+  10 updated_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm cập nhật hồ sơ
+TABLE 29 rows=12 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh phiên đăng nhập
+  2 user_id | INTEGER | NOT NULL; ON DELETE CASCADE |  | users(id) | Người dùng sở hữu phiên
+  3 refresh_token_hash | CHAR(64) | Có thể null |  |  | Giá trị băm của refresh token
+  4 device_id | VARCHAR(255) | Có thể null |  |  | Định danh thiết bị
+  5 device_type | VARCHAR(30) | DEFAULT 'unknown' |  |  | Loại thiết bị đăng nhập
+  6 user_agent | TEXT | Có thể null |  |  | Thông tin trình duyệt hoặc ứng dụng
+  7 ip_address | INET | Có thể null |  |  | Địa chỉ IP của phiên
+  8 expires_at | TIMESTAMPTZ | NOT NULL |  |  | Thời điểm phiên hết hạn
+  9 revoked_at | TIMESTAMPTZ | Có thể null |  |  | Thời điểm phiên bị thu hồi
+  10 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tạo phiên
+  11 last_activity_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm hoạt động gần nhất
+TABLE 30 rows=15 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh khách hàng
+  2 user_id | INTEGER | Có thể null |  | users(id) | Tài khoản của khách hàng
+  3 full_name | VARCHAR(150) | Có thể null |  |  | Họ và tên khách hàng
+  4 created_at | TIMESTAMP | DEFAULT NOW() |  |  | Thời điểm tạo hồ sơ
+  5 email | VARCHAR(255) | Có thể null |  |  | Địa chỉ thư điện tử dạng rõ
+  6 phone | VARCHAR(30) | Có thể null |  |  | Số điện thoại dạng rõ
+  7 address | TEXT | Có thể null |  |  | Địa chỉ dạng rõ
+  8 encrypted_profile | TEXT | Có thể null |  |  | Toàn bộ hồ sơ đã mã hóa theo cấu trúc cũ
+  9 is_active | BOOLEAN | DEFAULT TRUE |  |  | Cho biết khách hàng đang hoạt động
+  10 updated_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm cập nhật hồ sơ
+  11 cccd_encrypted | TEXT | Có thể null |  |  | Số căn cước công dân đã mã hóa
+TABLE 31 rows=7 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | BIGSERIAL | NOT NULL; tự tăng | X |  | Mã định danh hạn mức lưu trữ
+  2 customer_id | INTEGER | NOT NULL; UNIQUE; ON DELETE CASCADE |  | customers(id) | Khách hàng được cấp dung lượng
+  3 quota_mb | NUMERIC(14,6) | NOT NULL; DEFAULT 500; CHECK > 0 |  |  | Dung lượng tối đa theo MB
+  4 used_mb | NUMERIC(14,6) | NOT NULL; DEFAULT 0; CHECK >= 0 và <= quota_mb |  |  | Dung lượng đã sử dụng theo MB
+  5 created_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW() |  |  | Thời điểm tạo hạn mức
+  6 updated_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW() |  |  | Thời điểm cập nhật hạn mức
+TABLE 32 rows=13 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh xe
+  2 brand | VARCHAR(80) | Có thể null |  |  | Hãng xe
+  3 model | VARCHAR(100) | Có thể null |  |  | Dòng hoặc mẫu xe
+  4 manufacture_year | INTEGER | Có thể null |  |  | Năm sản xuất
+  5 color | VARCHAR(50) | Có thể null |  |  | Màu sắc xe
+  6 price | NUMERIC(15,2) | Có thể null |  |  | Giá bán xe
+  7 status | VARCHAR(30) | DEFAULT 'available'; CHECK trạng thái hợp lệ |  |  | Trạng thái: AVAILABLE, RESERVED, SOLD, INSPECTION, MAINTENANCE hoặc INACTIVE
+  8 created_at | TIMESTAMP | DEFAULT NOW() |  |  | Thời điểm tạo bản ghi
+  9 vin | VARCHAR(50) | UNIQUE khi khác null |  |  | Số nhận dạng xe VIN
+  10 description | TEXT | Có thể null |  |  | Mô tả chi tiết xe
+  11 images | JSONB | DEFAULT '[]' |  |  | Danh sách thông tin hình ảnh xe
+TABLE 33 rows=11 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh phụ kiện
+  2 name | VARCHAR(150) | Có thể null |  |  | Tên phụ kiện
+  3 quantity | INTEGER | DEFAULT 0 |  |  | Số lượng theo cấu trúc cũ
+  4 price | NUMERIC(15,2) | Có thể null |  |  | Giá bán phụ kiện
+  5 sku | VARCHAR(80) | UNIQUE khi khác null |  |  | Mã quản lý kho SKU
+  6 stock | INTEGER | DEFAULT 0 |  |  | Số lượng tồn kho hiện tại
+  7 is_active | BOOLEAN | DEFAULT TRUE |  |  | Cho biết phụ kiện đang được kinh doanh
+  8 images | JSONB | DEFAULT '[]' |  |  | Danh sách thông tin hình ảnh phụ kiện
+  9 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tạo bản ghi
+  10 updated_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm cập nhật bản ghi
+TABLE 34 rows=11 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh đơn hàng
+  2 customer_id | INTEGER | Có thể null |  | customers(id) | Khách hàng đặt mua
+  3 vehicle_id | INTEGER | Có thể null |  | vehicles(id) | Xe được đặt mua
+  4 order_date | TIMESTAMP | DEFAULT NOW() |  |  | Ngày lập đơn theo cấu trúc ban đầu
+  5 status | VARCHAR(30) | DEFAULT 'pending'; CHECK trạng thái hợp lệ |  |  | Trạng thái: PENDING, CONFIRMED, CANCELLED hoặc COMPLETED
+  6 total_amount | NUMERIC(15,2) | DEFAULT 0 |  |  | Tổng giá trị đơn hàng
+  7 note | TEXT | Có thể null |  |  | Ghi chú của đơn hàng
+  8 created_by | INTEGER | Có thể null |  | users(id) | Người tạo đơn hàng
+  9 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tạo đơn hàng
+  10 updated_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm cập nhật đơn hàng
+TABLE 35 rows=14 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh hợp đồng
+  2 order_id | INTEGER | UNIQUE |  | orders(id) | Đơn hàng được lập hợp đồng
+  3 customer_id | INTEGER | Có thể null |  | customers(id) | Khách hàng ký hợp đồng
+  4 contract_number | VARCHAR(80) | UNIQUE |  |  | Số hợp đồng
+  5 total_amount | NUMERIC(15,2) | Có thể null |  |  | Tổng giá trị hợp đồng
+  6 status | VARCHAR(30) | DEFAULT 'draft'; CHECK trạng thái hợp lệ |  |  | Trạng thái: CREATED, DRAFT, APPROVED, SIGNED, CANCELLED hoặc COMPLETED
+  7 security_level_id | INTEGER | Có thể null |  | security_levels(id) | Cấp độ bảo mật của hợp đồng
+  8 created_at | TIMESTAMP | DEFAULT NOW() |  |  | Thời điểm tạo hợp đồng
+  9 terms | TEXT | Có thể null |  |  | Điều khoản hợp đồng
+  10 approved_by | INTEGER | Có thể null |  | users(id) | Người phê duyệt hợp đồng
+  11 approved_at | TIMESTAMPTZ | Có thể null |  |  | Thời điểm phê duyệt
+TABLE 36 rows=11 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh thanh toán
+  2 contract_id | INTEGER | Có thể null |  | contracts(id) | Hợp đồng được thanh toán
+  3 amount | NUMERIC(15,2) | Có thể null |  |  | Số tiền thanh toán
+  4 payment_method | VARCHAR(30) | Có thể null |  |  | Phương thức thanh toán theo cấu trúc cũ
+  5 payment_date | TIMESTAMP | DEFAULT NOW() |  |  | Ngày thanh toán theo cấu trúc cũ
+  6 status | VARCHAR(30) | Có thể null |  |  | Trạng thái thanh toán
+  7 method | VARCHAR(30) | Có thể null |  |  | Phương thức thanh toán hiện hành
+  8 reference | VARCHAR(100) | Có thể null |  |  | Mã tham chiếu giao dịch
+  9 paid_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm thanh toán
+  10 created_by | INTEGER | Có thể null |  | users(id) | Người ghi nhận thanh toán
+TABLE 37 rows=15 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh phiếu kiểm định
+  2 vehicle_id | INTEGER | CHECK khác null (NOT VALID) |  | vehicles(id) | Xe được kiểm định
+  3 contract_id | INTEGER | CHECK khác null (NOT VALID) |  | contracts(id) | Hợp đồng liên quan
+  4 inspector_id | INTEGER | Có thể null |  | users(id) | Người thực hiện kiểm định
+  5 result | VARCHAR(30) | Có thể null |  |  | Kết quả theo cấu trúc cũ
+  6 note | TEXT | Có thể null |  |  | Ghi chú theo cấu trúc cũ
+  7 inspection_date | TIMESTAMP | DEFAULT NOW() |  |  | Ngày kiểm định theo cấu trúc cũ
+  8 status | VARCHAR(20) | DEFAULT 'pending' |  |  | Trạng thái kiểm định
+  9 order_id | INTEGER | CHECK khác null (NOT VALID) |  | orders(id) | Đơn hàng liên quan
+  10 checklist | JSONB | DEFAULT '[]' |  |  | Danh sách hạng mục kiểm định
+  11 notes | TEXT | Có thể null |  |  | Nội dung ghi chú hiện hành
+TABLE 38 rows=9 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh hình ảnh
+  2 inspection_id | INTEGER | ON DELETE CASCADE |  | inspections(id) | Phiếu kiểm định sở hữu hình ảnh
+  3 image_url | TEXT | Có thể null |  |  | Đường dẫn ảnh theo cấu trúc cũ
+  4 url | TEXT | Có thể null |  |  | Đường dẫn ảnh hiện hành
+  5 public_id | TEXT | Có thể null |  |  | Định danh ảnh trên dịch vụ lưu trữ
+  6 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tải ảnh lên
+  7 size_bytes | BIGINT | Có thể null |  |  | Dung lượng ảnh theo byte
+  8 customer_id | INTEGER | ON DELETE SET NULL |  | customers(id) | Khách hàng sử dụng dung lượng lưu trữ
+TABLE 39 rows=13 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh nhật ký
+  2 user_id | INTEGER | Có thể null |  | users(id) | Người thực hiện thao tác
+  3 contract_id | INTEGER | Có thể null |  | contracts(id) | Hợp đồng liên quan
+  4 action | VARCHAR(50) | Có thể null |  |  | Tên hành động được ghi nhận
+  5 old_data | JSONB | Có thể null |  |  | Dữ liệu trước thay đổi theo cấu trúc cũ
+  6 new_data | JSONB | Có thể null |  |  | Dữ liệu sau thay đổi theo cấu trúc cũ
+  7 created_at | TIMESTAMP | DEFAULT NOW(); có index tổng hợp |  |  | Thời điểm phát sinh thao tác
+  8 entity_type | VARCHAR(80) | Có thể null; có index tổng hợp |  |  | Loại đối tượng bị tác động
+  9 entity_id | TEXT | Có thể null; có index tổng hợp |  |  | Định danh đối tượng bị tác động
+  10 old_values | JSONB | Có thể null |  |  | Giá trị trước thay đổi
+  11 new_values | JSONB | Có thể null |  |  | Giá trị sau thay đổi
+TABLE 40 rows=8 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh bản sao lưu
+  2 file_name | TEXT | NOT NULL |  |  | Tên tệp sao lưu
+  3 file_path | TEXT | NOT NULL |  |  | Đường dẫn lưu tệp
+  4 status | VARCHAR(20) | NOT NULL |  |  | Trạng thái bản sao lưu
+  5 size_bytes | BIGINT | Có thể null |  |  | Dung lượng tệp theo byte
+  6 created_by | INTEGER | Có thể null |  | users(id) | Người tạo bản sao lưu
+  7 created_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm tạo bản ghi
+TABLE 41 rows=8 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | BIGSERIAL | NOT NULL; tự tăng | X |  | Mã định danh lịch sử sao lưu
+  2 backup_record_id | INTEGER | ON DELETE SET NULL |  | backup_records(id) | Bản sao lưu liên quan
+  3 file_name | TEXT | NOT NULL |  |  | Tên tệp sao lưu
+  4 size | BIGINT | Có thể null |  |  | Dung lượng tệp theo byte
+  5 status | VARCHAR(30) | NOT NULL |  |  | Trạng thái thực hiện sao lưu
+  6 created_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW(); có index |  |  | Thời điểm bắt đầu sao lưu
+  7 completed_at | TIMESTAMPTZ | Có thể null |  |  | Thời điểm hoàn tất sao lưu
+TABLE 42 rows=6 cols=6
+  0 Tên thuộc tính | Kiểu dữ liệu | Ràng buộc | Khóa chính | Khóa ngoại | Mô tả
+  1 id | SMALLINT |  | X |  | Mã định danh cấu hình sao lưu
+  2 enabled | BOOLEAN |  |  |  | Trạng thái bật hoặc tắt chức năng sao lưu tự động
+  3 hour | SMALLINT |  |  |  | Giờ hệ thống thực hiện sao lưu tự động
+  4 retention_day | INTEGER |  |  |  | Số ngày lưu giữ các bản sao lưu trước khi xóa
+  5 updated_at | TIMESTAMPTZ |  |  |  | Thời điểm cấu hình sao lưu được cập nhật gần nhất
+TABLE 43 rows=8 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | SERIAL | NOT NULL; tự tăng | X |  | Mã định danh cấu hình
+  2 cpu_threshold | NUMERIC(5,2) | DEFAULT 85 |  |  | Ngưỡng sử dụng CPU theo phần trăm
+  3 memory_threshold | NUMERIC(5,2) | DEFAULT 85 |  |  | Ngưỡng sử dụng bộ nhớ theo phần trăm
+  4 load_threshold | NUMERIC(8,2) | DEFAULT 5 |  |  | Ngưỡng tải hệ thống
+  5 updated_by | INTEGER | Có thể null |  | users(id) | Người cập nhật cấu hình
+  6 updated_at | TIMESTAMPTZ | DEFAULT NOW() |  |  | Thời điểm cập nhật cấu hình
+  7 response_time_threshold_ms | NUMERIC(10,2) | DEFAULT 2000 |  |  | Ngưỡng thời gian phản hồi theo mili giây
+TABLE 44 rows=9 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | BIGSERIAL | NOT NULL; tự tăng | X |  | Mã định danh cảnh báo
+  2 metric | VARCHAR(50) | NOT NULL |  |  | Tên chỉ số giám sát
+  3 measured_value | NUMERIC(14,2) | NOT NULL |  |  | Giá trị đo được
+  4 threshold_value | NUMERIC(14,2) | NOT NULL |  |  | Giá trị ngưỡng
+  5 message | TEXT | NOT NULL |  |  | Nội dung cảnh báo
+  6 delivery_status | VARCHAR(30) | NOT NULL; DEFAULT 'logged' |  |  | Trạng thái gửi hoặc ghi nhận cảnh báo
+  7 created_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW(); có index |  |  | Thời điểm tạo cảnh báo
+  8 updated_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW() |  |  | Thời điểm cập nhật cảnh báo
+TABLE 45 rows=10 cols=6
+  0 Tên thuộc / tính | Kiểu dữ liệu | Ràng buộc | Khóa / chính | Khóa ngoại | Mô tả
+  1 id | BIGSERIAL | NOT NULL; tự tăng | X |  | Mã định danh thông báo
+  2 user_id | INTEGER | NOT NULL; ON DELETE CASCADE; có index |  | users(id) | Người nhận thông báo
+  3 title | VARCHAR(180) | NOT NULL |  |  | Tiêu đề thông báo
+  4 message | TEXT | NOT NULL |  |  | Nội dung thông báo
+  5 type | VARCHAR(30) | NOT NULL |  |  | Loại thông báo
+  6 reference_id | INTEGER | Có thể null |  |  | Mã đối tượng nghiệp vụ liên quan
+  7 is_read | BOOLEAN | NOT NULL; DEFAULT FALSE; có index |  |  | Trạng thái đã đọc
+  8 created_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW(); có index |  |  | Thời điểm tạo thông báo
+  9 updated_at | TIMESTAMPTZ | NOT NULL; DEFAULT NOW() |  |  | Thời điểm cập nhật thông báo
+TABLE 46 rows=5 cols=5
+  0 Nhóm thiết bị /  | VLAN | Mạng | Gateway | Địa chỉ mẫu
+  1 Quản trị viên | 10 | 192.168.10.0/24 | 192.168.10.1 | PC Admin: 192.168.10.10
+  2 Nhân viên | 20 | 192.168.20.0/24 | 192.168.20.1 | PC Staff: 192.168.20.10
+  3 Khách hàng | 30 | 192.168.30.0/24 | 192.168.30.1 | PC Customer: 192.168.30.10
+  4 Máy chủ | 40 | 192.168.40.0/24 | 192.168.40.1 | Backend: .40.10; Database: .40.20
+TABLE 47 rows=8 cols=3
+  0 Trường hợp kiểm thử /  | Kết quả mong đợi | Kết quả thực tế
+  1 Admin truy cập Backend | Thành công | Điền sau khi kiểm thử
+  2 Staff truy cập Backend | Thành công | Điền sau khi kiểm thử
+  3 Customer truy cập Web/API Backend | Thành công | Điền sau khi kiểm thử
+  4 Customer ping hoặc truy cập Database | Bị chặn | Điền sau khi kiểm thử
+  5 Customer truy cập VLAN Admin/Staff | Bị chặn | Điền sau khi kiểm thử
+  6 SSH vào Router từ VLAN Admin | Thành công | Điền sau khi kiểm thử
+  7 SSH vào Router từ VLAN Customer | Bị từ chối | Điền sau khi kiểm thử
+TABLE 48 rows=6 cols=3
+  0 Chỉ số | Cách tính | Ngưỡng mặc định
+  1 CPU | Chênh lệch thời gian CPU giữa hai lần lấy mẫu (5 giây/lần) | 85%
+  2 RAM | Dùng cgroup nếu có giới hạn | 85%
+  3 Load average | os.loadavg() chia số lõi CPU | 5 trên mỗi lõi
+  4 Thời gian phản hồi | Phân vị 95 (p95) trong cửa sổ 60 giây, cần tối thiểu 5 mẫu | 2000 ms
+  5 Kết nối CSDL | Tỷ lệ kết nối đang dùng trên tối đa, tính 100% nếu có yêu cầu phải chờ | 80%
+TABLE 49 rows=14 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Đăng nhập thành công. | Tài khoản admin hợp lệ | Nhập email đúng. / Nhập mật khẩu đúng. / Bấm “Đăng nhập” | Thông báo “Đăng nhập thành công”, chuyển tới trang dashboard | PASS
+  2 TC02 | Sai mật khẩu | Tài khoản tồn tại | Nhập email đúng. / Nhập mật khẩu sai. / Bấm “Đăng nhập” | Thông báo Email hoặc mật khẩu không đúng | PASS
+  3 TC03 | Email không tồn tại | Email chưa có trong hệ thống | Nhập email chưa đăng ký.  / Nhập mật khẩu bất kỳ.  / Nhấn “Đăng nhập” | Thông báo Email hoặc mật khẩu không đúng | PASS
+  4 TC04 | Email sai định dạng |  | Nhập email sai định dạng.  / Nhập mật khẩu bất kỳ.  / Nhấn “Đăng nhập” | Trình duyệt chặn gửi và báo email không hợp lệ | PASS
+  5 TC05 | Để trống email |  | Bỏ trong ô Email. / Nhập mật khẩu. / Bấm “Đăng nhập” | Hiện cảnh báo “Vui lòng nhập đầy đủ thông tin” | PASS
+  6 TC06 | Để trống mật khẩu |  | Nhập Email. / Bỏ trống ô mật khẩu. / Bấm “Đăng nhập” | Hiện cảnh báo “Vui lòng nhập đầy đủ thông tin” | PASS
+  7 TC07 | Tài khoản bị khóa | Admin đã khóa tài khoản này | Nhập đúng email và mật khẩu. / Bấm “Đăng nhập” | Thông báo “Tài khoản của bạn đang bị khoá tạm thời” | PASS
+  8 TC08 | Khách hàng đăng nhập web quản trị | Tài khoản vai trò khách hàng | Nhập đúng email và mật khẩu của khách hàng. / Bấm “Đăng nhập” | Hiện cảnh báo “Bạn không có quyền truy cập trang quản trị.” | PASS
+  9 TC09 | Truy cập trang trong khi chưa đăng nhập | Chưa đăng nhập | Gõ trên thanh địa chỉ /admin/dashboard | Chuyển về trang đăng nhập | PASS
+  10 TC10 | Đăng xuất | Đang đăng nhập | 1. Chọn “Đăng xuất” | Về trang đăng nhập, Back không vào lại được dashboard | PASS
+  11 TC11 | Nhân viên vào các trang chỉ dành cho admin | Đăng nhập bằng nhân viên | 1. Gõ /admin/backups trên thanh địa chỉ | Bị chuyển về /admin/dashboard | PASS
+TABLE 50 rows=13 cols=7
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test | Kết quả test
+  1 TC01 | Đăng nhập thành công | Tài khoản khách hợp lệ | Nhập email đúng. / Nhập mật khẩu đúng. / Bấm “Đăng nhập” | Vào màn hình trang chủ của ứng dụng | Vào màn hình trang chủ của ứng dụng | PASS
+  2 TC02 | Sai mật khẩu | Tài khoản tồn tại | Nhập email đúng. / Nhập mật khẩu sai. / Bấm “Đăng nhập” | Hiện chữ đỏ “Email hoặc mật khẩu không đúng” | Hiện chữ đỏ “Email hoặc mật khẩu không đúng” | PASS
+  3 TC03 | Email không tồn tại | Email chưa đăng ký | Nhập email chưa đăng ký.  / Nhập mật khẩu bất kỳ.  / Nhấn “Đăng nhập” | Hiện “Email hoặc mật khẩu không đúng” | Hiện “Email hoặc mật khẩu không đúng” | PASS
+  4 TC04 | Email sai định dạng |  | Nhập email sai định dạng.  / Nhập mật khẩu bất kỳ.  / Nhấn “Đăng nhập” | Hiện “Email hoặc mật khẩu không đúng” | Hiện “Email hoặc mật khẩu không đúng” | PASS
+  5 TC05 | Để trống email |  | Bỏ trong ô Email. / Nhập mật khẩu. / Bấm “Đăng nhập” | Không đăng nhập được | Không đăng nhập được | PASS
+  6 TC06 | Để trống mật khẩu |  | Nhập Email. / Bỏ trống ô mật khẩu. / Bấm “Đăng nhập” | Không đăng nhập được | Không đăng nhập được | PASS
+  7 TC07 | Sai mật khẩu quá số lần quy định | Tài khoản khách còn hoạt động | Nhập đúng email. / Nhập sai mật khẩu. / Bấm “đăng nhập”, lặp lại tới lần thứ 5 | Thông báo đăng nhập sai quá số lần quy định, khoá đăng nhập | Thông báo đăng nhập sai quá số lần quy định, khoá đăng nhập | PASS
+  8 TC08 | Đăng nhập khi đang bị khóa | Tài khoản đang bị khóa | Nhập đúng email và mật khẩu. / Bấm “đăng nhập” | Nút đăng nhập bị vô hiệu hoá, không đăng nhập được | Nút đăng nhập bị vô hiệu hoá, không đăng nhập được | PASS
+  9 TC09 | Tự giữ đăng nhập khi mở lại app | Đã đăng nhập | Tắt hẳn ứng dụng / Mở lại ứng dụng | Vào thẳng Trang chủ, không phải đăng nhập lại | Vào thẳng Trang chủ, không phải đăng nhập lại | PASS
+  10 TC10 | Đăng xuất | Đang đăng nhập | Vào tap “tài khoản” / Bấm “đăng xuất” / Tắt và mở lại app | Quay lại màn hình “đăng nhập” | Quay lại màn hình “đăng nhập” | PASS
+  11 TC11 | Đăng nhập trên thiết bị thứ hai | Cùng tài khoản khách, 2 thiết bị cùng loại (máy tính hoặc điện thoại) | Đăng nhập trên thiết bị điện thoại hoặc máy tính thứ nhất. / Đăng nhập cùng tài khoản trên thiết bị điện thoại hoặc máy tính thứ hai. / Thao tác trên thiết bị t | Thiết bị thứ nhất bị quay lại màn hình đăng nhập, thiết bị thứ hai vẫn dùng bình thường | Thiết bị thứ nhất bị quay lại màn hình đăng nhập, thiết bị thứ hai vẫn dùng bình thường | PASS
+TABLE 51 rows=13 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Đăng ký thành công | Email chưa đăng ký | Chọn “Đăng ký tài khoản” / Nhập Email mới, SĐT, mật khẩu đúng chuẩn. / Bấm nút “Đăng ký” | Thống báo đăng ký tài khoản thành công và chuyển qua màn hình “Đăng nhập” | PASS
+  2 TC02 | Để trống họ tên |  | Để trống họ tên / Nhập hợp lệ các trường còn lại / Bấm nút “Đăng ký” | Cảnh báo “Vui lòng nhập họ và tên” | PASS
+  3 TC03 | Để trống email |  | Để trống email / Nhập các trường khác hợp lệ / Bấm nút “Đăng ký” | Cảnh báo “Vui lòng nhập email” | PASS
+  4 TC04 | Email sai định dạng |  | Nhập email sai định dạng / Nhập các trường khác hợp lệ. / Bấm nút “Đăng ký” | Cảnh báo “email không đúng định dạng” | PASS
+  5 TC05 | Email đã tồn tại | Email đã đăng ký | Nhập email sai định dạng / Nhập các trường khác hợp lệ. / Bấm nút “Đăng ký” | Cảnh báo “email này đã được sử dụng” | PASS
+  6 TC06 | Để trống số điện thoại |  | Bỏ trống SĐT / Bấm nút “Đăng ký” | Cảnh báo “Vui lòng nhập số điện thoại” | PASS
+  7 TC07 | Số điện thoại sai định dạng |  | Nhập một SĐT bất kỳ sai định dạng / Bấm nút “Đăng ký” | Cảnh báo “Số điện thoại phải có 10 số, bắt đầu từ 03, 05, 07, 08, 09” | PASS
+  8 TC08 | Để trống mật khẩu |  | Bỏ trống SĐT / Bấm nút “Đăng ký” | Cảnh báo “Vui lòng nhập mật khẩu” | PASS
+  9 TC09 | Mật khẩu quá ngắn |  | Nhập mật khẩu ngắn hơn 6 ký tự / Bấm nút “Đăng ký” | Cảnh báo “Mật khẩu phải có ít nhất 6 ký tự” | PASS
+  10 TC10 | Để trống nhập lại mật khẩu |  | Nhập mật khẩu, bỏ trống ô nhập lại mật khẩu / Bấm nút “Đăng ký” | Cảnh báo “Vui lòng nhập lại mật khẩu” | PASS
+  11 TC11 | Nhập lại mật khẩu không khớp |  | Nhập mật khẩu và nhập lại không khớp / Bấm nút “Đăng ký” | Cảnh báo “Mật khẩu không khớp” | PASS
+TABLE 52 rows=6 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Xem danh sách xe/phụ kiện | Có dữ liệu xe/phụ kiện, đã đăng nhập | Mở “danh sách xe/phụ kiện” | Hiển thị danh sách các xe/phụ kiện hiện có | PASS
+  2 TC02 | Hiển thị trạng thái xe/phụ kiện | Có xe/phụ kiện còn hàng và xe đã đặt hoặc đã bán, phụ kiện hết hàng | Mở “danh sách xe/phụ kiên” / Xem trạng thái của xe/phụ kiện. | Thấy được trạng thái của tất cả các xe/phụ kiện | PASS
+  3 TC03 | Tìm kiếm có kết quả | Có dữ liệu | Nhập tên hãng xe/phụ kiện cần tìm | Hiển thị các xe/phụ kiện khớp | PASS
+  4 TC04 | Tìm kiếm không có kết quả |  | Nhập một ký tự bất kỳ | Thông báo “Thông tìm thấy xe/phụ kiện phù hợp” | PASS
+  5 TC05 | Xem chi tiết xe/phụ kiện |  | Bấm vào một xe/phụ kiện bất kỳ. / Xem thông tin chi tiết của xe/phụ kiện. | Hiển thị toàn bộ thông tin của xe/phụ kiện | PASS
+TABLE 53 rows=6 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Đặt xe thành công | Xe trạng thái “Còn hàng”, đã đăng nhập | 1. Mở chi tiết xe, bấm “Đặt hàng”. / 2. Kiểm tra màn hình “Xác nhận đặt hàng”. / 3. Bấm “Xác nhận đặt hàng”. / 4. Bấm “Xem đơn hàng”. | Màn hình xác nhận hiển thị thông tin xe và khách hàng. Nhân viên sẽ liên hệ để xác nhận đơn | PASS
+  2 TC02 | Xe chuyển sang trạng thái giữ chỗ | Đã đặt xe ở TC01 | 1. Mở “Danh sách xe” trên app. / 2. Đăng nhập Web admin, mở trang Đơn hàng. | Thẻ xe vừa đặt hiển thị nhãn “Liên hệ”. Web có đơn mới ở trạng thái “chờ xác nhận”. | PASS
+  3 TC03 | Đặt xe đã được đặt | Xe hiển thị nhãn “Liên hệ” | 1. Mở chi tiết xe. / 2. Bấm “Đặt hàng”. / 3. Bấm “Xác nhận đặt hàng”. | Thông báo “Không thể đặt xe - Xe đã được đặt hoặc không còn khả dụng”, không tạo đơn mới. | PASS
+  4 TC04 | Chưa có đơn hàng | Tài khoản mới, chưa đặt xe/phụ kiện | 1. Mở “Đơn hàng”. | Hiển thị “Bạn chưa có đơn hàng nào” | PASS
+  5 TC05 | Cập nhật trạng thái khi nhân viên xác nhận | Có đơn xe “Chờ xác nhận” | 1. Nhân viên xác nhận đơn trên Web admin. | Đơn chuyển sang “Đã xác nhận” | PASS
+TABLE 54 rows=7 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Đặt phụ kiện thành công | Phụ kiện tồn kho ≥ 1, đã đăng nhập | 1. Mở chi tiết phụ kiện, chọn số lượng. / 2. Bấm đặt hàng và xác nhận. / 3. Bấm “Chi tiết đơn hàng”. | Đặt phụ kiện thành công ở trạng thái “chờ xác nhận” | PASS
+  2 TC02 | Đặt nhiều sản phẩm, trừ tồn kho | Ghi lại tồn kho ban đầu N | 1. Chọn số lượng nhiều. / 2. Đặt hàng và xác nhận. / 3. Xem lại chi tiết phụ kiện. | Tổng tiền = đơn giá × số lượng; tồn kho còn N − m. | PASS
+  3 TC03 | Số lượng vượt tồn kho | Khách đang mở màn hình đặt; admin giảm tồn kho trên Web xuống thấp hơn số lượng chọn | 1. Bấm xác nhận đặt hàng. | Hộp thoại “Không thể đặt hàng - Số lượng tồn kho không đủ”, không tạo đơn. | PASS
+  4 TC04 | Hủy đơn chờ xác nhận | Có đơn phụ kiện “Chờ xác nhận” | 1. Mở chi tiết đơn phụ kiện. / 2. Bấm “Hủy đặt hàng”. | Hộp thoại “Đã hủy - Đơn hàng phụ kiện đã được hủy.”, hiện trạng thái “Đã hủy” | PASS
+  5 TC05 | Hoàn tồn kho khi hủy | Đã hủy đơn ở TC04 | 1. Mở chi tiết phụ kiện tương ứng. / 2. Đối chiếu “Tồn kho”. | Tồn kho trở lại bằng giá trị trước khi đặt. | PASS
+  6 TC06 | Không hủy đơn đã xử lý | Nhân viên đã xác nhận đơn trên Web admin | 1. Làm mới và mở chi tiết đơn phụ kiện. | Trạng thái “Đã xác nhận”, không có nút “Hủy đặt hàng’ | PASS
+TABLE 55 rows=16 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Xem danh sách xe | Không yêu cầu đăng nhập | 1. Gửi GET /api/vehicles. / 2. Kiểm tra danh sách trả về. | Hiển thị danh sách xe cùng trạng thái, giá và hình ảnh. | Pass
+  2 TC02 | Tìm kiếm và lọc xe | Có dữ liệu xe trong hệ thống | 1. Gửi GET /api/vehicles với search hoặc status. / 2. Kiểm tra kết quả. | Chỉ trả về xe phù hợp từ khóa hoặc trạng thái yêu cầu. | Pass
+  3 TC03 | Thêm xe hợp lệ | Đăng nhập admin, manager hoặc staff; VIN chưa tồn tại | 1. Gửi POST /api/vehicles. / 2. Truyền VIN, hãng, model, năm, màu, giá và trạng thái. / 3. Kiểm tra response. | Tạo xe với HTTP 201; dữ liệu lưu đúng; trạng thái mặc định hoặc chỉ định hợp lệ. | Pass
+  4 TC04 | Thêm xe có giá âm | Đăng nhập hợp lệ; VIN mới | 1. Gửi POST /api/vehicles với price < 0. / 2. Kiểm tra response và dữ liệu. | Hệ thống phải từ chối với HTTP 400 và không tạo xe. | Fail
+  5 TC05 | Thêm xe thiếu hãng hoặc model | Đăng nhập hợp lệ; VIN mới | 1. Bỏ trường brand hoặc model. / 2. Gửi POST /api/vehicles. / 3. Kiểm tra response. | Hệ thống phải từ chối với HTTP 400 và báo trường bắt buộc. | Fail
+  6 TC06 | Thêm xe trùng VIN | Đã có xe sử dụng cùng VIN | 1. Gửi POST /api/vehicles với VIN đã tồn tại. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409 và thông báo dữ liệu đã tồn tại. | Pass
+  7 TC07 | Cập nhật thông tin xe | Xe tồn tại; đăng nhập đúng quyền | 1. Gửi PUT /api/vehicles/{id}. / 2. Thay đổi giá, màu hoặc mô tả. / 3. Mở lại chi tiết xe. | Thông tin được cập nhật; HTTP 200; các trường không gửi giữ nguyên. | Pass
+  8 TC08 | Upload ảnh xe hợp lệ | Ảnh JPEG, PNG hoặc WEBP; mỗi file không quá 5 MB | 1. Chọn Body form-data. / 2. Thêm một hoặc nhiều field images. / 3. Gửi POST hoặc PUT xe. | Ảnh được upload; response chứa URL và public_id; tối đa 10 ảnh. | Pass
+  9 TC09 | Upload sai định dạng ảnh xe | File không phải JPEG, PNG hoặc WEBP | 1. Chọn file PDF hoặc TXT cho field images. / 2. Gửi request. | Hệ thống từ chối với HTTP 400 và thông báo định dạng không hợp lệ. | Pass
+  10 TC10 | Upload ảnh vượt giới hạn | File lớn hơn 5 MB hoặc nhiều hơn 10 file | 1. Chọn file vượt giới hạn. / 2. Gửi request upload. | Hệ thống từ chối với HTTP 400; không lưu ảnh vượt giới hạn. | Pass
+  11 TC11 | Đổi trạng thái xe hợp lệ | Xe tồn tại; trạng thái đích thuộc danh sách cho phép | 1. Gửi PATCH /api/vehicles/{id}/status. / 2. Truyền status hợp lệ. / 3. Kiểm tra xe. | Trạng thái xe được cập nhật đúng. | Pass
+TABLE 56 rows=14 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Xem danh sách phụ kiện | Không yêu cầu đăng nhập | 1. Gửi GET /api/accessories. / 2. Kiểm tra danh sách. | Hiển thị tên, SKU, giá, tồn kho, trạng thái và hình ảnh. | Pass
+  2 TC02 | Thêm phụ kiện hợp lệ | Đăng nhập admin, manager hoặc staff; SKU mới | 1. Gửi POST /api/accessories. / 2. Truyền name, sku, price, stock và is_active. / 3. Kiểm tra response. | Tạo phụ kiện với HTTP 201; thông tin và tồn kho được lưu đúng. | Pass
+  3 TC03 | Thêm phụ kiện có giá âm | Đăng nhập hợp lệ | 1. Gửi POST với price < 0. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400; không tạo phụ kiện. | Pass
+  4 TC04 | Thêm phụ kiện có tồn kho âm | Đăng nhập hợp lệ | 1. Gửi POST với stock < 0. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400 và thông báo tồn kho phải là số nguyên không âm. | Pass
+  5 TC05 | Tên phụ kiện là chuỗi rỗng | Đăng nhập hợp lệ | 1. Gửi POST với name là chuỗi rỗng. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400 và yêu cầu nhập tên phụ kiện. | Pass
+  6 TC06 | Bỏ hoàn toàn trường tên phụ kiện | Đăng nhập hợp lệ; vẫn có SKU, giá và tồn kho | 1. Không gửi field name. / 2. Gửi POST /api/accessories. / 3. Kiểm tra response. | Hệ thống phải từ chối với HTTP 400 vì thiếu tên bắt buộc. | Fail
+  7 TC07 | Thêm phụ kiện trùng SKU | Đã có phụ kiện sử dụng cùng SKU | 1. Gửi POST với SKU đã tồn tại. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409. | Pass
+  8 TC08 | Cập nhật phụ kiện | Phụ kiện tồn tại; đăng nhập đúng quyền | 1. Gửi PUT /api/accessories/{id}. / 2. Thay đổi giá, stock hoặc trạng thái. / 3. Kiểm tra chi tiết. | Các trường được cập nhật đúng; giá và stock vẫn phải không âm. | Pass
+  9 TC09 | Upload ảnh phụ kiện | Ảnh JPEG, PNG hoặc WEBP; không quá 5 MB mỗi file | 1. Dùng form-data. / 2. Thêm field images. / 3. Gửi POST hoặc PUT. | Ảnh được upload và trả về trong danh sách images; tối đa 10 file. | Pass
+  10 TC10 | Upload ảnh phụ kiện không hợp lệ | File sai MIME hoặc vượt giới hạn | 1. Chọn file không hỗ trợ hoặc quá 5 MB. / 2. Gửi request. | Hệ thống từ chối với HTTP 400; không lưu file. | Pass
+  11 TC11 | Xóa một ảnh phụ kiện | Phụ kiện có ảnh và public_id hợp lệ | 1. Gửi DELETE /api/accessories/{id}/images. / 2. Truyền public_id. / 3. Kiểm tra dữ liệu. | Ảnh bị xóa; danh sách images và dung lượng lưu trữ được cập nhật. | Pass
+TABLE 57 rows=12 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Xem danh sách khách hàng | Đăng nhập admin, manager hoặc staff | 1. Gửi GET /api/customers. / 2. Kiểm tra danh sách và phân trang. | Hiển thị items, page, limit, total và trạng thái tài khoản của khách hàng. | Pass
+  2 TC02 | Tìm kiếm khách hàng theo tên | Có khách hàng phù hợp trong hệ thống | 1. Gửi GET /api/customers?search={tên}. / 2. Kiểm tra kết quả. | Chỉ trả về khách hàng có full_name phù hợp từ khóa. | Pass
+  3 TC03 | Xem chi tiết khách hàng | Khách hàng tồn tại; đăng nhập đúng quyền | 1. Gửi GET /api/customers/{id}. / 2. Kiểm tra dữ liệu. | Hiển thị đúng hồ sơ khách hàng; HTTP 200. | Pass
+  4 TC04 | Thông tin nhạy cảm được giải mã khi hiển thị | Hồ sơ email, phone, address hoặc CCCD đã được mã hóa | 1. Gửi GET danh sách hoặc chi tiết khách hàng. / 2. So sánh với dữ liệu ban đầu. | Response hiển thị giá trị đã giải mã; không trả trực tiếp chuỗi mã hóa cho người dùng có quyền. | Pass
+  5 TC05 | Cập nhật khách hàng | Khách hàng tồn tại; đăng nhập đúng quyền | 1. Gửi PUT /api/customers/{id}. / 2. Thay đổi họ tên, email, phone hoặc address. / 3. Kiểm tra response. | Dữ liệu được cập nhật; thông tin liên hệ tiếp tục được mã hóa khi lưu. | Pass
+  6 TC06 | Mã hóa hồ sơ bổ sung | Có PROFILE_ENCRYPTION_KEY; tài khoản admin hoặc manager | 1. Gửi POST /api/customers/{id}/encrypt-profile. / 2. Truyền object profile. / 3. Kiểm tra response. | Hồ sơ nhạy cảm được mã hóa và lưu thành công; HTTP 200. | Pass
+  7 TC07 | Giải mã hồ sơ bổ sung | Khách hàng có encrypted_profile; đăng nhập admin hoặc manager | 1. Gửi GET /api/customers/{id}/encrypted-profile. / 2. Kiểm tra profile. | Trả về đúng nội dung profile sau giải mã; không lộ khóa mã hóa. | Pass
+  8 TC08 | Nhân viên vô hiệu hóa khách hàng | Đăng nhập staff | 1. Gửi DELETE /api/customers/{id}. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 403. | Pass
+  9 TC09 | Admin hoặc manager vô hiệu hóa khách hàng | Khách hàng tồn tại; đăng nhập admin hoặc manager | 1. Gửi DELETE /api/customers/{id}. / 2. Kiểm tra lại hồ sơ. | Khách hàng được soft delete bằng is_active = false; dữ liệu không bị xóa vật lý. | Pass
+  10 TC10 | Người chưa đăng nhập xem khách hàng | Không gửi access token | 1. Gửi GET /api/customers. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 401. | Pass
+  11 TC11 | Mở khoá tài khoản khách hàng | Tài khoản khách hàng đang bị khoá, đăng nhập bằng admin | Gửi PATCH /api/customers/{id}/unlock.  / Kiểm tra response.  / Đăng nhập lại bằng tài khoản khách. | HTTP 200; is_locked = false, số lần nhập sai về 0; audit log UNLOCK được tạo; khách đăng nhập lại được. | Pass
+TABLE 58 rows=16 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Xem danh sách nhân viên | Đăng nhập admin | 1. Gửi GET /api/employees. / 2. Kiểm tra danh sách và phân trang. | Hiển thị nhân viên cùng role, trạng thái tài khoản và nhãn bảo mật. | Pass
+  2 TC02 | Tìm kiếm nhân viên | Có dữ liệu nhân viên | 1. Gửi GET /api/employees?search={từ khóa}. / 2. Kiểm tra kết quả. | Tìm theo mã nhân viên, họ tên, email hoặc phòng ban. | Pass
+  3 TC03 | Xem chi tiết nhân viên | Nhân viên tồn tại; đăng nhập admin | 1. Gửi GET /api/employees/{id}. / 2. Kiểm tra dữ liệu. | Hiển thị đầy đủ hồ sơ, trạng thái tài khoản và nhãn MAC. | Pass
+  4 TC04 | Thêm nhân viên hợp lệ | Đăng nhập admin; mã và email chưa tồn tại; nhãn MAC hợp lệ | 1. Gửi POST /api/employees. / 2. Truyền employeeCode, fullName, email, password và securityLevelId. / 3. Kiểm tra response. | Tạo nhân viên và tài khoản STAFF với HTTP 201; tài khoản ở trạng thái ACTIVE. | Pass
+  5 TC05 | Mật khẩu nhân viên quá ngắn | Đăng nhập admin | 1. Gửi POST với password dưới 8 ký tự. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400. | Pass
+  6 TC06 | Email nhân viên sai định dạng | Đăng nhập admin | 1. Gửi POST với email không đúng định dạng. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400 và báo email không hợp lệ. | Pass
+  7 TC07 | Thêm nhân viên trùng email | Đã có nhân viên hoặc người dùng dùng email đó | 1. Gửi POST với email đã tồn tại. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409. | Pass
+  8 TC08 | Thêm nhân viên trùng mã | Đã có employee_code giống nhau | 1. Gửi POST với employeeCode đã tồn tại. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409. | Pass
+  9 TC09 | Cập nhật nhân viên | Nhân viên tồn tại; đăng nhập admin | 1. Gửi PUT /api/employees/{id}. / 2. Sửa họ tên, email, phone, chức vụ hoặc phòng ban. / 3. Kiểm tra tài khoản liên kết. | Hồ sơ nhân viên và thông tin user liên kết được cập nhật đồng bộ. | Pass
+  10 TC10 | Khóa tài khoản nhân viên | Nhân viên đang hoạt động | 1. Gửi POST /api/employees/{id}/lock. / 2. Kiểm tra trạng thái và phiên đăng nhập. | Tài khoản chuyển INACTIVE; is_active = false; toàn bộ phiên đang hoạt động bị thu hồi. | Pass
+  11 TC11 | Đăng nhập bằng tài khoản đã khóa | Tài khoản nhân viên đã bị khóa | 1. Gửi POST /api/auth/login bằng tài khoản đó. / 2. Kiểm tra response. | Hệ thống từ chối đăng nhập; không cấp access token. | Pass
+TABLE 59 rows=13 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Tạo đơn đặt xe hợp lệ | Khách hàng tồn tại; xe ở trạng thái available | 1. Gửi POST /api/orders. / 2. Truyền customer_id, vehicle_id và note. / 3. Kiểm tra response và trạng thái xe. | Tạo đơn thành công với HTTP 201; đơn ở trạng thái pending; xe chuyển sang reserved. | Pass
+  2 TC02 | Đặt xe không còn khả dụng | Xe đang reserved, sold hoặc maintenance | 1. Chọn xe không ở trạng thái available. / 2. Gửi POST /api/orders. / 3. Kiểm tra mã lỗi. | Hệ thống từ chối với HTTP 409 và thông báo xe không còn khả dụng. | Pass
+  3 TC03 | Xem danh sách đơn đặt xe | Đăng nhập bằng tài khoản admin, manager hoặc staff | 1. Gửi GET /api/orders. / 2. Kiểm tra danh sách trả về. | Hiển thị danh sách đơn cùng thông tin xe, khách hàng và trạng thái kiểm định. | Pass
+  4 TC04 | Xác nhận đơn đang chờ | Đơn ở trạng thái pending | 1. Gửi POST /api/orders/{id}/confirm. / 2. Kiểm tra trạng thái đơn và xe. | Đơn chuyển sang confirmed; xe tiếp tục ở trạng thái reserved. | Pass
+  5 TC05 | Xác nhận lại đơn đã xác nhận | Đơn đã ở trạng thái confirmed | 1. Gửi lại POST /api/orders/{id}/confirm. / 2. Kiểm tra response. | Hệ thống từ chối chuyển trạng thái không hợp lệ với HTTP 409. | Pass
+  6 TC06 | Cập nhật ghi chú đơn | Đơn ở trạng thái pending hoặc confirmed | 1. Gửi PUT /api/orders/{id}. / 2. Truyền note mới. / 3. Mở lại chi tiết đơn. | Ghi chú được cập nhật; trạng thái và tổng tiền của đơn không thay đổi. | Pass
+  7 TC07 | Hoàn tất đơn khi chưa kiểm định | Đơn confirmed nhưng chưa có phiếu kiểm định PASS | 1. Gửi POST /api/orders/{id}/complete. / 2. Kiểm tra mã lỗi. | Hệ thống từ chối với HTTP 409 và thông báo xe chưa kiểm định đạt. | Pass
+  8 TC08 | Hoàn tất đơn sau kiểm định PASS | Đơn confirmed; phiếu kiểm định mới nhất có trạng thái passed | 1. Gửi POST /api/orders/{id}/complete. / 2. Kiểm tra đơn và xe. | Đơn chuyển sang completed; xe chuyển sang sold; audit log được ghi nhận. | Pass
+  9 TC09 | Hủy đơn đang chờ | Đơn ở trạng thái pending | 1. Gửi POST /api/orders/{id}/cancel. / 2. Kiểm tra trạng thái đơn. / 3. Kiểm tra lại xe. | Đơn chuyển sang cancelled; xe được trả về trạng thái available. | Pass
+  10 TC10 | Hủy đơn đã xác nhận | Đơn ở trạng thái confirmed và chưa completed | 1. Gửi POST /api/orders/{id}/cancel. / 2. Kiểm tra trạng thái đơn và xe. | Đơn chuyển sang cancelled; xe trở lại available. | Pass
+  11 TC11 | Hủy đơn đã hoàn tất | Đơn ở trạng thái completed | 1. Gửi POST /api/orders/{id}/cancel. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409; đơn và trạng thái xe không thay đổi. | Pass
+TABLE 60 rows=13 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Khách hàng đặt phụ kiện hợp lệ | Khách hàng đã đăng nhập; phụ kiện còn đủ tồn kho | 1. Gửi POST /api/customer/accessory-orders. / 2. Truyền accessory_id và quantity. / 3. Kiểm tra đơn và tồn kho. | Tạo đơn với HTTP 201; trạng thái pending; tồn kho giảm đúng quantity. | Pass
+  2 TC02 | Xem danh sách đơn phụ kiện | Đăng nhập bằng admin, manager hoặc staff | 1. Gửi GET /api/accessory-orders. / 2. Kiểm tra danh sách trả về. | Hiển thị danh sách đơn, phụ kiện, khách hàng, số lượng, tổng tiền và trạng thái. | Pass
+  3 TC03 | Xem chi tiết đơn phụ kiện | Đơn tồn tại; người dùng có quyền truy cập | 1. Gửi GET /api/accessory-orders/{id}. / 2. Kiểm tra dữ liệu. | Hiển thị đúng phụ kiện, số lượng, tổng tiền, hình ảnh và trạng thái đơn. | Pass
+  4 TC04 | Đặt số lượng bằng 0 | Khách hàng đã đăng nhập | 1. Gửi POST /api/customer/accessory-orders với quantity = 0. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400 và thông báo quantity phải là số nguyên dương. | Pass
+  5 TC05 | Đặt vượt số lượng tồn kho | Số lượng đặt lớn hơn stock hiện tại | 1. Gửi request đặt phụ kiện với quantity vượt stock. / 2. Kiểm tra response và tồn kho. | Hệ thống từ chối với HTTP 409; tồn kho không thay đổi. | Pass
+  6 TC06 | Xác nhận đơn phụ kiện | Đơn ở trạng thái pending | 1. Gửi POST /api/accessory-orders/{id}/confirm. / 2. Kiểm tra trạng thái. | Đơn chuyển từ pending sang confirmed. | Pass
+  7 TC07 | Chuyển đơn sang đang giao | Đơn ở trạng thái confirmed | 1. Gửi POST /api/accessory-orders/{id}/ship. / 2. Kiểm tra trạng thái. | Đơn chuyển từ confirmed sang shipping. | Pass
+  8 TC08 | Hoàn tất đơn phụ kiện | Đơn ở trạng thái shipping | 1. Gửi POST /api/accessory-orders/{id}/complete. / 2. Kiểm tra trạng thái. | Đơn chuyển sang completed; tồn kho không được cộng lại. | Pass
+  9 TC09 | Chuyển trạng thái sai thứ tự | Đơn vẫn ở trạng thái pending | 1. Gửi trực tiếp POST /api/accessory-orders/{id}/complete. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409; trạng thái đơn không thay đổi. | Pass
+  10 TC10 | Khách hàng hủy đơn pending | Khách hàng sở hữu đơn; đơn đang pending | 1. Gửi POST /api/customer/accessory-orders/{id}/cancel. / 2. Kiểm tra đơn và tồn kho. | Đơn chuyển sang cancelled; tồn kho được cộng lại đúng số lượng đã đặt. | Pass
+  11 TC11 | Nhân viên hủy đơn đang xử lý | Đơn ở pending, confirmed hoặc shipping | 1. Gửi POST /api/accessory-orders/{id}/cancel bằng token nhân viên. / 2. Kiểm tra tồn kho. | Đơn chuyển sang cancelled; số lượng phụ kiện được hoàn lại kho. | Pass
+TABLE 61 rows=19 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Tạo hợp đồng hợp lệ | Đơn đặt xe đã confirmed; nhãn MAC hợp lệ | 1. Gửi POST /api/contracts. / 2. Truyền order_id, contract_number, terms và security_level_id. / 3. Kiểm tra response. | Tạo hợp đồng với HTTP 201; trạng thái ban đầu là draft; có audit log CREATE. | Pass
+  2 TC02 | Tạo hợp đồng khi đơn chưa xác nhận | Đơn vẫn ở trạng thái pending | 1. Gửi POST /api/contracts với order_id của đơn pending. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409 và yêu cầu xác nhận đơn trước. | Pass
+  3 TC03 | Tạo trùng hợp đồng cho một đơn | Đơn đã có hợp đồng | 1. Gửi lại POST /api/contracts với cùng order_id. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409; không tạo hợp đồng thứ hai. | Pass
+  4 TC04 | Sửa hợp đồng draft | Hợp đồng ở trạng thái draft | 1. Gửi PUT /api/contracts/{id}. / 2. Cập nhật terms hoặc contract_number. / 3. Mở lại hợp đồng. | Thông tin được cập nhật; trạng thái vẫn là draft; audit log UPDATE được tạo. | Pass
+  5 TC05 | Sửa hợp đồng đã ký | Hợp đồng ở trạng thái signed | 1. Gửi PUT /api/contracts/{id}. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409; nội dung hợp đồng không thay đổi. | Pass
+  6 TC06 | Duyệt hợp đồng | Hợp đồng ở trạng thái draft; tài khoản admin hoặc manager | 1. Gửi POST /api/contracts/{id}/approve. / 2. Kiểm tra trạng thái và audit log. | Hợp đồng chuyển sang approved; lưu người duyệt và thời gian duyệt. | Pass
+  7 TC07 | Duyệt lại hợp đồng đã duyệt | Hợp đồng đã ở trạng thái approved | 1. Gửi lại POST /api/contracts/{id}/approve. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 409 vì chuyển trạng thái không hợp lệ. | Pass
+  8 TC08 | Khách hàng ký hợp đồng | Khách hàng sở hữu hợp đồng; hợp đồng approved; nhãn MAC cho phép | 1. Gửi POST /api/contracts/{id}/sign bằng customer token. / 2. Kiểm tra trạng thái. | Hợp đồng chuyển sang signed; thời gian ký được ghi nhận. | Pass
+  9 TC09 | Truy cập hợp đồng bị MAC từ chối | Nhãn bảo mật người dùng thấp hơn nhãn hợp đồng | 1. Gửi GET /api/contracts/{id}. / 2. Sử dụng token có cấp MAC thấp. / 3. Kiểm tra response. | Hệ thống từ chối với HTTP 403 và thông báo MAC policy từ chối truy cập. | Pass
+  10 TC10 | Thanh toán hợp lệ | Hợp đồng approved hoặc signed; số tiền chưa vượt tổng giá trị | 1. Gửi POST /api/contracts/{id}/payment. / 2. Truyền amount, method và reference. / 3. Kiểm tra response và chi tiết hợp đồng. /  | Tạo thanh toán với HTTP 201; paid_amount tăng đúng; có audit log PAYMENT. | Pass
+  11 TC11 | Thanh toán số tiền không hợp lệ | Hợp đồng đủ điều kiện thanh toán | 1. Gửi payment với amount bằng 0 hoặc số âm. / 2. Kiểm tra response. | Hệ thống từ chối với HTTP 400; tổng tiền đã thanh toán không thay đổi. | Pass
+TABLE 62 rows=6 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Đổi ảnh đại diện khi còn dung lượng | Khách đã đăng nhập app, dung lượng đã dùng chưa vượt hạn mức | Mở tab “Tài khoản”.  / Chọn ảnh đại diện ( dưới 5 MB).  / Bấm lưu ảnh. | Ảnh đại diện đã được cập nhật | PASS
+  2 TC02 | Tải ảnh vượt hạn mức | Khách đã đăng nhập app, dung lượng đã dùng chưa vượt hạn mức | Gửi PUT /api/users/me/avatar, form-data, trường avatar là ảnh lớn hơn dung lượng còn lại.  / Kiểm tra response. | HTTP 413, thông báo dung lượng lưu trữ đã vượt quota; không có ảnh nào được lưu. | PASS
+  3 TC03 | Dung lượng được hoàn lại khi thay ảnh | Khách đã có một ảnh đại diện, hạn mức đủ | Ghi lại dung lượng đã dùng.  / Đổi sang ảnh đại diện khác.  / Ghi lại dung lượng đã dùng. | Hoàn lại dung lượng cũ khi đổi, sau đó trừ sau. | PASS
+  4 TC04 | Tải ảnh vượt giới hạn 5 MB mỗi file | Có access token của khách, file ảnh lớn hơn 5 MB | Gửi PUT /api/users/me/avatar với file lớn hơn 5 MB.  / Kiểm tra response. | HTTP 400, thông báo file vượt quá giới hạn; dung lượng đã dùng không thay đổi. | PASS
+  5  | Tải file sai định dạng | Có access token của khách, có file PDF hoặc GIF | Gửi PUT /api/users/me/avatar với file .pdf.  / Kiểm tra response. | HTTP 400, thông báo chỉ chấp nhận JPEG, PNG hoặc WEBP | PASS
+TABLE 63 rows=6 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Hiển thị số liệu giám sát thời gian thực | Đăng nhập admin; hệ thống đang chạy k6 50 VU | Mở trang “Giám sát hệ thống”.  / Quan sát các thẻ CPU, RAM, Tải CPU/nhân, Độ trễ p95 và kết nối cơ sở dữ liệu trong 15 giây. | Hiển thị đủ các chỉ số, số liệu tự làm mới mỗi 5 giây | PASS
+  2 TC02 | Cảnh báo khi CPU vượt ngưỡng | CPU vượt ngưỡng 85% khi chạy 50 VU | Giữ trang giám sát mở trong lúc chạy k6.  / Quan sát dải cảnh báo. | Hiển thị thông báo “Đang vượt ngưỡng: CPU (%) = 93.64 (ngưỡng 85.00)”. | PASS
+  3 TC03 | Không cảnh báo chỉ số chưa vượt ngưỡng | Chạy cùng lúc với TC02 | Xem các chỉ số còn lại trên cùng màn hình. | Chỉ CPU vượt ngưỡng; RAM 68,9% (dưới 85), tải/nhân 1,99 (dưới 5), p95 119 ms (dưới 2000) không bị cảnh báo. | PASS
+  4 TC04 | Ngưỡng cấu hình mặc định | Đăng nhập admin | Mở thẻ “Ngưỡng cảnh báo”. | Hiển thị 85 (CPU), 85 (RAM), 5 (tải/nhân), 2000 (p95 ms), đúng giá trị mặc định. | PASS
+  5 TC05 | Ghi lịch sử cảnh báo khi vượt ngưỡng liên tiếp | Đăng nhập admin | Đặt ngưỡng RAM là 50%, bấm “Lưu ngưỡng”.  / Giữ trang giám sát mở khoảng 3 phút.  / Xem bảng “Lịch sử cảnh báo”. | Bảng “Lịch sử cánh bảo” ghi nhận lần vượt ngưỡng | PASS
+TABLE 64 rows=6 cols=6
+  0 TC | Test case | Điều kiện | Các bước thực hiện | Kết quả mong đợi | Kết quả test
+  1 TC01 | Tạo bản sao lưu thủ công thành công | Đăng nhập bằng tài khoản Admin; Backend kết nối được PostgreSQL | 1. Truy cập Sao lưu & phục hồi. / 2. Nhấn Sao lưu ngay. / 3. Chờ quá trình hoàn tất. / 4. Kiểm tra danh sách và lịch sử sao lưu. | Hiển thị thông báo Đã tạo bản sao lưu. Bản sao mới xuất hiện trong danh sách với trạng thái Thành công, ngày tạo, ngày hết hạn và dung lượng phù hợp. Lịch sử gh | PASS
+  2 TC02 | Chỉ Admin được sử dụng chức năng sao lưu và phục hồi | Có một tài khoản Admin và một tài khoản không có quyền Admin | 1. Đăng nhập bằng tài khoản không phải Admin. / 2. Ẩn chức năng sao lưu và phục hồi  / 3. Đăng nhập lại bằng Admin. / 4. Truy cập chức năng được | Tài khoản không phải Admin bị từ chối truy cập và không thể tạo hoặc phục hồi bản sao. Tài khoản Admin xem được trang, danh sách bản sao và các thao tác tương ứ | PASS
+  3 TC03 | Kiểm tra yêu cầu xác nhận trước khi phục hồi | Đăng nhập bằng Admin; danh sách có ít nhất một bản sao trạng thái Thành công | 1. Nhấn Phục hồi tại một bản sao. / 2. Để trống hoặc nhập nội dung khác PHUC HOI. / 3. Quan sát nút Phục hồi dữ liệu. / 4. Nhập chính xác PHUC HOI. / 5. Quan sá | Hộp thoại hiển thị đúng tên bản sao, database đích và cảnh báo ghi đè dữ liệu/schema. Nút phục hồi bị vô hiệu hóa khi nội dung xác nhận không chính xác và chỉ đ | PASS
+  4 TC04 | Phục hồi dữ liệu thành công từ bản sao | Đăng nhập bằng Admin; có file backup hợp lệ; pg_restore hoạt động; đã tạo dữ liệu mới sau thời điểm sao lưu để đối chiếu | 1. Chọn bản sao cần phục hồi. / 2. Nhấn Phục hồi. / 3. Nhập PHUC HOI. / 4. Nhấn Phục hồi dữ liệu. / 5. Chờ quá trình hoàn tất. / 6. Đăng nhập lại và kiểm tra dữ | Database được khôi phục về đúng dữ liệu và schema tại thời điểm tạo bản sao. Những thay đổi phát sinh sau thời điểm sao lưu không còn. Token và thông tin người  | PASS
+  5 TC05 | Ngăn chạy đồng thời nhiều tác vụ sao lưu/phục hồi | Đăng nhập bằng Admin; đang có một tác vụ sao lưu hoặc phục hồi chưa hoàn tất | 1. Bắt đầu một tác vụ sao lưu hoặc phục hồi. / 2. Trong lúc tác vụ đang chạy, gửi thêm một yêu cầu sao lưu/phục hồi khác. / 3. Quan sát phản hồi của yêu cầu thứ | Trong lúc xử lý, các nút liên quan trên giao diện bị vô hiệu hóa. Nếu vẫn gửi yêu cầu thứ hai trực tiếp qua API, hệ thống trả mã HTTP 409 với thông báo đang có  | PASS

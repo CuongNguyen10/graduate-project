@@ -1,0 +1,6 @@
+node_modules/
+backups/
+.env
+*.dump
+dist/
+docker-compose.override.yml

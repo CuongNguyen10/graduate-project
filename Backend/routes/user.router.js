@@ -1,0 +1,13 @@
+const express = require("express");
+const controller = require("../controller/user.controller");
+const { auth, authorize } = require("../middleware/auth.middleware");
+const { upload, validateImageContent } = require('../middleware/upload.middleware');
+const router = express.Router();
+router.use(auth);
+router.get("/me", controller.getMe);
+router.get("/me/database-permissions", controller.getMyDatabasePermissions);
+router.put("/me", controller.updateMe);
+router.put("/me/avatar", upload.single("avatar"), validateImageContent, controller.updateAvatar);
+router.patch("/:id/security-level", authorize("admin"), controller.updateSecurityLevel);
+router.patch("/:id/lock", authorize("admin"), controller.lock);
+module.exports = router;
